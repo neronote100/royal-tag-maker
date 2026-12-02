@@ -4,6 +4,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit, unquote
 from urllib.robotparser import RobotFileParser
 import requests
+from build_site import report
 from bs4 import BeautifulSoup
 
 DATA = Path(__file__).resolve().parent / 'data'
@@ -59,6 +60,16 @@ def parse_topics(html, category_url=''):
                 names.add(n)
     return names
 
+def ordered_topics(html, category_url=''):
+    names=parse_topics(html,category_url)
+    soup=BeautifulSoup(html,'html.parser')
+    main=soup.select_one('#main-content') or soup
+    result=[]
+    for a in main.select('a[href]'):
+        n=taglink(a['href'])
+        if n in names and n not in result: result.append(n)
+    return result+sorted(names-set(result))
+
 def parse_contests(html):
     soup=BeautifulSoup(html,'html.parser')
     return {n for h in soup.select('h3,h4,h5') if (s:=h.get_text(' ',strip=True)).startswith('#') and (n:=normalize(s))}
@@ -89,7 +100,7 @@ def merge(state,contests,topicmap,day):
 
 def collect_topics_browser(pages, robots):
     from playwright.sync_api import sync_playwright, TimeoutError as PWTimeout
-    topicmap, errors = {}, []
+    topicmap, errors, observations = {}, [], {}
     completed = 0
     blocked_paths = set()
     limited = []
@@ -128,15 +139,16 @@ def collect_topics_browser(pages, robots):
                         page.locator(selector).first.wait_for(timeout=8000)
                     except PWTimeout:
                         pass
-                    found=parse_topics(page.content(),p['url'])
+                    ordered=ordered_topics(page.content(),p['url'])
+                    found=set(ordered)
                     # Scroll the public page only; stop once stable or after a bounded number of steps.
                     stable=0
                     for _ in range(12 if found else 0):
                         if limited: break
                         page.evaluate('window.scrollTo(0, document.documentElement.scrollHeight)')
                         page.wait_for_timeout(800)
-                        new=parse_topics(page.content(),p['url'])-found
-                        if new: found.update(new); stable=0
+                        new=[n for n in ordered_topics(page.content(),p['url']) if n not in found]
+                        if new: ordered.extend(new); found.update(new); stable=0
                         else: stable+=1
                         if stable>=3: break
                     if limited: raise RuntimeError(f'access limited: HTTP {limited[-1]}')
@@ -144,14 +156,16 @@ def collect_topics_browser(pages, robots):
                     if not found and p.get('topics'):
                         raise RuntimeError('No public heading links after rendering')
                     for n in found: topicmap.setdefault(n,set()).add(p['category'])
-                    if found: completed+=1
+                    if found:
+                        completed+=1
+                        observations[p['category']]=ordered
                 except Exception as e:
                     msg=f'{p["category"]}: {type(e).__name__}: {str(e)[:160]}'
                     errors.append(msg); print(f'WARNING {msg}',flush=True)
         finally:
             browser.close()
     if limited: errors.append(f'Access limited: HTTP {limited[-1]}; stopped remaining categories')
-    return topicmap,errors,completed
+    return topicmap,errors,completed,observations
 
 def collect():
     if PENDING.exists(): raise RuntimeError('Unsent notification exists; run notify first')
@@ -182,10 +196,10 @@ def collect():
         print(f'WARNING {errors[-1]}', flush=True)
     pages=seed['categories']+[{'category':'AI','url':seed['additional_topic_page']['url'],'topics':seed['additional_topic_page']['topics']}]
     try:
-        topicmap,topic_errors,completed=collect_topics_browser(pages,robots)
+        topicmap,topic_errors,completed,observations=collect_topics_browser(pages,robots)
         errors.extend(topic_errors)
     except Exception as e:
-        topicmap={}; completed=0
+        topicmap={}; completed=0; observations={}
         errors.append(f'Browser: {type(e).__name__}: {str(e)[:160]}')
         print(f'WARNING {errors[-1]}',flush=True)
     if contests is None and not topicmap:
@@ -194,6 +208,15 @@ def collect():
     diff.update(errors=errors,topic_pages_ok=completed,topic_pages_total=len(pages),
                 contest_ok=contests is not None,topic_ok=bool(topicmap) and not errors)
     state['last_collection']={k:diff[k] for k in ('day','topic_pages_ok','topic_pages_total','contest_ok','topic_ok','errors')}
+    if observations:
+        history=state.setdefault('topic_observations',{})
+        history[day]={'pages':observations,'complete':diff['topic_ok'],'coverage':completed,'total':len(pages)}
+        cutoff=(datetime.fromisoformat(day)-timedelta(days=59)).date().isoformat()
+        state['topic_observations']={d:s for d,s in history.items() if d>=cutoff}
+    ranking=report(state)
+    diff['trend_top']=[r['tag'] for r in ranking['tags'] if r['categories'] and r['trend_score'] is not None][:5]
+    diff['trend_ready']=ranking['comparison_ready']
+    diff['rising']=[r['tag'] for r in sorted(ranking['tags'],key=lambda r:-(r['momentum'] or 0)) if r['kind']=='急上昇' and r['categories']][:5]
     save(STATE,state); save(PENDING,diff)
     print(f"Collected {diff['total']} tags; topic pages {completed}/{len(pages)}; {len(errors)} warnings",flush=True)
 
@@ -206,14 +229,18 @@ def verify():
 def message(d):
     def show(xs,limit=8):
         return '、'.join('#'+x[:60] for x in xs[:limit])+(f' ほか{len(xs)-limit}件' if len(xs)>limit else '') if xs else 'なし'
+    site=os.environ.get('ROYAL_SITE_URL','').strip()
+    if urlsplit(site).scheme!='https': site=''
     return (f"🌙 ROYAL TAG MAKER｜{d['day']}\n"
             f"累計 {d['total']}種類 ／ 新規 +{len(d['new'])}種類\n"
             f"【新規登録】{show(d['new'])}\n"
             f"【公式お題・コンテスト新規掲載】{show(d['contest_added'],5)}\n"
             f"【公式一覧から非掲載】{show(d['contest_removed'],5)}\n"
             f"【新着トピック】{show(d['topic_added']) if d.get('topic_pages_ok',1) else '取得失敗・前回データ維持'}\n"
+            f"【掲載注目候補】{show(d.get('trend_top',[]),5)}\n"
+            f"【急上昇】{show(d.get('rising',[]),5) if d.get('trend_ready') else '履歴蓄積中'}\n"
             f"公式一覧掲載タグは最大2個。記事に関連するタグだけ使ってね。\n"
-            f"※コングラ獲得保証なし。取得警告 {len(d['errors'])}件。トピック取得 {d.get('topic_pages_ok','?')}/{d.get('topic_pages_total','?')}ページ。")[:1900]
+            f"※コングラ獲得保証なし。取得警告 {len(d['errors'])}件。トピック取得 {d.get('topic_pages_ok','?')}/{d.get('topic_pages_total','?')}ページ。\n" + (f'🌙 専用サイト {site}' if site else ''))[:1900]
 
 def notify():
     if not PENDING.exists(): return
