@@ -214,6 +214,8 @@ def collect():
         cutoff=(datetime.fromisoformat(day)-timedelta(days=59)).date().isoformat()
         state['topic_observations']={d:s for d,s in history.items() if d>=cutoff}
     ranking=report(state)
+    if observations:
+        state['topic_observations'][day]['scores']={r['tag']:r['trend_score'] for r in ranking['tags'] if r['trend_score'] is not None and r['categories']}
     diff['trend_top']=[r['tag'] for r in ranking['tags'] if r['categories'] and r['trend_score'] is not None][:5]
     diff['trend_ready']=ranking['comparison_ready']
     diff['rising']=[r['tag'] for r in sorted(ranking['tags'],key=lambda r:-(r['momentum'] or 0)) if r['kind']=='急上昇' and r['categories']][:5]
