@@ -72,8 +72,70 @@ def merge(state,contests,topicmap,day):
             t['contest_current']=n in contests
             t['contest_ever']=t['contest_ever'] or t['contest_current']
         state['contest_snapshot_date']=day
-    state['topic_snapshot_date']=day
+    if topicmap: state['topic_snapshot_date']=day
     return dict(day=day,total=len(tags),new=sorted(set(tags)-old),contest_added=sorted(contests-old_contests) if contests is not None else [],contest_removed=sorted(old_contests-contests) if contests is not None else [],topic_added=sorted(set(topicmap)-old_topics),topic_count=len(topicmap))
+
+def collect_topics_browser(pages, robots):
+    from playwright.sync_api import sync_playwright, TimeoutError as PWTimeout
+    topicmap, errors = {}, []
+    completed = 0
+    blocked_paths = set()
+    limited = []
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(headless=True)
+        context = browser.new_context(locale='ja-JP', viewport={'width':1280,'height':900},
+                                      service_workers='block')
+        def guard(route):
+            u=urlsplit(route.request.url)
+            if u.hostname=='note.com' and not robots.can_fetch(UA, route.request.url):
+                blocked_paths.add(u.path.split('/')[1])
+                route.abort()
+            elif route.request.resource_type in ('image','media','font'):
+                route.abort()
+            else:
+                route.continue_()
+        context.route('**/*',guard)
+        page=context.new_page()
+        def response(r):
+            if urlsplit(r.url).hostname=='note.com' and r.status in (403,429,503) and r.request.resource_type in ('document','xhr','fetch'):
+                limited.append(r.status)
+        page.on('response',response)
+        try:
+            for p in pages:
+                if limited: break
+                blocked_paths.clear()
+                time.sleep(2)
+                try:
+                    if not robots.can_fetch(UA,p['url']): raise RuntimeError('robots.txt disallows URL')
+                    res=page.goto(p['url'],wait_until='domcontentloaded',timeout=18000)
+                    if res is None or res.status!=200: raise RuntimeError(f'HTTP {res.status if res else "unknown"}')
+                    try:
+                        page.locator('h2 a[href*="/tag/"], h3 a[href*="/tag/"]').first.wait_for(timeout=8000)
+                    except PWTimeout:
+                        pass
+                    found=parse_topics(page.content())
+                    # Scroll the public page only; stop once stable or after a bounded number of steps.
+                    stable=0
+                    for _ in range(12 if found else 0):
+                        if limited: break
+                        page.evaluate('window.scrollTo(0, document.documentElement.scrollHeight)')
+                        page.wait_for_timeout(800)
+                        new=parse_topics(page.content())-found
+                        if new: found.update(new); stable=0
+                        else: stable+=1
+                        if stable>=3: break
+                    if limited: raise RuntimeError(f'access limited: HTTP {limited[-1]}')
+                    print(f'BROWSER {p["category"]}: extracted={len(found)}, blocked groups={sorted(blocked_paths)}',flush=True)
+                    if not found and p.get('topics'): raise RuntimeError('No public heading links after rendering')
+                    for n in found: topicmap.setdefault(n,set()).add(p['category'])
+                    if found: completed+=1
+                except Exception as e:
+                    msg=f'{p["category"]}: {type(e).__name__}: {str(e)[:160]}'
+                    errors.append(msg); print(f'WARNING {msg}',flush=True)
+        finally:
+            browser.close()
+    if limited: errors.append(f'Access limited: HTTP {limited[-1]}; stopped remaining categories')
+    return topicmap,errors,completed
 
 def collect():
     if PENDING.exists(): raise RuntimeError('Unsent notification exists; run notify first')
@@ -102,25 +164,28 @@ def collect():
     except Exception as e:
         contests=None; errors.append(f'コンテスト: {type(e).__name__}: {e}')
         print(f'WARNING {errors[-1]}', flush=True)
-    topicmap={}
-    pages=seed['categories']+[{'category':'AI','url':seed['additional_topic_page']['url']}]
-    for p in pages:
-        try:
-            html=get(p['url'])
-            found=parse_topics(html)
-            soup=BeautifulSoup(html,'html.parser')
-            print(f'CATEGORY {p["category"]}: headings={len(soup.select("h2"))}, tag_links={sum(1 for a in soup.select("a[href]") if taglink(a["href"]))}, extracted={len(found)}', flush=True)
-            if not found and p.get('topics'): raise RuntimeError('No heading links found')
-            for n in found: topicmap.setdefault(n,set()).add(p['category'])
-        except Exception as e:
-            errors.append(f"{p['category']}: {type(e).__name__}: {e}")
-            print(f'WARNING {errors[-1]}', flush=True)
-    if not topicmap:
-        raise RuntimeError(f'No topic data extracted; preserve old state. Warnings: {len(errors)}; contest headings: {len(contests) if contests is not None else "unavailable"}. See GET and CATEGORY logs above.')
+    pages=seed['categories']+[{'category':'AI','url':seed['additional_topic_page']['url'],'topics':seed['additional_topic_page']['topics']}]
+    try:
+        topicmap,topic_errors,completed=collect_topics_browser(pages,robots)
+        errors.extend(topic_errors)
+    except Exception as e:
+        topicmap={}; completed=0
+        errors.append(f'Browser: {type(e).__name__}: {str(e)[:160]}')
+        print(f'WARNING {errors[-1]}',flush=True)
+    if contests is None and not topicmap:
+        raise RuntimeError('Neither source extracted; preserve old state')
     diff=merge(state,contests,topicmap,day)
-    diff['errors']=errors
+    diff.update(errors=errors,topic_pages_ok=completed,topic_pages_total=len(pages),
+                contest_ok=contests is not None,topic_ok=bool(topicmap) and not errors)
+    state['last_collection']={k:diff[k] for k in ('day','topic_pages_ok','topic_pages_total','contest_ok','topic_ok','errors')}
     save(STATE,state); save(PENDING,diff)
-    print(f"Collected {diff['total']} tags; {len(errors)} warnings")
+    print(f"Collected {diff['total']} tags; topic pages {completed}/{len(pages)}; {len(errors)} warnings",flush=True)
+
+def verify():
+    result=read(STATE).get('last_collection',{})
+    if not result.get('contest_ok') or not result.get('topic_ok'):
+        raise RuntimeError('Partial collection only; successful source saved and notified, inspect warnings')
+    print('Both sources collected and notification workflow completed')
 
 def message(d):
     def show(xs,limit=8):
@@ -130,9 +195,9 @@ def message(d):
             f"【新規登録】{show(d['new'])}\n"
             f"【公式お題・コンテスト新規掲載】{show(d['contest_added'],5)}\n"
             f"【公式一覧から非掲載】{show(d['contest_removed'],5)}\n"
-            f"【新着トピック】{show(d['topic_added'])}\n"
+            f"【新着トピック】{show(d['topic_added']) if d.get('topic_pages_ok',1) else '取得失敗・前回データ維持'}\n"
             f"公式一覧掲載タグは最大2個。記事に関連するタグだけ使ってね。\n"
-            f"※コングラ獲得保証なし。取得警告 {len(d['errors'])}件／初期HTMLのみ。")[:1900]
+            f"※コングラ獲得保証なし。取得警告 {len(d['errors'])}件。トピック取得 {d.get('topic_pages_ok','?')}/{d.get('topic_pages_total','?')}ページ。")[:1900]
 
 def notify():
     if not PENDING.exists(): return
@@ -149,5 +214,5 @@ def notify():
     print('Discord notification sent')
 
 if __name__=='__main__':
-    if len(sys.argv)!=2 or sys.argv[1] not in ('collect','notify'): sys.exit('Usage: collect.py collect|notify')
-    {'collect':collect,'notify':notify}[sys.argv[1]]()
+    if len(sys.argv)!=2 or sys.argv[1] not in ('collect','notify','verify'): sys.exit('Usage: collect.py collect|notify|verify')
+    {'collect':collect,'notify':notify,'verify':verify}[sys.argv[1]]()
