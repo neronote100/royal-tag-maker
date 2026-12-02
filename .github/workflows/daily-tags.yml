@@ -1,0 +1,49 @@
+name: Royal Tag Daily
+on:
+  schedule:
+    - cron: '0 21 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: royal-tag-daily
+  cancel-in-progress: false
+jobs:
+  collect-notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest -v
+      - name: Check configuration
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: test -n "$DISCORD_WEBHOOK_URL" || { echo 'Set DISCORD_WEBHOOK_URL in repository secrets'; exit 1; }
+      - name: Retry previous notification
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python collect.py notify
+      - name: Persist retry status
+        run: |
+          git config user.name 'royal-tag-bot'
+          git config user.email 'royal-tag-bot@users.noreply.github.com'
+          git add data
+          if ! git diff --cached --quiet; then git commit -m 'Record notification retry'; git push; fi
+      - name: Collect
+        run: python collect.py collect
+      - name: Save data before delivery
+        run: |
+          git add data
+          if ! git diff --cached --quiet; then git commit -m 'Update tag master'; git push; fi
+      - name: Notify Discord
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python collect.py notify
+      - name: Record notification delivery
+        run: |
+          git add data
+          if ! git diff --cached --quiet; then git commit -m 'Record Discord delivery'; git push; fi
