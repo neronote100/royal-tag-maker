@@ -1,4 +1,4 @@
-import json, os, time, sys
+import json, os, time, sys, re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, unquote
@@ -70,6 +70,37 @@ def ordered_topics(html, category_url=''):
         if n in names and n not in result: result.append(n)
     return result+sorted(names-set(result))
 
+def parse_official_trend(html):
+    soup=BeautifulSoup(html,'html.parser')
+    main=soup.select_one('#main-content')
+    if not main or not any(normalize(h.get_text(' ',strip=True))=='急上昇' for h in main.select('h1')):
+        return []
+    ranked={}
+    for a in main.select('section h2 a[href]'):
+        n=taglink(a['href'])
+        rank=next((int(m.group(1)) for s in a.select('.sr-only') if (m:=re.fullmatch(r'([1-5])位',s.get_text(strip=True)))),None)
+        if n and rank:
+            if rank in ranked and ranked[rank]!=n: return []
+            ranked[rank]=n
+    if not ranked or sorted(ranked)!=list(range(1,len(ranked)+1)) or len(set(ranked.values()))!=len(ranked): return []
+    return [ranked[i] for i in sorted(ranked)]
+
+def merge_official_trend(state, names, day):
+    if not names: return None
+    history=state.setdefault('official_trend_history',{})
+    prior=max((d for d in history if d<day),default=None)
+    previous=history.get(prior,[])
+    new=[]
+    for n in names:
+        if n not in state['tags']:
+            new.append(n)
+            state['tags'][n]=dict(first_seen=day,last_seen=day,contest_ever=False,contest_current=False,congrats_reported=False,topic_categories=[],topic_days=[],hashtag_usable_verified=None)
+        state['tags'][n]['last_seen']=day
+    history[day]=names
+    cutoff=(datetime.fromisoformat(day)-timedelta(days=59)).date().isoformat()
+    state['official_trend_history']={d:v for d,v in history.items() if d>=cutoff}
+    return dict(ranks=names,previous_day=prior,entered=[n for n in names if n not in previous] if prior else [],left=[n for n in previous if n not in names],new=new)
+
 def parse_contests(html):
     soup=BeautifulSoup(html,'html.parser')
     return {n for h in soup.select('h3,h4,h5') if (s:=h.get_text(' ',strip=True)).startswith('#') and (n:=normalize(s))}
@@ -104,6 +135,8 @@ def collect_topics_browser(pages, robots):
     completed = 0
     blocked_paths = set()
     limited = []
+    official_trend=[]
+    trend_error=None
     with sync_playwright() as pw:
         browser = pw.chromium.launch(headless=True)
         context = browser.new_context(locale='ja-JP', viewport={'width':1280,'height':900},
@@ -124,6 +157,21 @@ def collect_topics_browser(pages, robots):
                 limited.append(r.status)
         page.on('response',response)
         try:
+            try:
+                url=BASE+'/trend'
+                if not robots.can_fetch(UA,url): raise RuntimeError('robots.txt disallows URL')
+                time.sleep(2)
+                res=page.goto(url,wait_until='domcontentloaded',timeout=18000)
+                if res is None or res.status!=200: raise RuntimeError(f'HTTP {res.status if res else "unknown"}')
+                try: page.locator('#main-content section h2 a[href*="/tag/"]').first.wait_for(timeout=8000)
+                except PWTimeout: pass
+                if limited: raise RuntimeError(f'access limited: HTTP {limited[-1]}')
+                official_trend=parse_official_trend(page.content())
+                if not official_trend: raise RuntimeError('No verified ranked trend headings')
+                print(f'Official trend: {len(official_trend)} ranked topics',flush=True)
+            except Exception as e:
+                trend_error=f'急上昇: {type(e).__name__}: {str(e)[:160]}'
+                print(f'WARNING {trend_error}',flush=True)
             for p in pages:
                 if limited: break
                 blocked_paths.clear()
@@ -165,7 +213,7 @@ def collect_topics_browser(pages, robots):
         finally:
             browser.close()
     if limited: errors.append(f'Access limited: HTTP {limited[-1]}; stopped remaining categories')
-    return topicmap,errors,completed,observations
+    return topicmap,errors,completed,observations,official_trend,trend_error
 
 def collect():
     if PENDING.exists(): raise RuntimeError('Unsent notification exists; run notify first')
@@ -196,18 +244,25 @@ def collect():
         print(f'WARNING {errors[-1]}', flush=True)
     pages=seed['categories']+[{'category':'AI','url':seed['additional_topic_page']['url'],'topics':seed['additional_topic_page']['topics']}]
     try:
-        topicmap,topic_errors,completed,observations=collect_topics_browser(pages,robots)
+        topicmap,topic_errors,completed,observations,official_trend,trend_error=collect_topics_browser(pages,robots)
         errors.extend(topic_errors)
     except Exception as e:
-        topicmap={}; completed=0; observations={}
+        topicmap={}; completed=0; observations={}; official_trend=[]; trend_error='急上昇: ブラウザ取得失敗'
         errors.append(f'Browser: {type(e).__name__}: {str(e)[:160]}')
         print(f'WARNING {errors[-1]}',flush=True)
-    if contests is None and not topicmap:
+    if contests is None and not topicmap and not official_trend:
         raise RuntimeError('Neither source extracted; preserve old state')
     diff=merge(state,contests,topicmap,day)
     diff.update(errors=errors,topic_pages_ok=completed,topic_pages_total=len(pages),
                 contest_ok=contests is not None,topic_ok=bool(topicmap) and not errors)
-    state['last_collection']={k:diff[k] for k in ('day','topic_pages_ok','topic_pages_total','contest_ok','topic_ok','errors')}
+    trend=merge_official_trend(state,official_trend,day)
+    diff['official_trend_ok']=trend is not None
+    diff['official_trend']=trend
+    if trend:
+        diff['new']=sorted(set(diff['new'])|set(trend['new']))
+        diff['total']=len(state['tags'])
+    if trend_error: diff['errors'].append(trend_error)
+    state['last_collection']={k:diff[k] for k in ('day','topic_pages_ok','topic_pages_total','contest_ok','topic_ok','official_trend_ok','errors')}
     if observations:
         history=state.setdefault('topic_observations',{})
         history[day]={'pages':observations,'complete':diff['topic_ok'],'coverage':completed,'total':len(pages)}
@@ -224,7 +279,7 @@ def collect():
 
 def verify():
     result=read(STATE).get('last_collection',{})
-    if not result.get('contest_ok') or not result.get('topic_ok'):
+    if not result.get('contest_ok') or not result.get('topic_ok') or not result.get('official_trend_ok'):
         raise RuntimeError('Partial collection only; successful source saved and notified, inspect warnings')
     print('Both sources collected and notification workflow completed')
 
@@ -233,14 +288,21 @@ def message(d):
         return '、'.join('#'+x[:60] for x in xs[:limit])+(f' ほか{len(xs)-limit}件' if len(xs)>limit else '') if xs else 'なし'
     site=os.environ.get('ROYAL_SITE_URL','').strip()
     if urlsplit(site).scheme!='https': site=''
+    trend=d.get('official_trend')
+    if trend:
+        ranks='\\n'.join(f'{i}位 #{n[:100]}' for i,n in enumerate(trend['ranks'],1))
+        if trend['previous_day']:
+            ranks+=f"\\n新規ランクイン: {show(trend['entered'],5)} / 圏外: {show(trend['left'],5)}（前回 {trend['previous_day']} 比）"
+    else: ranks='取得できず（本日の順位は未確認）'
     return (f"🌙 ROYAL TAG MAKER｜{d['day']}\n"
             f"累計 {d['total']}種類 ／ 新規 +{len(d['new'])}種類\n"
+            f"【note公式 急上昇（朝の観測）】\n{ranks}\n"
             f"【新規登録】{show(d['new'])}\n"
             f"【公式お題・コンテスト新規掲載】{show(d['contest_added'],5)}\n"
             f"【公式一覧から非掲載】{show(d['contest_removed'],5)}\n"
             f"【新着トピック】{show(d['topic_added']) if d.get('topic_pages_ok',1) else '取得失敗・前回データ維持'}\n"
             f"【掲載注目候補】{show(d.get('trend_top',[]),5)}\n"
-            f"【急上昇】{show(d.get('rising',[]),5) if d.get('trend_ready') else '履歴蓄積中'}\n"
+            f"【独自の上昇傾向】{show(d.get('rising',[]),5) if d.get('trend_ready') else '履歴蓄積中'}\n"
             f"公式一覧掲載タグは最大2個。記事に関連するタグだけ使ってね。\n"
             f"※コングラ獲得保証なし。取得警告 {len(d['errors'])}件。トピック取得 {d.get('topic_pages_ok','?')}/{d.get('topic_pages_total','?')}ページ。\n" + (f'🌙 専用サイト {site}' if site else ''))[:1900]
 
