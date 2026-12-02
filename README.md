@@ -18,3 +18,12 @@ data/pending.json: 未配信通知（公開情報のみ）。
 通知に失敗した場合は未送信データを保持。送信成功後のGit保存失敗時などには重複通知の可能性あり。
 GitHub Actionsは標準のubuntu-latestを使用。公開リポジトリにWebhookや個人情報を入れない。
 テスト: pip install -r requirements.txt && python -m unittest -v
+
+## 専用サイト（静的ビルド）
+Python 3.12 で `python3 build_site.py` を実行すると public/ に静的サイトと最新データを生成。ビルドに外部API・秘密情報は不要。
+ローカル確認: `python3 -m http.server 8000 --directory public`。
+公開候補は Cloudflare Pages (Git連携)。リポジトリ neronote100/royal-tag-maker、main、フレームワーク None、ルート /、ビルドコマンド python3 build_site.py、出力 public。公開URLの発行後、Actionsの repository variable ROYAL_SITE_URL に実際のHTTPS URLを設定すると通知にリンクが付く。公開サイトは誰でも閲覧可能。会員限定が必要な場合は別途認証を設計する。
+公開されるのはタグ名・カテゴリ・公開観測に基づくスコア・報告の真偽のみ。記事本文はサイトへ入力・送信しない。利用規約・データ再利用条件を守る。
+公開用ファイル: tags.json（詳細）、ai.json（列定義＋行の軽量版）、tags.csv、categories.json（ジャンル索引）、categories/*.csv。
+日別のページ観測順・カテゴリ・スコアは master.json に直近60日保持。欠測をゼロ扱いせず、比較期間各3日以上かつ共通カテゴリのみで勢いを算出。従来データに観測順位はないため暫定表示。観測順は公式の人気順位ではなく、スコアは閲覧・スキ・コングラ獲得率ではない。公式一覧からの非掲載は終了確定ではない。
+日次収集はスケジュール・手動のみ。サイト検証は独立したCIで実施し、再収集やDiscord通知を行わない。
