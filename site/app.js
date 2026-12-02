@@ -25,7 +25,7 @@ function render(){
   left.append(name,node('div',(r.categories.length?r.categories.join(' / '):'直近掲載なし・未確認')+'｜最終 '+r.last_seen,'meta'));
   for(const t of [r.kind,r.congrats?'🏆 獲得報告あり':null,r.contest==='listed'?'公式一覧掲載':r.contest==='previously_listed'?'過去公式掲載':null].filter(Boolean))left.append(node('span',t,'pill'));
   const d=node('details',null);d.append(node('summary','評価の内訳'),node('p','7日掲載率 '+(r.frequency7??'未計測')+' / 30日掲載率 '+(r.frequency30??'未計測')+' / 前週差 '+(r.momentum??'未計測')+' / 観測順 '+(r.position_score??'未計測')+' / 評価可能重み '+r.score_weight+'/100 / 初回 '+r.first_seen+' / 履歴カテゴリ '+r.all_categories.join('・')));
-  left.append(d);item.append(left,right);rows.append(item);
+  if(r.topic_days?.length)d.append(node('p','掲載日: '+r.topic_days.join('、')));if(r.trend_history?.length)d.append(node('p','注目度履歴: '+r.trend_history.map(([day,score])=>day+' '+score+'点').join(' / ')));left.append(d);item.append(left,right);rows.append(item);
  }
  $('results').textContent=list.length+'件中 '+Math.min(limit,list.length)+'件表示';
  $('more').hidden=list.length<=limit;
