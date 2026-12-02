@@ -9,6 +9,16 @@ class Test(unittest.TestCase):
     def test_utf8_topic_markup(self):
         html='<h2><a href="/tag/%E5%A4%A7%E6%8E%83%E9%99%A4"><span aria-hidden="true"></span><span>大掃除</span><svg></svg></a></h2>'
         self.assertEqual(parse_topics(html.encode('utf-8').decode('utf-8-sig')),{'大掃除'})
+    def test_interest_and_special_category_links(self):
+        html='<h2><a href="/interests/やってみた">やってみた</a></h2><aside><a href="/tag/無関係">無関係</a></aside>'
+        self.assertEqual(parse_topics(html),{'やってみた'})
+        html='<main id="main-content"><a href="/hashtag/競輪選手?f=hot" aria-label="#競輪選手"></a></main><aside><a href="/hashtag/無関係" aria-label="無関係"></a></aside>'
+        self.assertEqual(parse_topics(html,'https://note.com/topic/keirin'),{'競輪選手'})
+        self.assertEqual(parse_topics(html),set())
+        html='<main id="main-content"><a href="/tag/ジャパンカップ" aria-label="ジャパンカップ投票ページ"></a><a href="/tag/別記事" aria-label="記事紹介"></a></main>'
+        self.assertEqual(parse_topics(html,'https://note.com/topic/keiba'),{'ジャパンカップ'})
+    def test_unlinked_editorial_heading_not_a_tag(self):
+        self.assertEqual(parse_topics('<main id="main-content"><h2>地方創生 記事</h2></main>','https://note.com/topic/local'),set())
     def test_contests(self):
         self.assertEqual(parse_contests('<h3>#今日やったこと</h3><h5>#自己紹介</h5>'),{'今日やったこと','自己紹介'})
     def test_partial_contest_preserves_topic_snapshot(self):
