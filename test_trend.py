@@ -1,7 +1,7 @@
 import unittest
 from datetime import date,timedelta
 from build_site import report,canonical_categories,genre_names,normalize_snapshot
-from collect import ordered_topics
+from collect import ordered_topics,parse_official_trend,merge_official_trend,message
 
 class TrendTests(unittest.TestCase):
     def state(self):
@@ -44,6 +44,33 @@ class TrendTests(unittest.TestCase):
         r=next(t for t in report(s)['tags'] if t['tag']=='AI')
         self.assertEqual(r['observed_page_count'],2)
         self.assertEqual(r['genre_count'],2)
+    def test_official_trend_rank_and_history(self):
+        html='<main id="main-content"><h1>急上昇</h1><section><h2><a href="/tag/AWS%20Quick"><span class="sr-only">1位</span>AWS Quick</a></h2></section><section><h2><a href="/tag/冬"><span class="sr-only">2位</span>冬</a></h2></section></main><aside><h2><a href="/tag/無関係"><span class="sr-only">3位</span></a></h2></aside>'
+        names=parse_official_trend(html)
+        self.assertEqual(names,['AWS Quick','冬'])
+        self.assertEqual(parse_official_trend(html.replace('2位','4位')),[])
+        self.assertEqual(parse_official_trend('<h2><a href="/tag/冬">冬</a></h2>'),[])
+        s=self.state()
+        day=s['topic_snapshot_date']
+        merge_official_trend(s,['AI','旧タグ'],'2026-12-13')
+        delta=merge_official_trend(s,names,day)
+        self.assertEqual(delta['entered'],names)
+        self.assertEqual(delta['left'],['AI','旧タグ'])
+        self.assertEqual(s['tags']['AWS Quick']['topic_categories'],[])
+        s['last_collection']['official_trend_ok']=True
+        rows={r['tag']:r for r in report(s)['tags']}
+        self.assertEqual(rows['AWS Quick']['trend_score'],100)
+        self.assertEqual(rows['冬']['trend_score'],95)
+        self.assertEqual(rows['冬']['official_trend_rank'],2)
+        self.assertEqual(rows['AWS Quick']['score_weight'],0)
+        s['last_collection']['official_trend_ok']=False
+        rows={r['tag']:r for r in report(s)['tags']}
+        self.assertIsNone(rows['AWS Quick']['trend_score'])
+        self.assertIsNone(rows['AWS Quick']['official_trend_rank'])
+        self.assertIsNone(merge_official_trend(s,[],day))
+        self.assertEqual(s['official_trend_history'][day],names)
+        d=dict(day=day,total=4,new=[],contest_added=[],contest_removed=[],topic_added=[],errors=[],official_trend=delta)
+        self.assertIn('1位 #AWS Quick\n2位 #冬',message(d))
     def test_observation_order(self):
         html='<main id="main-content"><h2><a href="/tag/冬">冬</a></h2><h2><a href="/tag/AI">AI</a></h2><h2><a href="/tag/冬">冬</a></h2></main>'
         self.assertEqual(ordered_topics(html),['冬','AI'])
