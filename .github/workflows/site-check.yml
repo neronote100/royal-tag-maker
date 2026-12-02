@@ -40,6 +40,22 @@ jobs:
               assert sum(1 for _ in csv.reader(f))==data['count']+1
           for r in json.loads((p/'categories.json').read_text()):
               assert (p/r['path']).is_file()
+          manifest=json.loads((p/'ai-manifest.json').read_text())
+          assert manifest['count']==data['count']
+          for g in manifest['groups']:
+              actual=[]
+              for part in g['parts']:
+                  lines=(p/part['path']).read_text().splitlines()
+                  assert len(lines)-3==part['count']<=35
+                  assert lines[-1]==f"END {part['count']} rows"
+                  assert json.loads(lines[1])==manifest['fields']
+                  rows=[json.loads(line) for line in lines[2:-1]]
+                  assert all(len(row)==len(manifest['fields']) for row in rows)
+                  actual.extend(row[0] for row in rows)
+              assert len(actual)==g['count']==len(set(actual))
+              if g['key']=='all':
+                  assert set(actual)=={r['tag'] for r in data['tags']}
+          assert (p/'ai-index.txt').read_text().strip().endswith(f"END {len(manifest['groups'])} groups")
           for file in ('index.html','style.css','app.js'):
               assert (p/file).is_file()
           print('Validated',data['count'],'tags and site files')
