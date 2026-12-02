@@ -1,0 +1,51 @@
+name: Royal Tag Site Check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'build_site.py'
+      - 'collect.py'
+      - 'test_*.py'
+      - '.github/workflows/site-check.yml'
+permissions:
+  contents: read
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest -v
+      - run: python build_site.py
+      - run: node --check site/app.js
+      - name: Validate published data
+        run: |
+          python - <<'PY'
+          import json,csv
+          from pathlib import Path
+          p=Path('public')
+          data=json.loads((p/'tags.json').read_text())
+          compact=json.loads((p/'ai.json').read_text())
+          assert data['count']==len(data['tags'])==len(compact['rows'])
+          assert all(len(row)==len(compact['columns']) for row in compact['rows'])
+          assert len({r['tag'] for r in data['tags']})==data['count']
+          assert all(r['trend_score'] is None or 0<=r['trend_score']<=100 for r in data['tags'])
+          with (p/'tags.csv').open(encoding='utf-8-sig') as f:
+              assert sum(1 for _ in csv.reader(f))==data['count']+1
+          for r in json.loads((p/'categories.json').read_text()):
+              assert (p/r['path']).is_file()
+          for file in ('index.html','style.css','app.js'):
+              assert (p/file).is_file()
+          print('Validated',data['count'],'tags and site files')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: royal-tag-site
+          path: public/
+          retention-days: 3
