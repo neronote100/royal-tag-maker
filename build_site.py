@@ -4,9 +4,27 @@ from pathlib import Path
 from datetime import date, timedelta
 ROOT=Path(__file__).resolve().parent
 
+# Editorial classification for scoring, not official note taxonomy.
+GENRE_GROUPS={"暮らし・日常":["ライフスタイル","住まい・暮らし","レビュー","健康・医療","子育て","恋愛・結婚・離婚","占い・心理","ペット","美容","ファッション"],"社会・公共":["社会問題・時事","国内ニュース","人物・社会","地域・行政"],"ビジネス・経済":["政治・経済","ビジネス","投資・マネー"],"科学・IT":["科学・テクノロジー","コンピュータ・IT","AI・機械学習","AI","プログラミング","ガジェット"],"エンタメ":["エンタメ全般","マンガ","アニメ","映画・ドラマ","ゲーム","音楽"],"スポーツ":["スポーツ","野球","サッカー","競馬","競輪","ボートレース"],"趣味・お出かけ":["ホビー","旅行・お出かけ","料理・グルメ","アウトドア"],"創作・アート":["やってみた","創作全般","小説","デザイン","DIY","ハンドメイド","写真","アート・デザイン","文学・文芸"],"学び・キャリア":["キャリア","インタビュー・対談","教育・学び","人文・思想","語学","本レビュー"]}
+GENRES={cat:genre for genre,cats in GENRE_GROUPS.items() for cat in cats}
+ALIASES={'AI（追加ページ）':'AI'}
+
+def canonical_categories(cats):
+    return sorted({ALIASES.get(c,c) for c in cats})
+
+def genre_names(cats):
+    return sorted({GENRES[c] for c in canonical_categories(cats) if c in GENRES})
+
+def normalize_snapshot(s):
+    pages={}
+    for c,ns in s['pages'].items():
+        target=pages.setdefault(ALIASES.get(c,c),[])
+        target.extend(n for n in ns if n not in target)
+    return {**s,'pages':pages}
+
 def report(state):
     tags=state['tags']
-    snapshots=state.get('topic_observations',{})
+    snapshots={d:normalize_snapshot(s) for d,s in state.get('topic_observations',{}).items()}
     day=state.get('topic_snapshot_date') or state['last_collection']['day']
     today=date.fromisoformat(day)
     recent=[(d,s) for d,s in sorted(snapshots.items()) if s.get('complete') and 0 <= (today-date.fromisoformat(d)).days < 7]
@@ -36,7 +54,8 @@ def report(state):
     rows=[]
     for n,t in tags.items():
         old=t.get('topic_days',[])
-        cats=sorted(c for c,_ in latest.get(n,[])) if current else (t['topic_categories'] if day in old else [])
+        cats=canonical_categories(c for c,_ in latest.get(n,[])) if current else (canonical_categories(t['topic_categories']) if day in old else [])
+        genres=genre_names(cats)
         positions=[v for _,v in latest.get(n,[])]
         rank=round(100*max(positions)) if positions else None
         frequency=round(100*rcount.get(n,0)/len(recent)) if recent else None
@@ -45,15 +64,17 @@ def report(state):
         last=old[-1] if old else None
         freshness=max(0,100-10*(today-date.fromisoformat(last)).days) if last else None
         cross=min(100,round(len(cats)*100/5)) if cats else (0 if current and current.get('complete') else None)
-        parts=[(frequency,25),(None if momentum is None else max(0,momentum),30),(rank,20),(cross,15),(freshness,10)]
+        # Reward genuinely different fields more than repeated adjacent pages.
+        breadth=min(100,round(len(genres)*100/4)) if genres else (0 if current and current.get('complete') else None)
+        parts=[(frequency,25),(None if momentum is None else max(0,momentum),30),(rank,20),(cross,5),(breadth,10),(freshness,10)]
         usable=[(v,w) for v,w in parts if v is not None]
         score=round(sum(v*w for v,w in usable)/sum(w for v,w in usable)) if usable else None
         kind='急上昇' if momentum is not None and momentum>=25 else '下降' if momentum is not None and momentum<=-25 else '定番' if len(month)>=10 and monthly is not None and monthly>=70 else '注目候補' if cats else '履歴のみ'
         # A missing listing is not proof of contest closure.
         official='listed' if t['contest_current'] else 'previously_listed' if t['contest_ever'] else 'none'
-        rows.append(dict(tag=n,trend_score=score,momentum=momentum,frequency7=frequency,frequency30=monthly,position_score=rank,categories=cats,all_categories=t['topic_categories'],congrats=bool(t['congrats_reported']),contest=official,last_seen=t['last_seen'],last_topic=last,kind=kind,first_seen=t['first_seen'],hashtag_verified=t.get('hashtag_usable_verified'),score_weight=sum(w for _,w in usable),topic_days=old[-30:],trend_history=[[d,s['scores'][n]] for d,s in sorted(snapshots.items()) if n in s.get('scores',{})][-30:]))
+        rows.append(dict(tag=n,trend_score=score,momentum=momentum,frequency7=frequency,frequency30=monthly,position_score=rank,categories=cats,all_categories=canonical_categories(t['topic_categories']),raw_categories=t['topic_categories'],genres=genres,all_genres=genre_names(t['topic_categories']),observed_page_count=len(cats) if current else None,category_count=len(cats),genre_count=len(genres),congrats=bool(t['congrats_reported']),contest=official,last_seen=t['last_seen'],last_topic=last,kind=kind,first_seen=t['first_seen'],hashtag_verified=t.get('hashtag_usable_verified'),score_weight=sum(w for _,w in usable),topic_days=old[-30:],trend_history=[[d,s['scores'][n]] for d,s in sorted(snapshots.items()) if n in s.get('scores',{})][-30:]))
     rows.sort(key=lambda r:(r['trend_score'] is None,-(r['trend_score'] or 0),r['tag']))
-    return dict(schema=1,as_of=state.get('last_collection',{}).get('day',day),topic_as_of=day,count=len(rows),history_days=len(month),comparison_ready=compare,recent_days=len(recent),prior_days=len(prior),collection=state.get('last_collection',{}),legacy=current is None,weights=dict(frequency7=25,momentum=30,position=20,cross_category=15,freshness=10),notes='掲載データの指標。閲覧数・スキ・コングラ獲得確率ではない。欠測項目は除外して再配点。順位は観測順であり公式順位ではない。過去掲載は終了確定ではない。',tags=rows)
+    return dict(schema=2,as_of=state.get('last_collection',{}).get('day',day),topic_as_of=day,count=len(rows),history_days=len(month),comparison_ready=compare,recent_days=len(recent),prior_days=len(prior),collection=state.get('last_collection',{}),legacy=current is None,weights=dict(frequency7=25,momentum=30,position=20,cross_category=5,cross_genre=10,freshness=10),genre_groups=GENRE_GROUPS,notes='ジャンルは独自9分類。AI（追加ページ）はAIに統合。初期値は累積カテゴリで、同日掲載ページ数は未確認。掲載データの指標。閲覧数・スキ・コングラ獲得確率ではない。欠測項目は除外して再配点。順位は観測順であり公式順位ではない。過去掲載は終了確定ではない。',tags=rows)
 
 def write_site():
     state=json.loads((ROOT/'data/master.json').read_text(encoding='utf-8'))
@@ -61,7 +82,7 @@ def write_site():
     out=ROOT/'public'
     shutil.copytree(ROOT/'site',out,dirs_exist_ok=True)
     (out/'tags.json').write_text(json.dumps(d,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
-    cols=['tag','trend_score','momentum','frequency7','frequency30','position_score','categories','congrats','contest','last_seen','kind','score_weight']
+    cols=['tag','trend_score','momentum','frequency7','frequency30','position_score','categories','congrats','contest','last_seen','kind','score_weight','category_count','genre_count','genres','observed_page_count']
     def csvfile(path,rows):
         with path.open('w',encoding='utf-8-sig',newline='') as f:
             w=csv.writer(f);w.writerow(cols)
@@ -85,7 +106,7 @@ def write_site():
     ai_dir=out/'ai'
     ai_dir.mkdir(exist_ok=True)
     manifest=[]
-    fields=['tag','trend_score','momentum','congrats','contest','score_weight']
+    fields=['tag','trend_score','momentum','congrats','contest','score_weight','category_count','genre_count']
     def pack(key,label,rows,chunk_size=35):
         chunks=[]
         for i in range(0,len(rows),chunk_size):
@@ -107,7 +128,7 @@ def write_site():
     # Short index uses predictable paths, not the full manifest.
     guide=[f"ROYAL TAG MAKER | as_of={d['as_of']} | count={d['count']} | comparison_ready={d['comparison_ready']}",
            '各グループは最大35件/ページ。URL: ai/{key}-{page}.txt (page=1..parts)。各行はJSON配列。末尾 END 件数 を確認。',
-           'columns: '+','.join(fields),'trend_scoreとmomentumは観測指標、null=未計測。score_weight=評価可能な配点合計。congrats=falseは未報告。contest=listedは公式一覧掲載、previously_listedは過去掲載（終了確定ではない）。',
+           'columns: '+','.join(fields),'trend_scoreとmomentumは観測指標、null=未計測。score_weight=評価可能な配点合計。category_count=重複除外カテゴリ数、genre_count=独自9分類の横断数（初期は累積カテゴリの暫定値）。congrats=falseは未報告。contest=listedは公式一覧掲載、previously_listedは過去掲載（終了確定ではない）。',
            'key | label | count | parts']
     guide += [f"{g['key']} | {g['label']} | {g['count']} | {len(g['parts'])}" for g in manifest]
     (out/'ai-index.txt').write_text('\n'.join(guide)+f"\nEND {len(manifest)} groups\n",encoding='utf-8')
