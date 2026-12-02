@@ -126,7 +126,11 @@ def collect_topics_browser(pages, robots):
                         if stable>=3: break
                     if limited: raise RuntimeError(f'access limited: HTTP {limited[-1]}')
                     print(f'BROWSER {p["category"]}: extracted={len(found)}, blocked groups={sorted(blocked_paths)}',flush=True)
-                    if not found and p.get('topics'): raise RuntimeError('No public heading links after rendering')
+                    if not found and p.get('topics'):
+                        if p['url']==BASE+'/topic/challenge':
+                            print('INFO challenge is a special curated page, no topic heading links',flush=True)
+                        else:
+                            raise RuntimeError('No public heading links after rendering')
                     for n in found: topicmap.setdefault(n,set()).add(p['category'])
                     if found: completed+=1
                 except Exception as e:
