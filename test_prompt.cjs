@@ -36,3 +36,7 @@ console.log('Full prompt:',packed.length,'UTF-16 chars;',Buffer.byteLength(packe
 console.log('Original per-tag JSON rows:',raw.length,'chars; grouped rows:',p.compact(all).length,'chars; reduction:',(100*(1-p.compact(all).length/raw.length)).toFixed(1)+'%');
 console.log('No official:',noOfficial.length,'tags; lightweight example:',light.length,'tags;',p.inline(data,{...options,categories:cats}).length,'chars');
 console.log('All exact names and score metadata round-trip verified');
+
+const rankedFixture={...data,tags:data.tags.map((r,i)=>i===0?{...r,official_trend_rank:1}:r)};
+assert(p.inline(rankedFixture,options).includes(JSON.stringify([[1,data.tags[0].tag]])));
+assert(p.urlPrompt(options,'https://example.org/').includes('trending'));
