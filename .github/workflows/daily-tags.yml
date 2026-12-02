@@ -1,8 +1,15 @@
 name: Royal Tag Daily
 on:
   schedule:
-    - cron: '0 21 * * *'
+    # JST 05:17, 06:37, 07:17 (avoid peak minute 00)
+    - cron: '17 20 * * *'
+    - cron: '37 21 * * *'
+    - cron: '17 22 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/daily-tags.yml'
 env:
   ROYAL_SITE_URL: ${{ vars.ROYAL_SITE_URL }}
 permissions:
@@ -24,8 +31,6 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - run: python -m unittest -v
-      - name: Install Chromium
-        run: python -m playwright install --with-deps chromium
       - name: Check configuration
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
@@ -60,9 +65,32 @@ jobs:
           chmod +x /tmp/save-tags.sh
       - name: Persist retry status
         run: /tmp/save-tags.sh 'Record notification retry'
+      - name: Check whether today's collection is already delivered
+        id: daily
+        run: |
+          python - <<'PY'
+          import json, os
+          from datetime import datetime, timedelta, timezone
+          from pathlib import Path
+          today = datetime.now(timezone(timedelta(hours=9))).date().isoformat()
+          master = Path('data/master.json')
+          pending = Path('data/pending.json')
+          day = json.loads(master.read_text(encoding='utf-8')).get('last_collection', {}).get('day') if master.exists() else None
+          needed = day != today or pending.exists()
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write('needed=' + str(needed).lower() + '\n')
+          print(f'JST today={today}; last collection={day}; pending={pending.exists()}; collect={needed}')
+          if not needed:
+              print('Today already collected and notification recorded; skip duplicate run.')
+          PY
+      - name: Install Chromium
+        if: steps.daily.outputs.needed == 'true'
+        run: python -m playwright install --with-deps chromium
       - name: Collect
+        if: steps.daily.outputs.needed == 'true'
         run: python collect.py collect
       - name: Backup collected data
+        if: steps.daily.outputs.needed == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: royal-tag-master-${{ github.run_id }}-${{ github.run_attempt }}
@@ -72,12 +100,16 @@ jobs:
           retention-days: 3
           if-no-files-found: error
       - name: Save data before delivery
+        if: steps.daily.outputs.needed == 'true'
         run: /tmp/save-tags.sh 'Update tag master'
       - name: Notify Discord
+        if: steps.daily.outputs.needed == 'true'
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: python collect.py notify
       - name: Record notification delivery
+        if: steps.daily.outputs.needed == 'true'
         run: /tmp/save-tags.sh 'Record Discord delivery'
       - name: Verify full collection
+        if: steps.daily.outputs.needed == 'true'
         run: python collect.py verify
