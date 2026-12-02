@@ -287,12 +287,12 @@ def message(d):
     def show(xs,limit=8):
         return '、'.join('#'+x[:60] for x in xs[:limit])+(f' ほか{len(xs)-limit}件' if len(xs)>limit else '') if xs else 'なし'
     site=os.environ.get('ROYAL_SITE_URL','').strip()
-    if urlsplit(site).scheme!='https': site=''
+    if urlsplit(site).scheme!='https': site='https://royal-tag-maker.nero-prince.workers.dev/'
     trend=d.get('official_trend')
     if trend:
-        ranks='\\n'.join(f'{i}位 #{n[:100]}' for i,n in enumerate(trend['ranks'],1))
+        ranks='\n'.join(f'{i}位 #{n[:100]}' for i,n in enumerate(trend['ranks'],1))
         if trend['previous_day']:
-            ranks+=f"\\n新規ランクイン: {show(trend['entered'],5)} / 圏外: {show(trend['left'],5)}（前回 {trend['previous_day']} 比）"
+            ranks+=f"\n新規ランクイン: {show(trend['entered'],5)} / 圏外: {show(trend['left'],5)}（前回 {trend['previous_day']} 比）"
     else: ranks='取得できず（本日の順位は未確認）'
     return (f"🌙 ROYAL TAG MAKER｜{d['day']}\n"
             f"累計 {d['total']}種類 ／ 新規 +{len(d['new'])}種類\n"
