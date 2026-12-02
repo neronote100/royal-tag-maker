@@ -4,7 +4,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit, unquote
 from urllib.robotparser import RobotFileParser
 import requests
-from build_site import report
+from build_site import report, canonical_categories
 from bs4 import BeautifulSoup
 
 DATA = Path(__file__).resolve().parent / 'data'
@@ -77,7 +77,7 @@ def parse_contests(html):
 def init(seed):
     tags={}
     for t in seed['tags']:
-        tags[t['name']]=dict(first_seen=seed['as_of'],last_seen=seed['as_of'],contest_ever=t['contest_list_member'],contest_current=t['contest_list_member'],congrats_reported=t['congrats_reported'],topic_categories=t['topic_categories'],topic_days=[seed['as_of']] if t['topic_categories'] else [],hashtag_usable_verified=t.get('hashtag_usable_verified'))
+        tags[t['name']]=dict(first_seen=seed['as_of'],last_seen=seed['as_of'],contest_ever=t['contest_list_member'],contest_current=t['contest_list_member'],congrats_reported=t['congrats_reported'],topic_categories=canonical_categories(t['topic_categories']),topic_days=[seed['as_of']] if t['topic_categories'] else [],hashtag_usable_verified=t.get('hashtag_usable_verified'))
     return dict(tags=tags,contest_snapshot_date=seed['as_of'],topic_snapshot_date=seed['as_of'])
 
 def merge(state,contests,topicmap,day):
@@ -88,7 +88,7 @@ def merge(state,contests,topicmap,day):
         t=tags.setdefault(n,dict(first_seen=day,last_seen=day,contest_ever=False,contest_current=False,congrats_reported=False,topic_categories=[],topic_days=[],hashtag_usable_verified=None))
         t['last_seen']=day
         if n in topicmap:
-            t['topic_categories']=sorted(set(t['topic_categories'])|topicmap[n])
+            t['topic_categories']=canonical_categories(set(t['topic_categories'])|topicmap[n])
             t['topic_days']=sorted(set(t['topic_days'])|{day})
     if contests is not None:
         for n,t in tags.items():
