@@ -38,7 +38,13 @@ def parse_topics(html):
         if p and p.name=='a' and p.get('href'): links.append(p)
         for a in links:
             n=taglink(a['href'])
-            if n and normalize(h.get_text(' ',strip=True))==n: names.add(n)
+            if n and (h.name=='h2' or normalize(h.get_text(' ',strip=True))==n): names.add(n)
+    # Some category cards use a separate link below their section heading.
+    headings={normalize(h.get_text(' ',strip=True)) for h in soup.select('h2')}
+    for a in soup.select('a[href]'):
+        n=taglink(a['href'])
+        if n and n in headings and normalize(a.get_text(' ',strip=True)) in (n,'もっとみる','もっと見る'):
+            names.add(n)
     return names
 
 def parse_contests(html):
@@ -77,31 +83,40 @@ def collect():
     session.headers['User-Agent']=UA
     r=session.get(BASE+'/robots.txt',timeout=20,allow_redirects=False)
     if r.status_code!=200: raise RuntimeError('robots.txt unavailable')
-    robots=RobotFileParser(); robots.parse(r.text.splitlines())
+    robots=RobotFileParser(); robots.parse(r.content.decode('utf-8-sig', errors='strict').splitlines())
     def get(url):
         if not robots.can_fetch(UA,url): raise RuntimeError('robots.txt disallows URL')
         time.sleep(2)
         r=session.get(url,timeout=20,allow_redirects=False)
-        if r.status_code in (403,429,503): raise SystemExit('Access limited; stop crawl')
-        if r.status_code!=200: raise RuntimeError(f'HTTP {r.status_code}')
-        return r.text
+        if r.status_code in (403,429,503): raise SystemExit(f'HTTP {r.status_code} {urlsplit(url).path}: access limited; stop crawl')
+        if r.status_code!=200: raise RuntimeError(f'HTTP {r.status_code} {urlsplit(url).path}')
+        print(f'GET {urlsplit(url).path}: HTTP {r.status_code}, bytes={len(r.content)}, type={r.headers.get("Content-Type", "unknown")}, encoding={r.encoding}', flush=True)
+        # note pages are UTF-8; do not let requests default to ISO-8859-1.
+        return r.content.decode('utf-8-sig', errors='strict')
     day=datetime.now(JST).date().isoformat()
     errors=[]
     try:
         contests=parse_contests(get(BASE+'/contests'))
+        print(f'Contest headings: {len(contests)}', flush=True)
         if len(contests)<50: raise RuntimeError('Unexpectedly small contest list')
     except Exception as e:
-        contests=None; errors.append(f'コンテスト: {type(e).__name__}')
+        contests=None; errors.append(f'コンテスト: {type(e).__name__}: {e}')
+        print(f'WARNING {errors[-1]}', flush=True)
     topicmap={}
     pages=seed['categories']+[{'category':'AI','url':seed['additional_topic_page']['url']}]
     for p in pages:
         try:
-            found=parse_topics(get(p['url']))
+            html=get(p['url'])
+            found=parse_topics(html)
+            soup=BeautifulSoup(html,'html.parser')
+            print(f'CATEGORY {p["category"]}: headings={len(soup.select("h2"))}, tag_links={sum(1 for a in soup.select("a[href]") if taglink(a["href"]))}, extracted={len(found)}', flush=True)
             if not found and p.get('topics'): raise RuntimeError('No heading links found')
             for n in found: topicmap.setdefault(n,set()).add(p['category'])
         except Exception as e:
-            errors.append(f"{p['category']}: {type(e).__name__}")
-    if not topicmap: raise RuntimeError('No topic data extracted; preserve old state')
+            errors.append(f"{p['category']}: {type(e).__name__}: {e}")
+            print(f'WARNING {errors[-1]}', flush=True)
+    if not topicmap:
+        raise RuntimeError(f'No topic data extracted; preserve old state. Warnings: {len(errors)}; contest headings: {len(contests) if contests is not None else "unavailable"}. See GET and CATEGORY logs above.')
     diff=merge(state,contests,topicmap,day)
     diff['errors']=errors
     save(STATE,state); save(PENDING,diff)
