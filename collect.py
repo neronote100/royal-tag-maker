@@ -25,11 +25,13 @@ def normalize(s):
 
 def taglink(href):
     u=urlsplit(urljoin(BASE,href))
-    if u.hostname=='note.com' and u.path.startswith('/tag/'):
-        n=unquote(u.path.removeprefix('/tag/')).strip('/')
-        if n and '/' not in n: return normalize(n)
+    if u.hostname=='note.com':
+        for prefix in ('/tag/','/interests/','/hashtag/'):
+            if u.path.startswith(prefix):
+                n=unquote(u.path.removeprefix(prefix)).strip('/')
+                if n and '/' not in n: return normalize(n)
 
-def parse_topics(html):
+def parse_topics(html, category_url=''):
     soup=BeautifulSoup(html,'html.parser')
     names=set()
     for h in soup.select('h2,h3'):
@@ -45,6 +47,16 @@ def parse_topics(html):
         n=taglink(a['href'])
         if n and n in headings and normalize(a.get_text(' ',strip=True)) in (n,'もっとみる','もっと見る'):
             names.add(n)
+    # Special editorial pages use linked cards rather than linked headings.
+    # Restrict to the main content; global trending/sidebar links are not category topics.
+    if urlsplit(category_url).path in ('/topic/keiba','/topic/keirin'):
+        for a in soup.select('#main-content a[href][aria-label]'):
+            u=urlsplit(urljoin(BASE,a['href']))
+            if not u.path.startswith(('/tag/','/hashtag/')): continue
+            n=taglink(a['href'])
+            label=normalize(a.get('aria-label',''))
+            if n and (label==n or (urlsplit(category_url).path=='/topic/keiba' and n in label and '投票ページ' in label)):
+                names.add(n)
     return names
 
 def parse_contests(html):
@@ -110,27 +122,27 @@ def collect_topics_browser(pages, robots):
                     res=page.goto(p['url'],wait_until='domcontentloaded',timeout=18000)
                     if res is None or res.status!=200: raise RuntimeError(f'HTTP {res.status if res else "unknown"}')
                     try:
-                        page.locator('h2 a[href*="/tag/"], h3 a[href*="/tag/"]').first.wait_for(timeout=8000)
+                        selector='h2 a[href*="/tag/"], h3 a[href*="/tag/"], h2 a[href*="/interests/"], h2 a[href*="/hashtag/"]'
+                        if urlsplit(p['url']).path in ('/topic/keiba','/topic/keirin'):
+                            selector+=', #main-content a[href*="/tag/"][aria-label], #main-content a[href*="/hashtag/"][aria-label]'
+                        page.locator(selector).first.wait_for(timeout=8000)
                     except PWTimeout:
                         pass
-                    found=parse_topics(page.content())
+                    found=parse_topics(page.content(),p['url'])
                     # Scroll the public page only; stop once stable or after a bounded number of steps.
                     stable=0
                     for _ in range(12 if found else 0):
                         if limited: break
                         page.evaluate('window.scrollTo(0, document.documentElement.scrollHeight)')
                         page.wait_for_timeout(800)
-                        new=parse_topics(page.content())-found
+                        new=parse_topics(page.content(),p['url'])-found
                         if new: found.update(new); stable=0
                         else: stable+=1
                         if stable>=3: break
                     if limited: raise RuntimeError(f'access limited: HTTP {limited[-1]}')
                     print(f'BROWSER {p["category"]}: extracted={len(found)}, blocked groups={sorted(blocked_paths)}',flush=True)
                     if not found and p.get('topics'):
-                        if p['url']==BASE+'/topic/challenge':
-                            print('INFO challenge is a special curated page, no topic heading links',flush=True)
-                        else:
-                            raise RuntimeError('No public heading links after rendering')
+                        raise RuntimeError('No public heading links after rendering')
                     for n in found: topicmap.setdefault(n,set()).add(p['category'])
                     if found: completed+=1
                 except Exception as e:
