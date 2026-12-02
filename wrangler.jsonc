@@ -1,0 +1,8 @@
+{
+  "name": "royal-tag-maker",
+  "compatibility_date": "2026-12-02",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public"
+  }
+}
