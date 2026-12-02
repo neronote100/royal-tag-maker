@@ -35,10 +35,20 @@ $('copyPack').addEventListener('click',()=>{
  copyText(RoyalPrompt.inline(dataset,options(chosen)),'軽量版プロンプト（'+RoyalPrompt.selectRows(dataset,options(chosen)).length+'件）');
 });
 function node(tag,text,cls){const el=document.createElement(tag);if(text!==null)el.textContent=text;if(cls)el.className=cls;return el;}
+function renderOfficialTrend(){
+ const t=dataset.official_trend||{}, box=$('officialTrendRows');
+ box.replaceChildren();
+ $('officialTrendStatus').textContent=t.current?'観測日 '+t.as_of:t.as_of?'今回未確認・最終観測 '+t.as_of+'（参考）':'初回収集待ち';
+ for(const [i,tag] of (t.tags||[]).entries()){
+  const row=node('div',null,'row'),a=node('a',(i+1)+'位　#'+tag,'tag');
+  a.href='https://note.com/tag/'+encodeURIComponent(tag);a.target='_blank';a.rel='noopener';
+  row.append(a);box.append(row);
+ }
+}
 function render(){
  if(!dataset)return;
  const q=$('search').value.normalize('NFKC').toLowerCase().trim(),cat=$('category').value,f=$('filter').value,s=$('sort').value;
- const list=dataset.tags.filter(r=>(!q||[r.tag,...r.all_categories].join(' ').normalize('NFKC').toLowerCase().includes(q))&&(!cat||r.all_categories.includes(cat))&&(f==='all'||f==='current'&&r.categories.length||f==='rising'&&r.kind==='急上昇'||f==='wins'&&r.congrats||f==='official'&&r.contest==='listed'));
+ const list=dataset.tags.filter(r=>(!q||[r.tag,...r.all_categories].join(' ').normalize('NFKC').toLowerCase().includes(q))&&(!cat||r.all_categories.includes(cat))&&(f==='all'||f==='current'&&r.categories.length||f==='officialTrend'&&r.official_trend_rank||f==='rising'&&r.kind==='急上昇'||f==='wins'&&r.congrats||f==='official'&&r.contest==='listed'));
  const score=r=>s==='momentum'?r.momentum:s==='category'?r.category_count:s==='genre'?r.genre_count:r.trend_score;
  list.sort((a,b)=>s==='fresh'?b.last_seen.localeCompare(a.last_seen):(score(b)??-Infinity)-(score(a)??-Infinity)||a.tag.localeCompare(b.tag,'ja'));
  const rows=$('rows');rows.replaceChildren();
@@ -47,7 +57,7 @@ function render(){
   right.append(node('small','注目度 / 100'));
   const name=node('a','#'+r.tag,'tag');name.href='https://note.com/hashtag/'+encodeURIComponent(r.tag);name.target='_blank';name.rel='noopener';
   left.append(name,node('div',(r.categories.length?r.categories.join(' / '):'直近掲載なし・未確認')+'｜'+r.category_count+'カテゴリ / '+r.genre_count+'ジャンル｜最終 '+r.last_seen,'meta'));
-  for(const t of [r.kind,r.congrats?'🏆 獲得報告あり':null,r.contest==='listed'?'公式一覧掲載':r.contest==='previously_listed'?'過去公式掲載':null].filter(Boolean))left.append(node('span',t,'pill'));
+  for(const t of [r.official_trend_rank?'🔥 公式急上昇 '+r.official_trend_rank+'位':null,r.kind,r.congrats?'🏆 獲得報告あり':null,r.contest==='listed'?'公式一覧掲載':r.contest==='previously_listed'?'過去公式掲載':null].filter(Boolean))left.append(node('span',t,'pill'));
   const d=node('details',null);d.append(node('summary','評価の内訳'),node('p','7日掲載率 '+(r.frequency7??'未計測')+' / 30日掲載率 '+(r.frequency30??'未計測')+' / 前週差 '+(r.momentum??'未計測')+' / 観測順 '+(r.position_score??'未計測')+' / 評価可能重み '+r.score_weight+'/100 / 初回 '+r.first_seen+' / 履歴カテゴリ '+r.all_categories.join('・')));
   d.append(node('p','掲載ページ数: '+(r.observed_page_count??'未確認')+' / 実質カテゴリ数: '+r.category_count+' / 横断ジャンル: '+(r.genres.join('・')||'なし・未確認')));
   if(r.topic_days?.length)d.append(node('p','掲載日: '+r.topic_days.join('、')));if(r.trend_history?.length)d.append(node('p','注目度履歴: '+r.trend_history.map(([day,score])=>day+' '+score+'点').join(' / ')));left.append(d);item.append(left,right);rows.append(item);
@@ -64,6 +74,7 @@ async function load(){
   const res=await fetch('tags.json',{cache:'no-cache'});if(!res.ok)throw Error('HTTP '+res.status);dataset=await res.json();
   if(!Array.isArray(dataset.tags)||dataset.count!==dataset.tags.length)throw Error('件数不一致');
   updatePrompt();
+  renderOfficialTrend();
   $('total').textContent=dataset.count.toLocaleString();$('wins').textContent=dataset.tags.filter(r=>r.congrats).length;$('days').textContent=dataset.history_days;
   const c=dataset.collection;$('status').textContent='最終更新 '+dataset.as_of+' ｜ トピック '+(c.topic_pages_ok??'—')+'/'+(c.topic_pages_total??'—')+'ページ ｜ 警告 '+(c.errors?.length??'—')+'件';
   $('notice').textContent=(dataset.comparison_ready?'前週比較が可能です。':'比較履歴蓄積中。急上昇判定は未確定です。')+(dataset.legacy?' 初期データは重複除外済み累積カテゴリの暫定値。同日掲載ページ数は未確認。':'')+' 掲載指標であり、実際の閲覧数・スキ・獲得確率ではありません。';
