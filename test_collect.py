@@ -11,6 +11,11 @@ class Test(unittest.TestCase):
         self.assertEqual(parse_topics(html.encode('utf-8').decode('utf-8-sig')),{'大掃除'})
     def test_contests(self):
         self.assertEqual(parse_contests('<h3>#今日やったこと</h3><h5>#自己紹介</h5>'),{'今日やったこと','自己紹介'})
+    def test_partial_contest_preserves_topic_snapshot(self):
+        s=init(read(SEED)); prior=s['topic_snapshot_date']
+        merge(s,{'公式テスト'}, {}, '2026-12-03')
+        self.assertEqual(s['topic_snapshot_date'],prior)
+        self.assertTrue(s['tags']['公式テスト']['contest_current'])
     def test_merge(self):
         s=init(read(SEED)); prev=len(s['tags']); d=merge(s,{'テスト公式'},{'テスト新規':{'創作'}},'2026-12-03')
         self.assertEqual(d['total'],prev+2); self.assertTrue(s['tags']['テスト公式']['contest_current'])
