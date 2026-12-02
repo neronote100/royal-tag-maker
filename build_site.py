@@ -81,5 +81,35 @@ def write_site():
     (out/'categories.json').write_text(json.dumps(index,ensure_ascii=False),encoding='utf-8')
     # Compact AI data: column definitions + positional records.
     (out/'ai.json').write_text(json.dumps({**{k:v for k,v in d.items() if k!='tags'},'columns':cols,'rows':[[r[k] for k in cols] for r in d['tags']]},ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+    # AI-friendly, bounded plain-text pages. Keep full exports for offline use.
+    ai_dir=out/'ai'
+    ai_dir.mkdir(exist_ok=True)
+    manifest=[]
+    fields=['tag','trend_score','momentum','congrats','contest','score_weight']
+    def pack(key,label,rows,chunk_size=35):
+        chunks=[]
+        for i in range(0,len(rows),chunk_size):
+            part=rows[i:i+chunk_size]
+            path=f'ai/{key}-{i//chunk_size+1}.txt'
+            # JSON lines keep delimiters inside tag names unambiguous.
+            head=f"ROYAL TAG MAKER | {d['as_of']} | {label} | {len(part)} rows | part {i//chunk_size+1}/{(len(rows)+chunk_size-1)//chunk_size}"
+            payload='\n'.join([head,json.dumps(fields,ensure_ascii=False),*[json.dumps([r[k] for k in fields],ensure_ascii=False,separators=(',',':')) for r in part],f'END {len(part)} rows'])+'\n'
+            (out/path).write_text(payload,encoding='utf-8')
+            chunks.append({'path':path,'count':len(part)})
+        manifest.append({'key':key,'label':label,'count':len(rows),'parts':chunks})
+    for i,cat in enumerate(cats):
+        pack(f'c{i}',cat,[r for r in d['tags'] if cat in r['all_categories']])
+    pack('wins','コングラ報告実績',[r for r in d['tags'] if r['congrats']])
+    pack('official','公式一覧掲載',[r for r in d['tags'] if r['contest']=='listed'])
+    pack('general','カテゴリ未分類・公式枠除外',[r for r in d['tags'] if not r['all_categories'] and r['contest']!='listed'])
+    pack('all','全タグ候補',d['tags'])
+    (out/'ai-manifest.json').write_text(json.dumps({'as_of':d['as_of'],'count':d['count'],'fields':fields,'groups':manifest},ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+    # Short index uses predictable paths, not the full manifest.
+    guide=[f"ROYAL TAG MAKER | as_of={d['as_of']} | count={d['count']} | comparison_ready={d['comparison_ready']}",
+           '各グループは最大35件/ページ。URL: ai/{key}-{page}.txt (page=1..parts)。各行はJSON配列。末尾 END 件数 を確認。',
+           'columns: '+','.join(fields),'trend_scoreとmomentumは観測指標、null=未計測。score_weight=評価可能な配点合計。congrats=falseは未報告。contest=listedは公式一覧掲載、previously_listedは過去掲載（終了確定ではない）。',
+           'key | label | count | parts']
+    guide += [f"{g['key']} | {g['label']} | {g['count']} | {len(g['parts'])}" for g in manifest]
+    (out/'ai-index.txt').write_text('\n'.join(guide)+f"\nEND {len(manifest)} groups\n",encoding='utf-8')
     print(f"Built {d['count']} tags, {len(cats)} category files; history {d['history_days']} days")
 if __name__=='__main__': write_site()
