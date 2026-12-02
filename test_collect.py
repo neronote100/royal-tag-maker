@@ -26,6 +26,13 @@ class Test(unittest.TestCase):
         merge(s,{'公式テスト'}, {}, '2026-12-03')
         self.assertEqual(s['topic_snapshot_date'],prior)
         self.assertTrue(s['tags']['公式テスト']['contest_current'])
+    def test_category_alias_not_reintroduced(self):
+        seed=read(SEED)
+        seed['tags'].append({'name':'別名テスト','topic_categories':['AI','AI（追加ページ）'],'contest_list_member':False,'congrats_reported':False})
+        s=init(seed)
+        self.assertEqual(s['tags']['別名テスト']['topic_categories'],['AI'])
+        merge(s,None,{'別名テスト':{'AI（追加ページ）','AI'}},'2026-12-03')
+        self.assertEqual(s['tags']['別名テスト']['topic_categories'],['AI'])
     def test_merge(self):
         s=init(read(SEED)); prev=len(s['tags']); d=merge(s,{'テスト公式'},{'テスト新規':{'創作'}},'2026-12-03')
         self.assertEqual(d['total'],prev+2); self.assertTrue(s['tags']['テスト公式']['contest_current'])
