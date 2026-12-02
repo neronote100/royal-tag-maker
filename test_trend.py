@@ -1,6 +1,6 @@
 import unittest
 from datetime import date,timedelta
-from build_site import report
+from build_site import report,canonical_categories,genre_names,normalize_snapshot
 from collect import ordered_topics
 
 class TrendTests(unittest.TestCase):
@@ -28,6 +28,22 @@ class TrendTests(unittest.TestCase):
         self.assertEqual(ai['kind'],'急上昇')
         self.assertEqual(ai['position_score'],100)
         self.assertEqual(ai['score_weight'],100)
+    def test_alias_and_genre_breadth(self):
+        s=self.state()
+        cats=['AI','AI（追加ページ）','AI・機械学習','DIY','コンピュータ・IT','デザイン','ビジネス','プログラミング','科学・テクノロジー']
+        s['tags']['AI']['topic_categories']=cats
+        r=next(t for t in report(s)['tags'] if t['tag']=='AI')
+        self.assertEqual(r['category_count'],8)
+        self.assertEqual(r['genre_count'],3)
+        self.assertIsNone(r['observed_page_count'])
+        self.assertEqual(len(r['raw_categories']),9)
+        self.assertEqual(r['genres'],['ビジネス・経済','創作・アート','科学・IT'])
+        self.assertEqual(normalize_snapshot({'pages':{'AI':['a','b'],'AI（追加ページ）':['b','c']}})['pages'],{'AI':['a','b','c']})
+        day=s['topic_snapshot_date']
+        s['topic_observations']={day:{'complete':True,'pages':{'AI':['AI'],'AI（追加ページ）':['AI'],'DIY':['AI']}}}
+        r=next(t for t in report(s)['tags'] if t['tag']=='AI')
+        self.assertEqual(r['observed_page_count'],2)
+        self.assertEqual(r['genre_count'],2)
     def test_observation_order(self):
         html='<main id="main-content"><h2><a href="/tag/冬">冬</a></h2><h2><a href="/tag/AI">AI</a></h2><h2><a href="/tag/冬">冬</a></h2></main>'
         self.assertEqual(ordered_topics(html),['冬','AI'])
