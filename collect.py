@@ -82,6 +82,23 @@ def parse_official_trend(html):
         if n and rank:
             if rank in ranked and ranked[rank]!=n: return []
             ranked[rank]=n
+    # The main content may be truncated; the navigation exposes all ranked topics.
+    for a in soup.select('nav a[href="/trend"]'):
+        if a.get_text(strip=True)!='急上昇': continue
+        ol=a.find_next_sibling('ol')
+        if not ol: continue
+        nav={}
+        for li in ol.find_all('li',recursive=False):
+            link=li.find('a',href=True)
+            if not link: continue
+            name=taglink(link['href'])
+            rank=next((int(s.get_text(strip=True)) for s in link.select('span') if re.fullmatch('[1-5]',s.get_text(strip=True))),None)
+            if name and rank:
+                if rank in nav and nav[rank]!=name: return []
+                nav[rank]=name
+        if sorted(nav)==list(range(1,6)) and len(set(nav.values()))==5:
+            if any(nav.get(i)!=n for i,n in ranked.items()): return []
+            return [nav[i] for i in range(1,6)]
     if not ranked or sorted(ranked)!=list(range(1,len(ranked)+1)) or len(set(ranked.values()))!=len(ranked): return []
     return [ranked[i] for i in sorted(ranked)]
 
@@ -137,6 +154,7 @@ def collect_topics_browser(pages, robots):
     limited = []
     official_trend=[]
     trend_error=None
+    trend_observed_at=None
     with sync_playwright() as pw:
         browser = pw.chromium.launch(headless=True)
         context = browser.new_context(locale='ja-JP', viewport={'width':1280,'height':900},
@@ -157,21 +175,6 @@ def collect_topics_browser(pages, robots):
                 limited.append(r.status)
         page.on('response',response)
         try:
-            try:
-                url=BASE+'/trend'
-                if not robots.can_fetch(UA,url): raise RuntimeError('robots.txt disallows URL')
-                time.sleep(2)
-                res=page.goto(url,wait_until='domcontentloaded',timeout=18000)
-                if res is None or res.status!=200: raise RuntimeError(f'HTTP {res.status if res else "unknown"}')
-                try: page.locator('#main-content section h2 a[href*="/tag/"]').first.wait_for(timeout=8000)
-                except PWTimeout: pass
-                if limited: raise RuntimeError(f'access limited: HTTP {limited[-1]}')
-                official_trend=parse_official_trend(page.content())
-                if not official_trend: raise RuntimeError('No verified ranked trend headings')
-                print(f'Official trend: {len(official_trend)} ranked topics',flush=True)
-            except Exception as e:
-                trend_error=f'急上昇: {type(e).__name__}: {str(e)[:160]}'
-                print(f'WARNING {trend_error}',flush=True)
             for p in pages:
                 if limited: break
                 blocked_paths.clear()
@@ -210,10 +213,35 @@ def collect_topics_browser(pages, robots):
                 except Exception as e:
                     msg=f'{p["category"]}: {type(e).__name__}: {str(e)[:160]}'
                     errors.append(msg); print(f'WARNING {msg}',flush=True)
+            if not limited:
+                try:
+                    url=BASE+'/trend'
+                    if not robots.can_fetch(UA,url): raise RuntimeError('robots.txt disallows URL')
+                    time.sleep(2)
+                    res=page.goto(url,wait_until='domcontentloaded',timeout=18000)
+                    if res is None or res.status!=200: raise RuntimeError(f'HTTP {res.status if res else "unknown"}')
+                    try: page.locator('#main-content section h2 a[href*="/tag/"]').first.wait_for(timeout=8000)
+                    except PWTimeout: pass
+                    if limited: raise RuntimeError(f'access limited: HTTP {limited[-1]}')
+                    # Allow a short bounded wait for all five ranked links to render.
+                    for _ in range(5):
+                        official_trend=parse_official_trend(page.content())
+                        if len(official_trend)==5: break
+                        page.wait_for_timeout(1000)
+                    if limited: raise RuntimeError(f'access limited: HTTP {limited[-1]}')
+                    if len(official_trend)!=5: raise RuntimeError(f'Incomplete trend ranks: {len(official_trend)}/5')
+                    trend_observed_at=datetime.now(JST).isoformat(timespec='seconds')
+                    print(f'Official trend: {len(official_trend)} ranked topics',flush=True)
+                except Exception as e:
+                    official_trend=[]
+                    trend_error=f'急上昇: {type(e).__name__}: {str(e)[:160]}'
+                    print(f'WARNING {trend_error}',flush=True)
+            else:
+                trend_error='急上昇: アクセス制限により未取得'
         finally:
             browser.close()
     if limited: errors.append(f'Access limited: HTTP {limited[-1]}; stopped remaining categories')
-    return topicmap,errors,completed,observations,official_trend,trend_error
+    return topicmap,errors,completed,observations,official_trend,trend_error,trend_observed_at
 
 def collect():
     if PENDING.exists(): raise RuntimeError('Unsent notification exists; run notify first')
@@ -244,10 +272,10 @@ def collect():
         print(f'WARNING {errors[-1]}', flush=True)
     pages=seed['categories']+[{'category':'AI','url':seed['additional_topic_page']['url'],'topics':seed['additional_topic_page']['topics']}]
     try:
-        topicmap,topic_errors,completed,observations,official_trend,trend_error=collect_topics_browser(pages,robots)
+        topicmap,topic_errors,completed,observations,official_trend,trend_error,trend_observed_at=collect_topics_browser(pages,robots)
         errors.extend(topic_errors)
     except Exception as e:
-        topicmap={}; completed=0; observations={}; official_trend=[]; trend_error='急上昇: ブラウザ取得失敗'
+        topicmap={}; completed=0; observations={}; official_trend=[]; trend_error='急上昇: ブラウザ取得失敗'; trend_observed_at=None
         errors.append(f'Browser: {type(e).__name__}: {str(e)[:160]}')
         print(f'WARNING {errors[-1]}',flush=True)
     if contests is None and not topicmap and not official_trend:
@@ -258,6 +286,10 @@ def collect():
     trend=merge_official_trend(state,official_trend,day)
     diff['official_trend_ok']=trend is not None
     diff['official_trend']=trend
+    if trend:
+        trend['observed_at']=trend_observed_at
+        state.setdefault('official_trend_times',{})[day]=trend_observed_at
+        state['official_trend_times']={d:v for d,v in state['official_trend_times'].items() if d in state['official_trend_history']}
     if trend:
         diff['new']=sorted(set(diff['new'])|set(trend['new']))
         diff['total']=len(state['tags'])
@@ -290,13 +322,13 @@ def message(d):
     if urlsplit(site).scheme!='https': site='https://royal-tag-maker.nero-prince.workers.dev/'
     trend=d.get('official_trend')
     if trend:
-        ranks='\n'.join(f'{i}位 #{n[:100]}' for i,n in enumerate(trend['ranks'],1))
+        ranks=(f"観測時刻: {trend['observed_at'][11:16]} JST\n" if trend.get('observed_at') else '')+'\n'.join(f'{i}位 #{n[:100]}' for i,n in enumerate(trend['ranks'],1))
         if trend['previous_day']:
             ranks+=f"\n新規ランクイン: {show(trend['entered'],5)} / 圏外: {show(trend['left'],5)}（前回 {trend['previous_day']} 比）"
     else: ranks='取得できず（本日の順位は未確認）'
     return (f"🌙 ROYAL TAG MAKER｜{d['day']}\n"
             f"累計 {d['total']}種類 ／ 新規 +{len(d['new'])}種類\n"
-            f"【note公式 急上昇（朝の観測）】\n{ranks}\n"
+            f"【note公式 急上昇（収集終了前の観測）】\n{ranks}\n"
             f"【新規登録】{show(d['new'])}\n"
             f"【公式お題・コンテスト新規掲載】{show(d['contest_added'],5)}\n"
             f"【公式一覧から非掲載】{show(d['contest_removed'],5)}\n"
