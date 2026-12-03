@@ -116,7 +116,7 @@ def merge_official_trend(state, names, day):
     history[day]=names
     cutoff=(datetime.fromisoformat(day)-timedelta(days=59)).date().isoformat()
     state['official_trend_history']={d:v for d,v in history.items() if d>=cutoff}
-    return dict(ranks=names,previous_day=prior,entered=[n for n in names if n not in previous] if prior else [],left=[n for n in previous if n not in names],new=new)
+    return dict(ranks=names,previous_day=prior,previous_complete=len(previous)==5,entered=[n for n in names if n not in previous] if prior else [],left=[n for n in previous if n not in names],new=new)
 
 def parse_contests(html):
     soup=BeautifulSoup(html,'html.parser')
@@ -280,6 +280,14 @@ def collect():
         print(f'WARNING {errors[-1]}',flush=True)
     if contests is None and not topicmap and not official_trend:
         raise RuntimeError('Neither source extracted; preserve old state')
+    if contests is not None:
+        hist=state.setdefault('contest_history',{})
+        previous=state.get('contest_snapshot_date')
+        if previous and previous<day and previous not in hist:
+            hist[previous]=sorted(n for n,t in state['tags'].items() if t['contest_current'])
+        hist[day]=sorted(contests)
+        cutoff=(datetime.fromisoformat(day)-timedelta(days=59)).date().isoformat()
+        state['contest_history']={d:v for d,v in hist.items() if d>=cutoff}
     diff=merge(state,contests,topicmap,day)
     diff.update(errors=errors,topic_pages_ok=completed,topic_pages_total=len(pages),
                 contest_ok=contests is not None,topic_ok=bool(topicmap) and not errors)
@@ -323,7 +331,7 @@ def message(d):
     trend=d.get('official_trend')
     if trend:
         ranks=(f"観測時刻: {trend['observed_at'][11:16]} JST\n" if trend.get('observed_at') else '')+'\n'.join(f'{i}位 #{n[:100]}' for i,n in enumerate(trend['ranks'],1))
-        if trend['previous_day']:
+        if trend['previous_day'] and trend.get('previous_complete',True):
             ranks+=f"\n新規ランクイン: {show(trend['entered'],5)} / 圏外: {show(trend['left'],5)}（前回 {trend['previous_day']} 比）"
     else: ranks='取得できず（本日の順位は未確認）'
     return (f"🌙 ROYAL TAG MAKER｜{d['day']}\n"
@@ -336,7 +344,7 @@ def message(d):
             f"【掲載注目候補】{show(d.get('trend_top',[]),5)}\n"
             f"【独自の上昇傾向】{show(d.get('rising',[]),5) if d.get('trend_ready') else '履歴蓄積中'}\n"
             f"公式一覧掲載タグは最大2個。記事に関連するタグだけ使ってね。\n"
-            f"※コングラ獲得保証なし。取得警告 {len(d['errors'])}件。トピック取得 {d.get('topic_pages_ok','?')}/{d.get('topic_pages_total','?')}ページ。\n" + (f'🌙 専用サイト {site}' if site else ''))[:1900]
+            f"※コングラ獲得保証なし。取得警告 {len(d['errors'])}件。トピック取得 {d.get('topic_pages_ok','?')}/{d.get('topic_pages_total','?')}ページ。\n" + (f'🌙 全件差分: {site.rstrip("/")}/changes.html\n🌙 専用サイト {site}' if site else ''))[:1900]
 
 def notify():
     if not PENDING.exists(): return
