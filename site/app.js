@@ -48,8 +48,8 @@ function renderOfficialTrend(){
 function render(){
  if(!dataset)return;
  const q=$('search').value.normalize('NFKC').toLowerCase().trim(),cat=$('category').value,f=$('filter').value,s=$('sort').value;
- const list=dataset.tags.filter(r=>(!q||[r.tag,...r.all_categories].join(' ').normalize('NFKC').toLowerCase().includes(q))&&(!cat||r.all_categories.includes(cat))&&(f==='all'||f==='current'&&r.categories.length||f==='officialTrend'&&r.official_trend_rank||f==='rising'&&r.kind==='急上昇'||f==='wins'&&r.congrats||f==='official'&&r.contest==='listed'));
- const score=r=>s==='momentum'?r.momentum:s==='category'?r.category_count:s==='genre'?r.genre_count:r.trend_score;
+ const list=dataset.tags.filter(r=>(!q||[r.tag,...r.all_categories].join(' ').normalize('NFKC').toLowerCase().includes(q))&&(!cat||r.all_categories.includes(cat))&&(f==='all'||f==='evergreen'&&r.evergreen||f==='current'&&r.categories.length||f==='officialTrend'&&r.official_trend_rank||f==='rising'&&r.kind==='急上昇'||f==='wins'&&r.congrats||f==='official'&&r.contest==='listed'));
+ const score=r=>s==='postCount'?r.post_count:s==='momentum'?r.momentum:s==='category'?r.category_count:s==='genre'?r.genre_count:r.trend_score;
  list.sort((a,b)=>s==='fresh'?b.last_seen.localeCompare(a.last_seen):(score(b)??-Infinity)-(score(a)??-Infinity)||a.tag.localeCompare(b.tag,'ja'));
  const rows=$('rows');rows.replaceChildren();
  for(const r of list.slice(0,limit)){
@@ -57,9 +57,11 @@ function render(){
   right.append(node('small','注目度 / 100'));
   const name=node('a','#'+r.tag,'tag');name.href='https://note.com/hashtag/'+encodeURIComponent(r.tag);name.target='_blank';name.rel='noopener';
   left.append(name,node('div',(r.categories.length?r.categories.join(' / '):'直近掲載なし・未確認')+'｜'+r.category_count+'カテゴリ / '+r.genre_count+'ジャンル｜最終 '+r.last_seen,'meta'));
-  for(const t of [r.official_trend_rank?'🔥 公式急上昇 '+r.official_trend_rank+'位':null,r.kind,r.congrats?'🏆 獲得報告あり':null,r.contest==='listed'?'公式一覧掲載':r.contest==='previously_listed'?'過去公式掲載':null].filter(Boolean))left.append(node('span',t,'pill'));
+  for(const t of [r.evergreen?'定番タグ・1万件以上':null,r.official_trend_rank?'🔥 公式急上昇 '+r.official_trend_rank+'位':null,r.kind,r.congrats?'🏆 獲得報告あり':null,r.contest==='listed'?'公式一覧掲載':r.contest==='previously_listed'?'過去公式掲載':null].filter(Boolean))left.append(node('span',t,'pill'));
   const d=node('details',null);d.append(node('summary','評価の内訳'),node('p','7日掲載率 '+(r.frequency7??'未計測')+' / 30日掲載率 '+(r.frequency30??'未計測')+' / 前週差 '+(r.momentum??'未計測')+' / 観測順 '+(r.position_score??'未計測')+' / 評価可能重み '+r.score_weight+'/100 / 初回 '+r.first_seen+' / 履歴カテゴリ '+r.all_categories.join('・')));
   d.append(node('p','掲載ページ数: '+(r.observed_page_count??'未確認')+' / 実質カテゴリ数: '+r.category_count+' / 横断ジャンル: '+(r.genres.join('・')||'なし・未確認')));
+  if(r.count_evidence){const e=r.count_evidence,p=node('p','過去の公開記事数 '+r.post_count.toLocaleString()+'件（'+e.index_age+'、確認日 '+e.checked_on+'） '),link=node('a','出典');link.href=e.source_url;link.target='_blank';link.rel='noopener';p.append(link);d.append(p);}
+  if(r.interest_url){const link=node('a','noteの興味・関心トピック ↗');link.href=r.interest_url;link.target='_blank';link.rel='noopener';d.append(link);}
   if(r.topic_days?.length)d.append(node('p','掲載日: '+r.topic_days.join('、')));if(r.trend_history?.length)d.append(node('p','注目度履歴: '+r.trend_history.map(([day,score])=>day+' '+score+'点').join(' / ')));left.append(d);item.append(left,right);rows.append(item);
  }
  $('results').textContent=list.length+'件中 '+Math.min(limit,list.length)+'件表示';
