@@ -7,6 +7,7 @@ on:
       - 'site/**'
       - 'build_site.py'
       - 'collect.py'
+      - 'trend.py'
       - 'test_*.py'
       - 'test_prompt.cjs'
       - '.github/workflows/site-check.yml'
