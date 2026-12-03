@@ -74,15 +74,21 @@ def report(state):
         parts=[(frequency,25),(None if momentum is None else max(0,momentum),30),(rank,20),(cross,5),(breadth,10),(freshness,10)]
         usable=[(v,w) for v,w in parts if v is not None]
         score=round(sum(v*w for v,w in usable)/sum(w for v,w in usable)) if usable else None
+        evidence=t.get('count_evidence')
+        post_count=evidence.get('count') if evidence else None
+        evergreen=type(post_count) is int and post_count>=10000
+        if evergreen and not old and not cats:
+            score=None
+            usable=[]
         official_rank=official_ranks.get(n)
         base_score=score
         if official_rank: score=max(score or 0,105-5*official_rank)
         kind='急上昇' if momentum is not None and momentum>=25 else '下降' if momentum is not None and momentum<=-25 else '定番' if len(month)>=10 and monthly is not None and monthly>=70 else '注目候補' if cats else '履歴のみ'
         # A missing listing is not proof of contest closure.
         official='listed' if t['contest_current'] else 'previously_listed' if t['contest_ever'] else 'none'
-        rows.append(dict(tag=n,trend_score=score,base_trend_score=base_score,official_trend_rank=official_rank,momentum=momentum,frequency7=frequency,frequency30=monthly,position_score=rank,categories=cats,all_categories=canonical_categories(t['topic_categories']),raw_categories=t['topic_categories'],genres=genres,all_genres=genre_names(t['topic_categories']),observed_page_count=len(cats) if current else None,category_count=len(cats),genre_count=len(genres),congrats=bool(t['congrats_reported']),contest=official,last_seen=t['last_seen'],last_topic=last,kind=kind,first_seen=t['first_seen'],hashtag_verified=t.get('hashtag_usable_verified'),score_weight=sum(w for _,w in usable),topic_days=old[-30:],trend_history=[[d,s['scores'][n]] for d,s in sorted(snapshots.items()) if n in s.get('scores',{})][-30:]))
+        rows.append(dict(tag=n,evergreen=evergreen,post_count=post_count,count_evidence=evidence,interest_url=t.get('interest_url'),trend_score=score,base_trend_score=base_score,official_trend_rank=official_rank,momentum=momentum,frequency7=frequency,frequency30=monthly,position_score=rank,categories=cats,all_categories=canonical_categories(t['topic_categories']),raw_categories=t['topic_categories'],genres=genres,all_genres=genre_names(t['topic_categories']),observed_page_count=len(cats) if current else None,category_count=len(cats),genre_count=len(genres),congrats=bool(t['congrats_reported']),contest=official,last_seen=t['last_seen'],last_topic=last,kind=kind,first_seen=t['first_seen'],hashtag_verified=t.get('hashtag_usable_verified'),score_weight=sum(w for _,w in usable),topic_days=old[-30:],trend_history=[[d,s['scores'][n]] for d,s in sorted(snapshots.items()) if n in s.get('scores',{})][-30:]))
     rows.sort(key=lambda r:(r['trend_score'] is None,-(r['trend_score'] or 0),r['tag']))
-    return dict(schema=3,official_trend=dict(as_of=trend_day,current=trend_current,tags=trend_history.get(trend_day,[]),history=trend_history),as_of=state.get('last_collection',{}).get('day',day),topic_as_of=day,count=len(rows),history_days=len(month),comparison_ready=compare,recent_days=len(recent),prior_days=len(prior),collection=state.get('last_collection',{}),legacy=current is None,weights=dict(frequency7=25,momentum=30,position=20,cross_category=5,cross_genre=10,freshness=10),genre_groups=GENRE_GROUPS,notes='公式急上昇の当日観測順位に応じ注目度の最低値100/95/90/85/80を適用。取得失敗時は加点なし。ジャンルは独自9分類。AI（追加ページ）はAIに統合。初期値は累積カテゴリで、同日掲載ページ数は未確認。掲載データの指標。閲覧数・スキ・コングラ獲得確率ではない。欠測項目は除外して再配点。順位は観測順であり公式順位ではない。過去掲載は終了確定ではない。',tags=rows)
+    return dict(schema=4,evergreen_count=sum(r['evergreen'] for r in rows),official_trend=dict(as_of=trend_day,current=trend_current,tags=trend_history.get(trend_day,[]),history=trend_history),as_of=state.get('last_collection',{}).get('day',day),topic_as_of=day,count=len(rows),history_days=len(month),comparison_ready=compare,recent_days=len(recent),prior_days=len(prior),collection=state.get('last_collection',{}),legacy=current is None,weights=dict(frequency7=25,momentum=30,position=20,cross_category=5,cross_genre=10,freshness=10),genre_groups=GENRE_GROUPS,notes='公式急上昇の当日観測順位に応じ注目度の最低値100/95/90/85/80を適用。取得失敗時は加点なし。ジャンルは独自9分類。AI（追加ページ）はAIに統合。初期値は累積カテゴリで、同日掲載ページ数は未確認。掲載データの指標。閲覧数・スキ・コングラ獲得確率ではない。欠測項目は除外して再配点。順位は観測順であり公式順位ではない。過去掲載は終了確定ではない。',tags=rows)
 
 def write_site():
     state=json.loads((ROOT/'data/master.json').read_text(encoding='utf-8'))
@@ -90,7 +96,7 @@ def write_site():
     out=ROOT/'public'
     shutil.copytree(ROOT/'site',out,dirs_exist_ok=True)
     (out/'tags.json').write_text(json.dumps(d,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
-    cols=['tag','trend_score','momentum','frequency7','frequency30','position_score','categories','congrats','contest','last_seen','kind','score_weight','category_count','genre_count','genres','observed_page_count','official_trend_rank','base_trend_score']
+    cols=['tag','trend_score','momentum','frequency7','frequency30','position_score','categories','congrats','contest','last_seen','kind','score_weight','category_count','genre_count','genres','observed_page_count','official_trend_rank','base_trend_score','evergreen','post_count']
     def csvfile(path,rows):
         with path.open('w',encoding='utf-8-sig',newline='') as f:
             w=csv.writer(f);w.writerow(cols)
@@ -114,7 +120,7 @@ def write_site():
     ai_dir=out/'ai'
     ai_dir.mkdir(exist_ok=True)
     manifest=[]
-    fields=['tag','trend_score','momentum','congrats','contest','score_weight','category_count','genre_count','official_trend_rank']
+    fields=['tag','trend_score','momentum','congrats','contest','score_weight','category_count','genre_count','official_trend_rank','evergreen','post_count']
     def pack(key,label,rows,chunk_size=35):
         chunks=[]
         for i in range(0,len(rows),chunk_size):
@@ -129,6 +135,7 @@ def write_site():
     for i,cat in enumerate(cats):
         pack(f'c{i}',cat,[r for r in d['tags'] if cat in r['all_categories']])
     pack('trending','note公式急上昇',[r for r in sorted(d['tags'],key=lambda r:r['official_trend_rank'] or 999) if r['official_trend_rank']])
+    pack('evergreen','定番タグ（過去の公開記事数1万件以上）',[r for r in d['tags'] if r['evergreen']])
     pack('wins','コングラ報告実績',[r for r in d['tags'] if r['congrats']])
     pack('official','公式一覧掲載',[r for r in d['tags'] if r['contest']=='listed'])
     pack('general','カテゴリ未分類・公式枠除外',[r for r in d['tags'] if not r['all_categories'] and r['contest']!='listed'])
@@ -137,7 +144,7 @@ def write_site():
     # Short index uses predictable paths, not the full manifest.
     guide=[f"ROYAL TAG MAKER | as_of={d['as_of']} | count={d['count']} | comparison_ready={d['comparison_ready']}",
            '各グループは最大35件/ページ。URL: ai/{key}-{page}.txt (page=1..parts)。各行はJSON配列。末尾 END 件数 を確認。',
-           'columns: '+','.join(fields),'trend_scoreとmomentumは観測指標、null=未計測。score_weight=評価可能な配点合計。category_count=重複除外カテゴリ数、genre_count=独自9分類の横断数（初期は累積カテゴリの暫定値）。official_trend_rank=note公式急上昇順位、nullは現行観測なし。順位に応じ注目度の最低値100/95/90/85/80を適用。congrats=falseは未報告。contest=listedは公式一覧掲載、previously_listedは過去掲載（終了確定ではない）。',
+           'columns: '+','.join(fields),'trend_scoreとmomentumは観測指標、null=未計測。score_weight=評価可能な配点合計。category_count=重複除外カテゴリ数、genre_count=独自9分類の横断数（初期は累積カテゴリの暫定値）。official_trend_rank=note公式急上昇順位、nullは現行観測なし。順位に応じ注目度の最低値100/95/90/85/80を適用。evergreen=trueは過去の公開記事数1万件以上を確認した定番タグ。post_countは過去の観測値で現時点の件数・利用者数ではない。congrats=falseは未報告。contest=listedは公式一覧掲載、previously_listedは過去掲載（終了確定ではない）。',
            'key | label | count | parts']
     guide += [f"{g['key']} | {g['label']} | {g['count']} | {len(g['parts'])}" for g in manifest]
     (out/'ai-index.txt').write_text('\n'.join(guide)+f"\nEND {len(manifest)} groups\n",encoding='utf-8')
