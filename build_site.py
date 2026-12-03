@@ -54,7 +54,8 @@ def report(state):
     trend_history=state.get('official_trend_history',{})
     collection=state.get('last_collection',{})
     trend_day=max(trend_history,default=None)
-    trend_current=bool(trend_day and trend_day==collection.get('day') and collection.get('official_trend_ok'))
+    trend_status=state.get('official_trend_status')
+    trend_current=bool(trend_day and (trend_day>=collection.get('day','')) and (trend_status.get('ok') if trend_status else collection.get('official_trend_ok')))
     official_ranks={n:i for i,n in enumerate(trend_history.get(trend_day,[]) if trend_current else [],1)}
     rows=[]
     for n,t in tags.items():
@@ -82,13 +83,13 @@ def report(state):
             usable=[]
         official_rank=official_ranks.get(n)
         base_score=score
-        if official_rank: score=max(score or 0,105-5*official_rank)
+        if official_rank: score=max(score or 0,max(50,105-5*official_rank) if official_rank<=5 else max(50,80-2*(official_rank-5)))
         kind='急上昇' if momentum is not None and momentum>=25 else '下降' if momentum is not None and momentum<=-25 else '定番' if len(month)>=10 and monthly is not None and monthly>=70 else '注目候補' if cats else '履歴のみ'
         # A missing listing is not proof of contest closure.
         official='listed' if t['contest_current'] else 'previously_listed' if t['contest_ever'] else 'none'
         rows.append(dict(tag=n,evergreen=evergreen,post_count=post_count,count_evidence=evidence,interest_url=t.get('interest_url'),trend_score=score,base_trend_score=base_score,official_trend_rank=official_rank,momentum=momentum,frequency7=frequency,frequency30=monthly,position_score=rank,categories=cats,all_categories=canonical_categories(t['topic_categories']),raw_categories=t['topic_categories'],genres=genres,all_genres=genre_names(t['topic_categories']),observed_page_count=len(cats) if current else None,category_count=len(cats),genre_count=len(genres),congrats=bool(t['congrats_reported']),contest=official,last_seen=t['last_seen'],last_topic=last,kind=kind,first_seen=t['first_seen'],hashtag_verified=t.get('hashtag_usable_verified'),score_weight=sum(w for _,w in usable),topic_days=old[-30:],trend_history=[[d,s['scores'][n]] for d,s in sorted(snapshots.items()) if n in s.get('scores',{})][-30:]))
     rows.sort(key=lambda r:(r['trend_score'] is None,-(r['trend_score'] or 0),r['tag']))
-    return dict(schema=4,evergreen_count=sum(r['evergreen'] for r in rows),official_trend=dict(as_of=trend_day,observed_at=state.get('official_trend_times',{}).get(trend_day),current=trend_current,tags=trend_history.get(trend_day,[]),history=trend_history),as_of=state.get('last_collection',{}).get('day',day),topic_as_of=day,count=len(rows),history_days=len(month),comparison_ready=compare,recent_days=len(recent),prior_days=len(prior),collection=state.get('last_collection',{}),legacy=current is None,weights=dict(frequency7=25,momentum=30,position=20,cross_category=5,cross_genre=10,freshness=10),genre_groups=GENRE_GROUPS,notes='公式急上昇の当日観測順位に応じ注目度の最低値100/95/90/85/80を適用。取得失敗時は加点なし。ジャンルは独自9分類。AI（追加ページ）はAIに統合。初期値は累積カテゴリで、同日掲載ページ数は未確認。掲載データの指標。閲覧数・スキ・コングラ獲得確率ではない。欠測項目は除外して再配点。順位は観測順であり公式順位ではない。過去掲載は終了確定ではない。',tags=rows)
+    return dict(schema=4,evergreen_count=sum(r['evergreen'] for r in rows),official_trend=dict(as_of=trend_day,observed_at=state.get('official_trend_times',{}).get(trend_day),current=trend_current,tags=trend_history.get(trend_day,[]),history=trend_history),as_of=max(state.get('last_collection',{}).get('day',day),trend_day or day),topic_as_of=day,count=len(rows),history_days=len(month),comparison_ready=compare,recent_days=len(recent),prior_days=len(prior),collection=state.get('last_collection',{}),legacy=current is None,weights=dict(frequency7=25,momentum=30,position=20,cross_category=5,cross_genre=10,freshness=10),genre_groups=GENRE_GROUPS,notes='公式急上昇の当日観測順位に応じ注目度の最低値100/95/90/85/80（6位以降は2点ずつ減少、下限50）を適用。取得失敗時は加点なし。ジャンルは独自9分類。AI（追加ページ）はAIに統合。初期値は累積カテゴリで、同日掲載ページ数は未確認。掲載データの指標。閲覧数・スキ・コングラ獲得確率ではない。欠測項目は除外して再配点。順位は観測順であり公式順位ではない。過去掲載は終了確定ではない。',tags=rows)
 
 def daily_changes(state):
     """Compare only successfully observed common pages; missing pages are not removals."""
@@ -101,7 +102,7 @@ def daily_changes(state):
         prev=max((d for d in history if d<day),default=None)
         if day not in history or not prev: return None
         a,b=history[prev],history[day]
-        if require_full and (len(a)!=5 or len(b)!=5): return None
+        if require_full and (len(a)<19 or len(b)<19): return None
         return dict(previous_day=prev,added=sorted(set(b)-set(a)),removed=sorted(set(a)-set(b)))
     result=[]
     for day in days[-60:]:
@@ -115,7 +116,7 @@ def daily_changes(state):
                 a=set().union(*(set(before[k]) for k in common))
                 b=set().union(*(set(after[k]) for k in common))
                 topic=dict(previous_day=prev,common_pages=len(common),excluded_pages=sorted(set(before)^set(after)),added=sorted(b-a),removed=sorted(a-b))
-        result.append(dict(day=day,new=new,topic=topic,trend=compare_lists(trends,day,True),trend_ranks=trends.get(day),trend_observed_at=times.get(day),contest=compare_lists(contests,day)))
+        result.append(dict(day=day,new=new,topic=topic,trend=compare_lists(trends,day,True),trend_ranks=trends.get(day),trend_observed_at=times.get(day),trend_samples=[dict(observed_at=k,ranks=v['ranks']) for k,v in sorted(state.get('official_trend_samples',{}).items(),reverse=True) if k[:10]==day],contest=compare_lists(contests,day)))
     return dict(as_of=state.get('last_collection',{}).get('day'),days=result[::-1])
 
 def write_site():
