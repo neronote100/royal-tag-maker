@@ -1,6 +1,6 @@
 import unittest
 from datetime import date,timedelta
-from build_site import report,canonical_categories,genre_names,normalize_snapshot
+from build_site import report,canonical_categories,genre_names,normalize_snapshot,daily_changes
 from collect import ordered_topics,parse_official_trend,merge_official_trend,message
 
 class TrendTests(unittest.TestCase):
@@ -71,6 +71,22 @@ class TrendTests(unittest.TestCase):
         self.assertEqual(s['official_trend_history'][day],names)
         d=dict(day=day,total=4,new=[],contest_added=[],contest_removed=[],topic_added=[],errors=[],official_trend=delta)
         self.assertIn('1位 #AWS Quick\n2位 #冬',message(d))
+    def test_trend_nav_recovers_fifth(self):
+        names=['a','b','c','d','e']
+        main='<main id="main-content"><h1>急上昇</h1>'+''.join(f'<section><h2><a href="/tag/{n}"><span class="sr-only">{i}位</span>{n}</a></h2></section>' for i,n in enumerate(names[:4],1))+'</main>'
+        nav='<nav><a href="/trend">急上昇</a><ol>'+''.join(f'<li><a href="/tag/{n}"><span>{i}</span><span>{n}</span></a></li>' for i,n in enumerate(names,1))+'</ol></nav>'
+        self.assertEqual(parse_official_trend(main+nav),names)
+        self.assertEqual(parse_official_trend(main+nav.replace('/tag/a','/tag/z')),[])
+    def test_daily_changes_common_pages_only(self):
+        s=self.state()
+        s['topic_observations']={'2026-12-13':{'complete':True,'pages':{'AI':['a','b'],'missing':['c']}},'2026-12-14':{'complete':True,'pages':{'AI':['b','d'],'newpage':['e']}}}
+        r=daily_changes(s)['days'][0]
+        self.assertEqual(r['topic']['added'],['d'])
+        self.assertEqual(r['topic']['removed'],['a'])
+        self.assertEqual(r['topic']['common_pages'],1)
+        self.assertEqual(r['topic']['excluded_pages'],['missing','newpage'])
+        s['topic_observations']['2026-12-14']['complete']=False
+        self.assertIsNone(daily_changes(s)['days'][0]['topic'])
     def test_evergreen_is_separate_from_trend(self):
         s=self.state()
         s['tags']['冬']['count_evidence']={'count':10000,'source_url':'https://note.com/hashtag/test','index_age':'historical','checked_on':'2026-12-03'}
