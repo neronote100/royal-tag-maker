@@ -78,11 +78,11 @@ def parse_official_trend(html):
     ranked={}
     for a in main.select('section h2 a[href]'):
         n=taglink(a['href'])
-        rank=next((int(m.group(1)) for s in a.select('.sr-only') if (m:=re.fullmatch(r'([1-5])位',s.get_text(strip=True)))),None)
+        rank=next((int(m.group(1)) for s in a.select('.sr-only') if (m:=re.fullmatch(r'([1-9][0-9]*)位',s.get_text(strip=True)))),None)
         if n and rank:
             if rank in ranked and ranked[rank]!=n: return []
             ranked[rank]=n
-    # The main content may be truncated; the navigation exposes all ranked topics.
+    # Navigation shows only the top five; cross-check overlapping main ranks.
     for a in soup.select('nav a[href="/trend"]'):
         if a.get_text(strip=True)!='急上昇': continue
         ol=a.find_next_sibling('ol')
@@ -97,8 +97,9 @@ def parse_official_trend(html):
                 if rank in nav and nav[rank]!=name: return []
                 nav[rank]=name
         if sorted(nav)==list(range(1,6)) and len(set(nav.values()))==5:
-            if any(nav.get(i)!=n for i,n in ranked.items()): return []
-            return [nav[i] for i in range(1,6)]
+            if any(nav[i]!=n for i,n in ranked.items() if i in nav): return []
+            ranked.update(nav)
+            break
     if not ranked or sorted(ranked)!=list(range(1,len(ranked)+1)) or len(set(ranked.values()))!=len(ranked): return []
     return [ranked[i] for i in sorted(ranked)]
 
@@ -146,7 +147,7 @@ def merge(state,contests,topicmap,day):
     if topicmap: state['topic_snapshot_date']=day
     return dict(day=day,total=len(tags),new=sorted(set(tags)-old),contest_added=sorted(contests-old_contests) if contests is not None else [],contest_removed=sorted(old_contests-contests) if contests is not None else [],topic_added=sorted(set(topicmap)-old_topics),topic_count=len(topicmap))
 
-def collect_topics_browser(pages, robots):
+def collect_topics_browser(pages, robots, include_trend=True):
     from playwright.sync_api import sync_playwright, TimeoutError as PWTimeout
     topicmap, errors, observations = {}, [], {}
     completed = 0
@@ -213,7 +214,7 @@ def collect_topics_browser(pages, robots):
                 except Exception as e:
                     msg=f'{p["category"]}: {type(e).__name__}: {str(e)[:160]}'
                     errors.append(msg); print(f'WARNING {msg}',flush=True)
-            if not limited:
+            if include_trend and not limited:
                 try:
                     url=BASE+'/trend'
                     if not robots.can_fetch(UA,url): raise RuntimeError('robots.txt disallows URL')
@@ -223,20 +224,32 @@ def collect_topics_browser(pages, robots):
                     try: page.locator('#main-content section h2 a[href*="/tag/"]').first.wait_for(timeout=8000)
                     except PWTimeout: pass
                     if limited: raise RuntimeError(f'access limited: HTTP {limited[-1]}')
-                    # Allow a short bounded wait for all five ranked links to render.
-                    for _ in range(5):
-                        official_trend=parse_official_trend(page.content())
-                        if len(official_trend)==5: break
-                        page.wait_for_timeout(1000)
+                    # Public rendered page: scroll progressively, accumulating explicit ranks.
+                    seen={}
+                    stable=0
+                    for _ in range(24):
+                        if limited: raise RuntimeError(f'access limited: HTTP {limited[-1]}')
+                        names=parse_official_trend(page.content())
+                        if not names: raise RuntimeError('Inconsistent or missing trend ranks')
+                        if any(seen.get(i,n)!=n for i,n in enumerate(names,1)):
+                            raise RuntimeError('Ranking changed during collection')
+                        old=len(seen)
+                        seen.update(enumerate(names,1))
+                        bottom=page.evaluate('window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 8')
+                        stable=stable+1 if bottom and len(seen)==old else 0
+                        if stable>=3 and len(seen)>=19: break
+                        page.evaluate('window.scrollBy(0, Math.max(window.innerHeight * 0.85, 500))')
+                        page.wait_for_timeout(1200)
                     if limited: raise RuntimeError(f'access limited: HTTP {limited[-1]}')
-                    if len(official_trend)!=5: raise RuntimeError(f'Incomplete trend ranks: {len(official_trend)}/5')
+                    if stable<3 or len(seen)<19: raise RuntimeError(f'Trend list incomplete: {len(seen)} ranks; bottom not stable or below observed 19')
+                    official_trend=[seen[i] for i in range(1,len(seen)+1)]
                     trend_observed_at=datetime.now(JST).isoformat(timespec='seconds')
                     print(f'Official trend: {len(official_trend)} ranked topics',flush=True)
                 except Exception as e:
                     official_trend=[]
                     trend_error=f'急上昇: {type(e).__name__}: {str(e)[:160]}'
                     print(f'WARNING {trend_error}',flush=True)
-            else:
+            elif include_trend:
                 trend_error='急上昇: アクセス制限により未取得'
         finally:
             browser.close()
@@ -272,7 +285,7 @@ def collect():
         print(f'WARNING {errors[-1]}', flush=True)
     pages=seed['categories']+[{'category':'AI','url':seed['additional_topic_page']['url'],'topics':seed['additional_topic_page']['topics']}]
     try:
-        topicmap,topic_errors,completed,observations,official_trend,trend_error,trend_observed_at=collect_topics_browser(pages,robots)
+        topicmap,topic_errors,completed,observations,official_trend,trend_error,trend_observed_at=collect_topics_browser(pages,robots,include_trend=False)
         errors.extend(topic_errors)
     except Exception as e:
         topicmap={}; completed=0; observations={}; official_trend=[]; trend_error='急上昇: ブラウザ取得失敗'; trend_observed_at=None
@@ -291,13 +304,10 @@ def collect():
     diff=merge(state,contests,topicmap,day)
     diff.update(errors=errors,topic_pages_ok=completed,topic_pages_total=len(pages),
                 contest_ok=contests is not None,topic_ok=bool(topicmap) and not errors)
-    trend=merge_official_trend(state,official_trend,day)
+    latest=state.get('official_trend_history',{}).get(day,[])
+    trend=dict(ranks=latest,previous_day=None,entered=[],left=[],new=[],observed_at=state.get('official_trend_times',{}).get(day)) if latest else None
     diff['official_trend_ok']=trend is not None
     diff['official_trend']=trend
-    if trend:
-        trend['observed_at']=trend_observed_at
-        state.setdefault('official_trend_times',{})[day]=trend_observed_at
-        state['official_trend_times']={d:v for d,v in state['official_trend_times'].items() if d in state['official_trend_history']}
     if trend:
         diff['new']=sorted(set(diff['new'])|set(trend['new']))
         diff['total']=len(state['tags'])
@@ -326,7 +336,7 @@ def collect():
 
 def verify():
     result=read(STATE).get('last_collection',{})
-    if not result.get('contest_ok') or not result.get('topic_ok') or not result.get('official_trend_ok'):
+    if not result.get('contest_ok') or not result.get('topic_ok') :
         raise RuntimeError('Partial collection only; successful source saved and notified, inspect warnings')
     print('Both sources collected and notification workflow completed')
 
@@ -342,13 +352,13 @@ def message(d):
             ranks+=f"\n新規ランクイン: {show(trend['entered'],5)} / 圏外: {show(trend['left'],5)}（前回 {trend['previous_day']} 比）"
         elif trend['previous_day']:
             ranks+='\n前回順位は取得不完全のため差分比較なし'
-    else: ranks='取得できず（本日の順位は未確認）'
+    else: ranks='本日の独立処理の観測結果なし'
     if d.get('topic_comparison'):
         topic_summary=f"新着 {len(d['topic_added'])}件 / 非掲載 {len(d['topic_removed'])}件（共通 {d['topic_common_pages']}カテゴリ）"
     else: topic_summary='比較可能な観測データなし' if 'topic_comparison' in d else show(d.get('topic_added',[]))
     return (f"🌙 ROYAL TAG MAKER｜{d['day']}\n"
             f"累計 {d['total']}種類 ／ 新規 +{len(d['new'])}種類\n"
-            f"【note公式 急上昇（収集終了前の観測）】\n{ranks}\n"
+            f"【note公式 急上昇（独立処理の最新観測）】\n{ranks}\n"
             f"🌙 全件差分: {site.rstrip('/')}/changes.html\n"
             f"【新規登録】{show(d['new'])}\n"
             f"【公式お題・コンテスト新規掲載】{show(d['contest_added'],5)}\n"
