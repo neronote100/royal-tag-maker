@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>日別タグ変動 | ROYAL TAG MAKER</title><link rel="stylesheet" href="style.css"><script defer src="changes.js?v=1"></script></head>
+<body><header class="wrap"><div class="brand"><span class="moon">☾</span> ROYAL TAG MAKER</div><nav><a href="index.html">トップへ戻る</a></nav></header>
+<main class="wrap"><section class="hero"><p class="eyebrow">DAILY TAG CHANGES</p><h1>今日のタグ変動</h1><p>新しく見つかったタグ、掲載され始めたタグ、掲載されなくなったタグを日別に確認。</p></section>
+<section class="panel"><div class="fields"><label>観測日<select id="day"></select></label><label>タグ検索<input id="query" type="search" placeholder="タグ名"></label></div><p id="status" class="muted" role="status">読み込み中…</p><div class="stats"><article><small>新規DB登録</small><strong id="newCount">—</strong><span>件</span></article><article><small>カテゴリ新着</small><strong id="addedCount">—</strong><span>件</span></article><article><small>カテゴリ非掲載</small><strong id="removedCount">—</strong><span>件</span></article></div><p class="notice" id="scope"></p><p>非掲載は比較できる観測ページから見えなくなったことを示します。タグの削除や利用不可、企画終了を意味しません。</p></section>
+<section class="panel"><h2>新規DB登録</h2><p class="muted">この日に初めてDBへ登録したタグ（手動追加を含む）。</p><div id="newRows" class="rows"></div></section>
+<section class="panel"><h2>カテゴリ新着</h2><div id="addedRows" class="rows"></div></section>
+<section class="panel"><h2>カテゴリ非掲載</h2><div id="removedRows" class="rows"></div></section>
+<section class="panel"><h2>公式急上昇</h2><p id="trendTime" class="muted"></p><div id="rankRows"></div><h3>新規ランクイン</h3><div id="trendAdded"></div><h3>圏外</h3><div id="trendRemoved"></div></section>
+<section class="panel"><h2>公式お題・コンテスト</h2><h3>新規掲載</h3><div id="contestAdded"></div><h3>非掲載</h3><div id="contestRemoved"></div></section>
+<section class="panel"><a href="changes.json" download>日別差分JSONを保存 ↓</a></section></main><footer class="wrap">ROYAL TAG MAKER 🌙 — 非公式note活動支援ツール</footer></body></html>
