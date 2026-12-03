@@ -40,3 +40,19 @@ console.log('All exact names and score metadata round-trip verified');
 const rankedFixture={...data,tags:data.tags.map((r,i)=>i===0?{...r,official_trend_rank:1}:r)};
 assert(p.inline(rankedFixture,options).includes(JSON.stringify([[1,data.tags[0].tag]])));
 assert(p.urlPrompt(options,'https://example.org/').includes('trending'));
+
+// note editor allows at most 30 tags per article, including official topics.
+assert.equal(p.MAX_TAGS,30);
+for(const [input,expected] of [[5,5],[8,8],[10,10],[20,20],[30,30],[50,30],[1000,30],[30.9,30],[0,8],[-1,8],[NaN,8],[Infinity,8]]){
+ assert.equal(p.normalizeCount(input),expected);
+ for(const output of [p.inline(data,{...options,count:input}),p.inline(data,{...options,count:input,categories:cats}),p.urlPrompt({...options,count:input},'https://example.org/')]){
+  assert(output.includes('選定数は最大'+expected+'個'));
+  assert(output.includes('公式お題を含めた総数'));
+  assert(output.includes('投稿上限30個'));
+  assert(!output.includes('10個超は探索候補'));
+ }
+}
+const html=fs.readFileSync('public/index.html','utf8');
+const countSelect=html.match(/<select id="count">([\s\S]*?)<\/select>/)[1];
+assert.deepEqual([...countSelect.matchAll(/<option(?: selected)?>(\d+)<\/option>/g)].map(m=>Number(m[1])),[5,8,10,20,30]);
+console.log('30-tag cap verified across all prompt modes and selector');
