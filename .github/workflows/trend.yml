@@ -1,0 +1,74 @@
+name: Royal Tag Trend
+on:
+  schedule:
+    # JST 00:27, 03:27, 06:27, 09:27, 12:27, 15:27, 18:27, 21:27
+    - cron: '27 */3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/trend.yml'
+permissions:
+  contents: write
+concurrency:
+  group: royal-tag-daily
+  cancel-in-progress: false
+jobs:
+  trend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest -v
+      - run: python -m playwright install chromium
+      - name: Configure persistence
+        run: |
+          git config user.name royal-tag-bot
+          git config user.email royal-tag-bot@users.noreply.github.com
+          cat >/tmp/save-trend.sh <<'SH'
+          #!/usr/bin/env bash
+          set -euo pipefail
+          git add -- data
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "$1"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              exit 1
+            fi
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          exit 1
+          SH
+          chmod +x /tmp/save-trend.sh
+      - name: Retry pending Discord delivery
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          python trend.py notify
+          /tmp/save-trend.sh 'Record trend notification retry'
+      - name: Collect all visible trend ranks
+        run: python trend.py collect
+      - name: Backup collected data
+        uses: actions/upload-artifact@v4
+        with:
+          name: royal-trend-${{ github.run_id }}-${{ github.run_attempt }}
+          path: data/
+          retention-days: 3
+      - name: Save trend data
+        run: /tmp/save-trend.sh 'Refresh intraday official trend'
+      - name: Notify Discord when ranking changes
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python trend.py notify
+      - name: Record delivery
+        run: /tmp/save-trend.sh 'Record trend Discord delivery'
