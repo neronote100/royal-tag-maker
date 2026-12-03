@@ -38,7 +38,7 @@ function node(tag,text,cls){const el=document.createElement(tag);if(text!==null)
 function renderOfficialTrend(){
  const t=dataset.official_trend||{}, box=$('officialTrendRows');
  box.replaceChildren();
- $('officialTrendStatus').textContent=t.current?'観測日 '+t.as_of:t.as_of?'今回未確認・最終観測 '+t.as_of+'（参考）':'初回収集待ち';
+ $('officialTrendStatus').textContent=t.current?'観測 '+(t.observed_at?t.observed_at.replace('T',' '):t.as_of):t.as_of?'今回未確認・最終観測 '+t.as_of+'（参考）':'初回収集待ち';
  for(const [i,tag] of (t.tags||[]).entries()){
   const row=node('div',null,'row'),a=node('a',(i+1)+'位　#'+tag,'tag');
   a.href='https://note.com/tag/'+encodeURIComponent(tag);a.target='_blank';a.rel='noopener';
