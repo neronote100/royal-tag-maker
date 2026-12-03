@@ -614,7 +614,36 @@
       "ChatGPT dots",
       "ワンダンス",
       "クリスマス飾り",
-      "格子暗号"
+      "格子暗号",
+      "冬のヘアケア",
+      "横浜市（旅先）",
+      "ドラゴンクエストモンスターズ4",
+      "円山応挙",
+      "ベストバイ2026",
+      "利益改善",
+      "Berkshire Hathaway Inc. A（BRK.A）",
+      "個別指導WAM",
+      "第3子給付",
+      "ハドウシーカー",
+      "馬喰町駅",
+      "料理日記",
+      "冬インターン",
+      "サブ3",
+      "ベストアーティスト2026",
+      "Geminiアプリ",
+      "行方不明のリモコン",
+      "冬ファッション",
+      "トラックボール",
+      "年の差恋愛",
+      "関芳弘",
+      "ふたご座流星群",
+      "英語文法",
+      "間取り設計",
+      "子どもの自主性",
+      "クリスマスリース",
+      "ゴジラ‑1.0",
+      "認識論",
+      "村上龍"
     ]
   },
   "official_trend_previous_samples": {
@@ -634,8 +663,53 @@
   "official_trend_sample_sources": {
     "2026-12-04": "7:04の提供スクリーンショットと公開 /trend ナビゲーションで一致確認（時刻は画像表示の分単位）"
   },
+  "official_trend_samples": {
+    "2026-12-04T07:17:49+09:00": {
+      "ranks": [
+        "M-1グランプリ2026",
+        "ChatGPT dots",
+        "ワンダンス",
+        "クリスマス飾り",
+        "格子暗号",
+        "冬のヘアケア",
+        "横浜市（旅先）",
+        "ドラゴンクエストモンスターズ4",
+        "円山応挙",
+        "ベストバイ2026",
+        "利益改善",
+        "Berkshire Hathaway Inc. A（BRK.A）",
+        "個別指導WAM",
+        "第3子給付",
+        "ハドウシーカー",
+        "馬喰町駅",
+        "料理日記",
+        "冬インターン",
+        "サブ3",
+        "ベストアーティスト2026",
+        "Geminiアプリ",
+        "行方不明のリモコン",
+        "冬ファッション",
+        "トラックボール",
+        "年の差恋愛",
+        "関芳弘",
+        "ふたご座流星群",
+        "英語文法",
+        "間取り設計",
+        "子どもの自主性",
+        "クリスマスリース",
+        "ゴジラ‑1.0",
+        "認識論",
+        "村上龍"
+      ],
+      "source": "rendered public trend page; bounded scroll"
+    }
+  },
+  "official_trend_status": {
+    "observed_at": "2026-12-04T07:17:49+09:00",
+    "ok": true
+  },
   "official_trend_times": {
-    "2026-12-04": "2026-12-04T07:04:00+09:00"
+    "2026-12-04": "2026-12-04T07:17:49+09:00"
   },
   "tags": {
     "100円ショップ": {
@@ -2424,6 +2498,16 @@
         "2026-12-04"
       ]
     },
+    "Berkshire Hathaway Inc. A（BRK.A）": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-04",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-04",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "Blender": {
       "congrats_reported": false,
       "contest_current": false,
@@ -3413,6 +3497,16 @@
       "topic_days": [
         "2026-12-02"
       ]
+    },
+    "Geminiアプリ": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-04",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-04",
+      "topic_categories": [],
+      "topic_days": []
     },
     "Genie 4": {
       "congrats_reported": false,
@@ -10186,6 +10280,16 @@
       "topic_days": [
         "2026-12-03"
       ]
+    },
+    "サブ3": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-04",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-04",
+      "topic_categories": [],
+      "topic_days": []
     },
     "サブ4": {
       "congrats_reported": false,
@@ -19937,6 +20041,16 @@
       "topic_categories": [],
       "topic_days": []
     },
+    "利益改善": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-04",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-04",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "利益計算": {
       "congrats_reported": false,
       "contest_current": false,
@@ -24213,6 +24327,16 @@
         "2026-12-04"
       ]
     },
+    "年の差恋愛": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-04",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-04",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "年末の過ごし方": {
       "congrats_reported": false,
       "contest_current": true,
@@ -26282,6 +26406,16 @@
       "topic_days": [
         "2026-12-03"
       ]
+    },
+    "料理日記": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-04",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-04",
+      "topic_categories": [],
+      "topic_days": []
     },
     "料金比較": {
       "congrats_reported": false,
@@ -35954,6 +36088,16 @@
         "2026-12-03",
         "2026-12-04"
       ]
+    },
+    "間取り設計": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-04",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-04",
+      "topic_categories": [],
+      "topic_days": []
     },
     "関ヶ原": {
       "congrats_reported": false,
