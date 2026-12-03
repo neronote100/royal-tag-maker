@@ -4,7 +4,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit, unquote
 from urllib.robotparser import RobotFileParser
 import requests
-from build_site import report, canonical_categories
+from build_site import report, canonical_categories, daily_changes
 from bs4 import BeautifulSoup
 
 DATA = Path(__file__).resolve().parent / 'data'
@@ -308,6 +308,13 @@ def collect():
         history[day]={'pages':observations,'complete':diff['topic_ok'],'coverage':completed,'total':len(pages)}
         cutoff=(datetime.fromisoformat(day)-timedelta(days=59)).date().isoformat()
         state['topic_observations']={d:s for d,s in history.items() if d>=cutoff}
+    change=next((x for x in daily_changes(state)['days'] if x['day']==day),{})
+    comparison=change.get('topic')
+    diff['topic_comparison']=comparison is not None
+    if comparison:
+        diff['topic_added']=comparison['added']
+        diff['topic_removed']=comparison['removed']
+        diff['topic_common_pages']=comparison['common_pages']
     ranking=report(state)
     if observations:
         state['topic_observations'][day]['scores']={r['tag']:r['trend_score'] for r in ranking['tags'] if r['trend_score'] is not None and r['categories']}
@@ -333,18 +340,24 @@ def message(d):
         ranks=(f"観測時刻: {trend['observed_at'][11:16]} JST\n" if trend.get('observed_at') else '')+'\n'.join(f'{i}位 #{n[:100]}' for i,n in enumerate(trend['ranks'],1))
         if trend['previous_day'] and trend.get('previous_complete',True):
             ranks+=f"\n新規ランクイン: {show(trend['entered'],5)} / 圏外: {show(trend['left'],5)}（前回 {trend['previous_day']} 比）"
+        elif trend['previous_day']:
+            ranks+='\n前回順位は取得不完全のため差分比較なし'
     else: ranks='取得できず（本日の順位は未確認）'
+    if d.get('topic_comparison'):
+        topic_summary=f"新着 {len(d['topic_added'])}件 / 非掲載 {len(d['topic_removed'])}件（共通 {d['topic_common_pages']}カテゴリ）"
+    else: topic_summary='比較可能な観測データなし' if 'topic_comparison' in d else show(d.get('topic_added',[]))
     return (f"🌙 ROYAL TAG MAKER｜{d['day']}\n"
             f"累計 {d['total']}種類 ／ 新規 +{len(d['new'])}種類\n"
             f"【note公式 急上昇（収集終了前の観測）】\n{ranks}\n"
+            f"🌙 全件差分: {site.rstrip('/')}/changes.html\n"
             f"【新規登録】{show(d['new'])}\n"
             f"【公式お題・コンテスト新規掲載】{show(d['contest_added'],5)}\n"
             f"【公式一覧から非掲載】{show(d['contest_removed'],5)}\n"
-            f"【新着トピック】{show(d['topic_added']) if d.get('topic_pages_ok',1) else '取得失敗・前回データ維持'}\n"
+            f"【カテゴリ掲載の変化】{topic_summary}\n"
             f"【掲載注目候補】{show(d.get('trend_top',[]),5)}\n"
             f"【独自の上昇傾向】{show(d.get('rising',[]),5) if d.get('trend_ready') else '履歴蓄積中'}\n"
             f"公式一覧掲載タグは最大2個。記事に関連するタグだけ使ってね。\n"
-            f"※コングラ獲得保証なし。取得警告 {len(d['errors'])}件。トピック取得 {d.get('topic_pages_ok','?')}/{d.get('topic_pages_total','?')}ページ。\n" + (f'🌙 全件差分: {site.rstrip("/")}/changes.html\n🌙 専用サイト {site}' if site else ''))[:1900]
+            f"※コングラ獲得保証なし。取得警告 {len(d['errors'])}件。トピック取得 {d.get('topic_pages_ok','?')}/{d.get('topic_pages_total','?')}ページ。\n" + (f'🌙 専用サイト {site}' if site else ''))[:1900]
 
 def notify():
     if not PENDING.exists(): return
