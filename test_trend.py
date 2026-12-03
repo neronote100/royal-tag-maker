@@ -2,6 +2,7 @@ import unittest
 from datetime import date,timedelta
 from build_site import report,canonical_categories,genre_names,normalize_snapshot,daily_changes
 from collect import ordered_topics,parse_official_trend,merge_official_trend,message
+from trend import record
 
 class TrendTests(unittest.TestCase):
     def state(self):
@@ -77,6 +78,27 @@ class TrendTests(unittest.TestCase):
         nav='<nav><a href="/trend">急上昇</a><ol>'+''.join(f'<li><a href="/tag/{n}"><span>{i}</span><span>{n}</span></a></li>' for i,n in enumerate(names,1))+'</ol></nav>'
         self.assertEqual(parse_official_trend(main+nav),names)
         self.assertEqual(parse_official_trend(main+nav.replace('/tag/a','/tag/z')),[])
+    def test_full_trend_and_intraday_history(self):
+        names=[f'tag{i}' for i in range(1,21)]
+        html='<main id="main-content"><h1>急上昇</h1>'+''.join(f'<section><h2><a href="/tag/{n}"><span class="sr-only">{i}位</span>{n}</a></h2></section>' for i,n in enumerate(names,1))+'</main>'
+        nav='<nav><a href="/trend">急上昇</a><ol>'+''.join(f'<li><a href="/tag/{n}"><span>{i}</span></a></li>' for i,n in enumerate(names[:5],1))+'</ol></nav>'
+        self.assertEqual(parse_official_trend(html+nav),names)
+        s=self.state()
+        first=record(s,names,'2026-12-14T06:25:00+09:00')
+        self.assertTrue(first['changed'])
+        self.assertEqual(len(first['new']),20)
+        same=record(s,names,'2026-12-14T09:25:00+09:00')
+        self.assertFalse(same['changed'])
+        newer=names[1:]+['new']
+        diff=record(s,newer,'2026-12-14T12:25:00+09:00')
+        self.assertEqual(diff['entered'],['new'])
+        self.assertEqual(diff['left'],['tag1'])
+        self.assertEqual(len(s['official_trend_samples']),3)
+        self.assertEqual(len(daily_changes(s)['days'][0]['trend_samples']),3)
+        r=next(t for t in report(s)['tags'] if t['tag']=='new')
+        self.assertEqual(r['official_trend_rank'],20)
+        self.assertEqual(r['trend_score'],50)
+        with self.assertRaises(ValueError): record(s,names[:5],'2026-12-14T15:25:00+09:00')
     def test_daily_changes_common_pages_only(self):
         s=self.state()
         s['topic_observations']={'2026-12-13':{'complete':True,'pages':{'AI':['a','b'],'missing':['c']}},'2026-12-14':{'complete':True,'pages':{'AI':['b','d'],'newpage':['e']}}}
