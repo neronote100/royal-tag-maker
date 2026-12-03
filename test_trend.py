@@ -71,6 +71,20 @@ class TrendTests(unittest.TestCase):
         self.assertEqual(s['official_trend_history'][day],names)
         d=dict(day=day,total=4,new=[],contest_added=[],contest_removed=[],topic_added=[],errors=[],official_trend=delta)
         self.assertIn('1位 #AWS Quick\n2位 #冬',message(d))
+    def test_evergreen_is_separate_from_trend(self):
+        s=self.state()
+        s['tags']['冬']['count_evidence']={'count':10000,'source_url':'https://note.com/hashtag/test','index_age':'historical','checked_on':'2026-12-03'}
+        s['tags']['冬']['interest_url']='https://note.com/interests/冬'
+        s['topic_observations']={s['topic_snapshot_date']:{'complete':True,'pages':{'創作':['AI']}}}
+        r=report(s)
+        winter=next(t for t in r['tags'] if t['tag']=='冬')
+        self.assertTrue(winter['evergreen'])
+        self.assertEqual(winter['post_count'],10000)
+        self.assertIsNone(winter['trend_score'])
+        self.assertEqual(winter['category_count'],0)
+        self.assertEqual(r['evergreen_count'],1)
+        s['tags']['冬']['count_evidence']['count']=9999
+        self.assertFalse(next(t for t in report(s)['tags'] if t['tag']=='冬')['evergreen'])
     def test_observation_order(self):
         html='<main id="main-content"><h2><a href="/tag/冬">冬</a></h2><h2><a href="/tag/AI">AI</a></h2><h2><a href="/tag/冬">冬</a></h2></main>'
         self.assertEqual(ordered_topics(html),['冬','AI'])
