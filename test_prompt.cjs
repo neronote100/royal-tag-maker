@@ -56,3 +56,13 @@ const html=fs.readFileSync('public/index.html','utf8');
 const countSelect=html.match(/<select id="count">([\s\S]*?)<\/select>/)[1];
 assert.deepEqual([...countSelect.matchAll(/<option(?: selected)?>(\d+)<\/option>/g)].map(m=>Number(m[1])),[5,8,10,20,30]);
 console.log('30-tag cap verified across all prompt modes and selector');
+
+const evergreenRows=data.tags.filter(r=>r.evergreen);
+assert(evergreenRows.some(r=>r.tag==='メンバーシップ'&&r.post_count>=10000));
+assert(evergreenRows.some(r=>r.tag==='noteメンバーシップ'&&r.post_count>=10000));
+assert(evergreenRows.every(r=>r.count_evidence&&r.post_count>=10000));
+const lightEvergreen=p.selectRows(data,{...options,categories:['__not_a_category__']});
+assert(evergreenRows.every(r=>lightEvergreen.some(x=>x.tag===r.tag)));
+assert(p.inline(data,options).includes('定番タグ（タグ名,過去の観測記事数）:'));
+assert(p.urlPrompt(options,'https://example.org/').includes('evergreen'));
+console.log('Evergreen evidence verified:',evergreenRows.length,'tags');
