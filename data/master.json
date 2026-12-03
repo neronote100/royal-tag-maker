@@ -4918,10 +4918,32 @@
         "2026-12-03"
       ]
     },
+    "note": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "count_evidence": {
+        "checked_on": "2026-12-03",
+        "count": 1219442,
+        "index_age": "検索索引：確認日当日",
+        "source_url": "https://note.com/hashtag/Note振り返り?f=hot"
+      },
+      "first_seen": "2026-12-03",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-03",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "noteでよかったこと": {
       "congrats_reported": false,
       "contest_current": true,
       "contest_ever": true,
+      "count_evidence": {
+        "checked_on": "2026-12-03",
+        "count": 82175,
+        "index_age": "検索索引：約1週間前",
+        "source_url": "https://note.com/hashtag/noteの魅力"
+      },
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
       "last_seen": "2026-12-03",
@@ -4947,6 +4969,12 @@
       "congrats_reported": false,
       "contest_current": true,
       "contest_ever": true,
+      "count_evidence": {
+        "checked_on": "2026-12-03",
+        "count": 68192,
+        "index_age": "検索索引：約1週間前",
+        "source_url": "https://note.com/hashtag/noteの魅力"
+      },
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
       "last_seen": "2026-12-03",
@@ -4958,6 +4986,38 @@
       "contest_current": true,
       "contest_ever": true,
       "first_seen": "2026-12-02",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-03",
+      "topic_categories": [],
+      "topic_days": []
+    },
+    "noteメンバーシップ": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "count_evidence": {
+        "checked_on": "2026-12-03",
+        "count": 14960,
+        "index_age": "検索索引：約2週間前",
+        "source_url": "https://note.com/hashtag/noteメンバーシップ限定"
+      },
+      "first_seen": "2026-12-03",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-03",
+      "topic_categories": [],
+      "topic_days": []
+    },
+    "note初心者": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "count_evidence": {
+        "checked_on": "2026-12-03",
+        "count": 235324,
+        "index_age": "検索索引：確認日当日",
+        "source_url": "https://note.com/hashtag/Note振り返り?f=hot"
+      },
+      "first_seen": "2026-12-03",
       "hashtag_usable_verified": null,
       "last_seen": "2026-12-03",
       "topic_categories": [],
@@ -4993,6 +5053,22 @@
       "contest_current": true,
       "contest_ever": true,
       "first_seen": "2026-12-02",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-03",
+      "topic_categories": [],
+      "topic_days": []
+    },
+    "note毎日更新": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "count_evidence": {
+        "checked_on": "2026-12-03",
+        "count": 398013,
+        "index_age": "検索索引：約2週間前",
+        "source_url": "https://note.com/hashtag/毎日NOTE"
+      },
+      "first_seen": "2026-12-03",
       "hashtag_usable_verified": null,
       "last_seen": "2026-12-03",
       "topic_categories": [],
@@ -6887,6 +6963,22 @@
       "contest_current": true,
       "contest_ever": true,
       "first_seen": "2026-12-02",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-03",
+      "topic_categories": [],
+      "topic_days": []
+    },
+    "エッセイ": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "count_evidence": {
+        "checked_on": "2026-12-03",
+        "count": 2904191,
+        "index_age": "検索索引：確認日当日",
+        "source_url": "https://note.com/hashtag/Note振り返り?f=hot"
+      },
+      "first_seen": "2026-12-03",
       "hashtag_usable_verified": null,
       "last_seen": "2026-12-03",
       "topic_categories": [],
@@ -9106,6 +9198,12 @@
       "congrats_reported": false,
       "contest_current": true,
       "contest_ever": true,
+      "count_evidence": {
+        "checked_on": "2026-12-03",
+        "count": 850289,
+        "index_age": "検索索引：約2週間前",
+        "source_url": "https://note.com/hashtag/毎日NOTE"
+      },
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
       "last_seen": "2026-12-03",
@@ -13730,6 +13828,23 @@
         "2026-12-03"
       ]
     },
+    "メンバーシップ": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "count_evidence": {
+        "checked_on": "2026-12-03",
+        "count": 65276,
+        "index_age": "検索索引：約2週間前",
+        "source_url": "https://note.com/hashtag/noteメンバーシップ限定"
+      },
+      "first_seen": "2026-12-03",
+      "hashtag_usable_verified": null,
+      "interest_url": "https://note.com/interests/メンバーシップ",
+      "last_seen": "2026-12-03",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "メール文例": {
       "congrats_reported": false,
       "contest_current": false,
@@ -14883,6 +14998,22 @@
         "2026-12-02",
         "2026-12-03"
       ]
+    },
+    "万馬券狙い": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "count_evidence": {
+        "checked_on": "2026-12-03",
+        "count": 10315,
+        "index_age": "検索索引：約1か月前",
+        "source_url": "https://note.com/hashtag/メンバーシップ始めました?f=hot"
+      },
+      "first_seen": "2026-12-03",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-03",
+      "topic_categories": [],
+      "topic_days": []
     },
     "三島由紀夫": {
       "congrats_reported": false,
@@ -17433,6 +17564,22 @@
       "contest_current": true,
       "contest_ever": true,
       "first_seen": "2026-12-02",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-03",
+      "topic_categories": [],
+      "topic_days": []
+    },
+    "初心者": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "count_evidence": {
+        "checked_on": "2026-12-03",
+        "count": 133491,
+        "index_age": "検索索引：約2週間前",
+        "source_url": "https://note.com/hashtag/初心者note?f=new"
+      },
+      "first_seen": "2026-12-03",
       "hashtag_usable_verified": null,
       "last_seen": "2026-12-03",
       "topic_categories": [],
@@ -22555,6 +22702,12 @@
       "congrats_reported": false,
       "contest_current": true,
       "contest_ever": true,
+      "count_evidence": {
+        "checked_on": "2026-12-03",
+        "count": 209724,
+        "index_age": "検索索引：確認日当日",
+        "source_url": "https://note.com/hashtag/Note振り返り?f=hot"
+      },
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
       "last_seen": "2026-12-03",
@@ -23928,6 +24081,22 @@
         "2026-12-02",
         "2026-12-03"
       ]
+    },
+    "日記": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "count_evidence": {
+        "checked_on": "2026-12-03",
+        "count": 5919530,
+        "index_age": "検索索引：確認日当日",
+        "source_url": "https://note.com/hashtag/Note振り返り?f=hot"
+      },
+      "first_seen": "2026-12-03",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-03",
+      "topic_categories": [],
+      "topic_days": []
     },
     "日銀利上げ": {
       "congrats_reported": false,
@@ -25381,6 +25550,22 @@
         "2026-12-03"
       ]
     },
+    "毎日note": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "count_evidence": {
+        "checked_on": "2026-12-03",
+        "count": 1913769,
+        "index_age": "検索索引：確認日当日",
+        "source_url": "https://note.com/hashtag/Note振り返り?f=hot"
+      },
+      "first_seen": "2026-12-03",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-03",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "毎日占い": {
       "congrats_reported": false,
       "contest_current": false,
@@ -25396,10 +25581,32 @@
         "2026-12-03"
       ]
     },
+    "毎日投稿": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "count_evidence": {
+        "checked_on": "2026-12-03",
+        "count": 516754,
+        "index_age": "検索索引：約2週間前",
+        "source_url": "https://note.com/hashtag/毎日NOTE"
+      },
+      "first_seen": "2026-12-03",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-03",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "毎日更新": {
       "congrats_reported": true,
       "contest_current": false,
       "contest_ever": false,
+      "count_evidence": {
+        "checked_on": "2026-12-03",
+        "count": 706700,
+        "index_age": "検索索引：約2週間前",
+        "source_url": "https://note.com/hashtag/毎日NOTE"
+      },
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
       "last_seen": "2026-12-02",
@@ -27811,6 +28018,22 @@
       "topic_days": [
         "2026-12-03"
       ]
+    },
+    "競馬予想": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "count_evidence": {
+        "checked_on": "2026-12-03",
+        "count": 1523483,
+        "index_age": "検索索引：約1か月前",
+        "source_url": "https://note.com/hashtag/メンバーシップ始めました?f=hot"
+      },
+      "first_seen": "2026-12-03",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-03",
+      "topic_categories": [],
+      "topic_days": []
     },
     "竹内まりや（アーティスト）": {
       "congrats_reported": false,
@@ -30735,6 +30958,22 @@
         "2026-12-02",
         "2026-12-03"
       ]
+    },
+    "買い目": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "count_evidence": {
+        "checked_on": "2026-12-03",
+        "count": 29379,
+        "index_age": "検索索引：約1か月前",
+        "source_url": "https://note.com/hashtag/メンバーシップ始めました?f=hot"
+      },
+      "first_seen": "2026-12-03",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-03",
+      "topic_categories": [],
+      "topic_days": []
     },
     "買ってよかったもの": {
       "congrats_reported": false,
