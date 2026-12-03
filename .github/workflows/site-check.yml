@@ -26,6 +26,7 @@ jobs:
       - run: python build_site.py
       - run: node --check site/app.js
       - run: node --check site/prompt.js
+      - run: node --check site/changes.js
       - run: node test_prompt.cjs
       - name: Validate published data
         run: |
@@ -59,7 +60,7 @@ jobs:
               if g['key']=='all':
                   assert set(actual)=={r['tag'] for r in data['tags']}
           assert (p/'ai-index.txt').read_text().strip().endswith(f"END {len(manifest['groups'])} groups")
-          for file in ('index.html','style.css','app.js','prompt.js'):
+          for file in ('index.html','style.css','app.js','prompt.js','changes.html','changes.js','changes.json'):
               assert (p/file).is_file()
           print('Validated',data['count'],'tags and site files')
           PY
