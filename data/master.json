@@ -610,40 +610,40 @@
       "ドラゴンクエストモンスターズ4"
     ],
     "2026-12-04": [
-      "M-1グランプリ2026",
       "Gemini 4 Live",
-      "kettle",
+      "M-1グランプリ2026",
       "耐量子暗号",
-      "11月の振り返り",
-      "ドラゴンクエストモンスターズ4",
-      "馬喰町駅",
-      "冬の料理",
-      "クリスマス絵本",
-      "ハウスメイド",
-      "沖縄県（旅先）",
-      "Gemini 4",
-      "断熱シート",
-      "2027年度入試",
-      "ルーヴル美術館展",
+      "クールジャパン機構",
+      "ベストバイ2026",
+      "おやゆび駅",
       "冬のヘアケア",
-      "冬のボーナス",
-      "引き継ぎメモ",
+      "kettle",
+      "2026年振り返り",
+      "ファーザー マザー シスター ブラザー",
+      "年末挨拶メール",
+      "第3子給付",
+      "個別指導WAM",
+      "Gemini 4",
+      "冬の料理",
+      "冬コーデ",
       "Berkshire Hathaway Inc. A（BRK.A）",
-      "子どもの主体性",
-      "ファンタジー短編",
-      "HYROX",
-      "雨の夜",
-      "サブ3",
-      "ホームドア",
-      "Geminiアプリ",
-      "英語リスニング",
-      "冬ファッション",
-      "年の差恋愛",
-      "ドラパルト",
-      "間接照明",
-      "クリスマスリース",
-      "日本文学",
-      "ゴジラ‑1.0"
+      "京都紅葉",
+      "断熱シート",
+      "オルセー美術館展",
+      "冬インターン",
+      "大田原マラソン",
+      "ふたご座流星群",
+      "Thanksgiving",
+      "第3子",
+      "黄帝内経",
+      "関芳弘",
+      "ブラインドドール",
+      "夜景撮影",
+      "恋愛マンガ",
+      "AIデザイン",
+      "認識論",
+      "国語教育",
+      "イン・ザ・メガチャーチ"
     ]
   },
   "official_trend_previous_samples": {
@@ -660,6 +660,7 @@
       }
     ]
   },
+  "official_trend_record_archive": {},
   "official_trend_sample_sources": {
     "2026-12-04": "7:04の提供スクリーンショットと公開 /trend ナビゲーションで一致確認（時刻は画像表示の分単位）"
   },
@@ -741,14 +742,53 @@
         "ゴジラ‑1.0"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-04T22:29:04+09:00": {
+      "ranks": [
+        "Gemini 4 Live",
+        "M-1グランプリ2026",
+        "耐量子暗号",
+        "クールジャパン機構",
+        "ベストバイ2026",
+        "おやゆび駅",
+        "冬のヘアケア",
+        "kettle",
+        "2026年振り返り",
+        "ファーザー マザー シスター ブラザー",
+        "年末挨拶メール",
+        "第3子給付",
+        "個別指導WAM",
+        "Gemini 4",
+        "冬の料理",
+        "冬コーデ",
+        "Berkshire Hathaway Inc. A（BRK.A）",
+        "京都紅葉",
+        "断熱シート",
+        "オルセー美術館展",
+        "冬インターン",
+        "大田原マラソン",
+        "ふたご座流星群",
+        "Thanksgiving",
+        "第3子",
+        "黄帝内経",
+        "関芳弘",
+        "ブラインドドール",
+        "夜景撮影",
+        "恋愛マンガ",
+        "AIデザイン",
+        "認識論",
+        "国語教育",
+        "イン・ザ・メガチャーチ"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-04T13:33:11+09:00",
+    "observed_at": "2026-12-04T22:29:04+09:00",
     "ok": true
   },
   "official_trend_times": {
-    "2026-12-04": "2026-12-04T13:33:11+09:00"
+    "2026-12-04": "2026-12-04T22:29:04+09:00"
   },
   "tags": {
     "100円ショップ": {
@@ -5687,6 +5727,16 @@
         "2026-12-04"
       ]
     },
+    "Thanksgiving": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-04",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-04",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "Transformer": {
       "congrats_reported": false,
       "contest_current": false,
@@ -6710,6 +6760,16 @@
         "2026-12-03",
         "2026-12-04"
       ]
+    },
+    "おやゆび駅": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-04",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-04",
+      "topic_categories": [],
+      "topic_days": []
     },
     "お弁当": {
       "congrats_reported": false,
@@ -9717,6 +9777,16 @@
         "2026-12-03",
         "2026-12-04"
       ]
+    },
+    "クールジャパン機構": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-04",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-04",
+      "topic_categories": [],
+      "topic_days": []
     },
     "グラコロ": {
       "congrats_reported": false,
@@ -21603,6 +21673,16 @@
       "topic_categories": [],
       "topic_days": []
     },
+    "国語教育": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-04",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-04",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "国際交流": {
       "congrats_reported": false,
       "contest_current": false,
@@ -24412,6 +24492,16 @@
         "2026-12-03",
         "2026-12-04"
       ]
+    },
+    "年末挨拶メール": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-04",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-04",
+      "topic_categories": [],
+      "topic_days": []
     },
     "年末振り返り": {
       "congrats_reported": false,
@@ -37537,6 +37627,16 @@
         "2026-12-03",
         "2026-12-04"
       ]
+    },
+    "黄帝内経": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-04",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-04",
+      "topic_categories": [],
+      "topic_days": []
     },
     "黒猫": {
       "congrats_reported": false,
