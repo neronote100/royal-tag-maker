@@ -29,4 +29,8 @@ Python 3.12 で `python3 build_site.py` を実行すると public/ に静的サ�
 日次収集はスケジュール・手動・ワークフロー設定変更時に起動し、当日分の完了後は重複収集をスキップする。サイト検証は独立したCIで実施し、再収集やDiscord通知を行わない。
 
 ## 急上昇の独立収集
-Royal Tag Trend は日本時間0:27から3時間おきに公開 /trend を取得（実際のnote更新間隔は未確定、GitHub側の遅延あり）。上位5件のナビと本文を照合し、下部までのスクロールで連続した順位を取得する。19件未満・不整合・アクセス制限は失敗扱いとし、直前の成功データを維持する。観測時刻付きの直近60日間の記録は日別差分ページで閲覧できる。順位または構成が変化した場合のみDiscord通知。通常収集と同一のconcurrency groupで書き込み競合を防ぐ。
+Royal Tag Trend は日本時間0:27から3時間おきに公開 /trend を取得（実際のnote更新間隔は未確定、GitHub側の遅延あり）。上位5件のナビと本文を照合し、下部までのスクロールで連続した順位を取得する。19件未満・不整合・アクセス制限は失敗扱いとし、直前の成功データを維持する。観測時刻付きの直近60日間の記録は日別差分ページで閲覧できる。毎回の正常観測をDiscord通知（変化なしも通知）。通常収集と同一のconcurrency groupで書き込み競合を防ぐ。
+
+## Cloudflare予備起動
+worker.mjs は毎時7・22・37・52分に GitHub Actions の実行履歴を確認。予定から20分以上経過し、正常終了がなく、両方の収集処理が停止中の場合に workflow_dispatch を送る。同一枠の失敗後は30分以上空け、最大3回まで。既存のGitHub cronも維持。公開HTTPは静的ファイルのみで、外部から起動を要求する公開エンドポイントはない。
+Cloudflareの royal-tag-maker の Settings > Variables and Secrets に **Secret** として GITHUB_DISPATCH_TOKEN を登録する。GitHubの fine-grained PAT は neronote100/royal-tag-maker のみに限定し、Actions: Read and write を許可する。トークンはリポジトリ、公開ページ、チャットに記載しない。有効期限を管理する。異常通知も利用する場合は同じDiscord webhookの値を WATCHDOG_DISCORD_WEBHOOK としてCloudflareのSecretに別途登録する。既存GitHub Secretの値は自動転送されない。秘密未設定時は予備起動を行わず既存サイトは閲覧可能。Cronの反映と実際のAPI起動はCloudflareのログで確認する。テスト: node test_worker.mjs（APIモック）。
