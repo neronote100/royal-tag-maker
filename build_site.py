@@ -22,6 +22,65 @@ def normalize_snapshot(s):
         target.extend(n for n in ns if n not in target)
     return {**s,'pages':pages}
 
+def trend_slot(stamp):
+    """Three-hour JST observation slots, starting at minute 27."""
+    from datetime import datetime, timezone
+    return int((datetime.fromisoformat(stamp).timestamp()+9*3600-27*60)//10800)
+
+def advance_trend_records(ledger, stamp, names):
+    """Count observed appearances, not unobservable actual note update events."""
+    if len(names)<19 or len(set(names))!=len(names): return {}
+    previous=ledger.get('last_observed')
+    if previous and stamp<=previous: return {}
+    records=ledger.setdefault('records',{})
+    prior=set(ledger.get('last_ranks',[]))
+    contiguous=bool(previous and 0<=trend_slot(stamp)-trend_slot(previous)<=1)
+    slot=trend_slot(stamp)
+    result={}
+    for rank,n in enumerate(names,1):
+        r=records.setdefault(n,dict(appearances=0,observations=0,streak=0,best_streak=0,best_rank=rank,first_seen=stamp,last_seen=None,last_slot=None,return_days=None,return_kind='first'))
+        old=r['last_seen']
+        if n not in prior:
+            r['appearances']+=1
+            r['streak']=1
+            r['return_days']=(date.fromisoformat(stamp[:10])-date.fromisoformat(old[:10])).days if old else None
+            r['return_kind']='return' if old else 'first'
+        elif not contiguous:
+            r['streak']=1
+            r['return_kind']='gap'
+        elif r['last_slot']!=slot:
+            r['streak']+=1
+        r['observations']+=1
+        r['best_streak']=max(r['best_streak'],r['streak'])
+        r['best_rank']=min(r['best_rank'],rank)
+        r['last_seen']=stamp
+        r['last_slot']=slot
+        if n in prior and contiguous:
+            label=f"{r['streak']}回連続・通算{r['appearances']}度目" if r['streak']>1 else f"前回も掲載・通算{r['appearances']}度目"
+        elif r['return_kind']=='gap':
+            label=f"前回も掲載（観測欠落あり）・通算{r['appearances']}度目"
+        elif r['return_kind']=='first':
+            label='記録上の初登場'
+        else:
+            gap=r['return_days']
+            label=('同日再登場' if gap==0 else f'{gap}日ぶり')+f"・通算{r['appearances']}度目"
+        r['label']=label
+        result[n]=dict(r)
+    ledger['last_observed']=stamp
+    ledger['last_ranks']=list(names)
+    ledger.setdefault('tracking_since',stamp)
+    return result
+
+def trend_records(state):
+    # Replay retained samples on a compact lifetime checkpoint; never count partial historical lists.
+    import copy
+    ledger=copy.deepcopy(state.get('official_trend_record_archive',{}))
+    timeline={}
+    for stamp,sample in sorted(state.get('official_trend_samples',{}).items()):
+        records=advance_trend_records(ledger,stamp,sample['ranks'])
+        if records: timeline[stamp]=records
+    return ledger,timeline
+
 def report(state):
     tags=state['tags']
     snapshots={d:normalize_snapshot(s) for d,s in state.get('topic_observations',{}).items()}
@@ -57,6 +116,7 @@ def report(state):
     trend_status=state.get('official_trend_status')
     trend_current=bool(trend_day and (trend_day>=collection.get('day','')) and (trend_status.get('ok') if trend_status else collection.get('official_trend_ok')))
     official_ranks={n:i for i,n in enumerate(trend_history.get(trend_day,[]) if trend_current else [],1)}
+    ledger,record_timeline=trend_records(state)
     rows=[]
     for n,t in tags.items():
         old=t.get('topic_days',[])
@@ -89,7 +149,7 @@ def report(state):
         official='listed' if t['contest_current'] else 'previously_listed' if t['contest_ever'] else 'none'
         rows.append(dict(tag=n,evergreen=evergreen,post_count=post_count,count_evidence=evidence,interest_url=t.get('interest_url'),trend_score=score,base_trend_score=base_score,official_trend_rank=official_rank,momentum=momentum,frequency7=frequency,frequency30=monthly,position_score=rank,categories=cats,all_categories=canonical_categories(t['topic_categories']),raw_categories=t['topic_categories'],genres=genres,all_genres=genre_names(t['topic_categories']),observed_page_count=len(cats) if current else None,category_count=len(cats),genre_count=len(genres),congrats=bool(t['congrats_reported']),contest=official,last_seen=t['last_seen'],last_topic=last,kind=kind,first_seen=t['first_seen'],hashtag_verified=t.get('hashtag_usable_verified'),score_weight=sum(w for _,w in usable),topic_days=old[-30:],trend_history=[[d,s['scores'][n]] for d,s in sorted(snapshots.items()) if n in s.get('scores',{})][-30:]))
     rows.sort(key=lambda r:(r['trend_score'] is None,-(r['trend_score'] or 0),r['tag']))
-    return dict(schema=4,evergreen_count=sum(r['evergreen'] for r in rows),official_trend=dict(as_of=trend_day,observed_at=state.get('official_trend_times',{}).get(trend_day),current=trend_current,tags=trend_history.get(trend_day,[]),history=trend_history),as_of=max(state.get('last_collection',{}).get('day',day),trend_day or day),topic_as_of=day,count=len(rows),history_days=len(month),comparison_ready=compare,recent_days=len(recent),prior_days=len(prior),collection=state.get('last_collection',{}),legacy=current is None,weights=dict(frequency7=25,momentum=30,position=20,cross_category=5,cross_genre=10,freshness=10),genre_groups=GENRE_GROUPS,notes='公式急上昇の当日観測順位に応じ注目度の最低値100/95/90/85/80（6位以降は2点ずつ減少、下限50）を適用。取得失敗時は加点なし。ジャンルは独自9分類。AI（追加ページ）はAIに統合。初期値は累積カテゴリで、同日掲載ページ数は未確認。掲載データの指標。閲覧数・スキ・コングラ獲得確率ではない。欠測項目は除外して再配点。順位は観測順であり公式順位ではない。過去掲載は終了確定ではない。',tags=rows)
+    return dict(schema=4,evergreen_count=sum(r['evergreen'] for r in rows),official_trend=dict(as_of=trend_day,observed_at=state.get('official_trend_times',{}).get(trend_day),current=trend_current,tags=trend_history.get(trend_day,[]),history=trend_history,records=record_timeline.get(ledger.get('last_observed'),{}),tracking_since=ledger.get('tracking_since')),as_of=max(state.get('last_collection',{}).get('day',day),trend_day or day),topic_as_of=day,count=len(rows),history_days=len(month),comparison_ready=compare,recent_days=len(recent),prior_days=len(prior),collection=state.get('last_collection',{}),legacy=current is None,weights=dict(frequency7=25,momentum=30,position=20,cross_category=5,cross_genre=10,freshness=10),genre_groups=GENRE_GROUPS,notes='公式急上昇の当日観測順位に応じ注目度の最低値100/95/90/85/80（6位以降は2点ずつ減少、下限50）を適用。取得失敗時は加点なし。ジャンルは独自9分類。AI（追加ページ）はAIに統合。初期値は累積カテゴリで、同日掲載ページ数は未確認。掲載データの指標。閲覧数・スキ・コングラ獲得確率ではない。欠測項目は除外して再配点。順位は観測順であり公式順位ではない。過去掲載は終了確定ではない。',tags=rows)
 
 def daily_changes(state):
     """Compare only successfully observed common pages; missing pages are not removals."""
@@ -104,6 +164,7 @@ def daily_changes(state):
         a,b=history[prev],history[day]
         if require_full and (len(a)<19 or len(b)<19): return None
         return dict(previous_day=prev,added=sorted(set(b)-set(a)),removed=sorted(set(a)-set(b)))
+    ledger,timeline=trend_records(state)
     result=[]
     for day in days[-60:]:
         new=sorted(n for n,t in state['tags'].items() if t['first_seen']==day)
@@ -116,8 +177,8 @@ def daily_changes(state):
                 a=set().union(*(set(before[k]) for k in common))
                 b=set().union(*(set(after[k]) for k in common))
                 topic=dict(previous_day=prev,common_pages=len(common),excluded_pages=sorted(set(before)^set(after)),added=sorted(b-a),removed=sorted(a-b))
-        result.append(dict(day=day,new=new,topic=topic,trend=compare_lists(trends,day,True),trend_ranks=trends.get(day),trend_observed_at=times.get(day),trend_samples=[dict(observed_at=k,ranks=v['ranks']) for k,v in sorted(state.get('official_trend_samples',{}).items(),reverse=True) if k[:10]==day],contest=compare_lists(contests,day)))
-    return dict(as_of=state.get('last_collection',{}).get('day'),days=result[::-1])
+        result.append(dict(day=day,new=new,topic=topic,trend=compare_lists(trends,day,True),trend_ranks=trends.get(day),trend_observed_at=times.get(day),trend_samples=[dict(observed_at=k,ranks=v['ranks'],records=timeline.get(k,{})) for k,v in sorted(state.get('official_trend_samples',{}).items(),reverse=True) if k[:10]==day],contest=compare_lists(contests,day)))
+    return dict(as_of=state.get('last_collection',{}).get('day'),tracking_since=ledger.get('tracking_since'),trend_records=ledger.get('records',{}),days=result[::-1])
 
 def write_site():
     state=json.loads((ROOT/'data/master.json').read_text(encoding='utf-8'))
