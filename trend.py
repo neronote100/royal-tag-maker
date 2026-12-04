@@ -35,7 +35,7 @@ def collect():
     state=read(STATE)
     delta=record(state,names,stamp)
     save(STATE,state)
-    if delta['changed']: save(PENDING,delta)
+    save(PENDING,delta)
     print(f'Official trend refreshed: {len(names)} ranks, {len(delta["new"])} new DB tags; changed={delta["changed"]}')
     for i,n in enumerate(names,1): print(f'{i}: {n}')
 
@@ -49,7 +49,9 @@ def notify():
     def show(names): return '、'.join('#'+n[:50] for n in names[:8]) + (f' ほか{len(names)-8}件' if len(names)>8 else '') if names else 'なし'
     ranks='\n'.join(f'{i}位 #{n[:65]}' for i,n in enumerate(d['ranks'][:10],1))
     msg=f"🌙 ROYAL TAG MAKER｜急上昇更新\n観測 {d['observed_at'].replace('T',' ')} ／ {len(d['ranks'])}件\n全順位・差分 {SITE}changes.html\n{ranks}"
-    if d['previous']: msg+=f"\n新規ランクイン: {show(d['entered'])}\n圏外: {show(d['left'])}"
+    if not d.get('changed',True):
+        msg=f"🌙 ROYAL TAG MAKER｜急上昇チェック完了\n観測 {d['observed_at'].replace('T',' ')} ／ {len(d['ranks'])}件\n前回から順位・掲載タグともに変化なし\n全順位・差分 {SITE}changes.html"
+    elif d['previous']: msg+=f"\n新規ランクイン: {show(d['entered'])}\n圏外: {show(d['left'])}"
     else: msg+='\n初回の全順位観測（以前の不完全な記録とは比較しない）'
     try:
         r=requests.post(url,params={'wait':'true'},json={'content':msg[:1900],'allowed_mentions':{'parse':[]}},timeout=20,allow_redirects=False)
