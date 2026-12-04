@@ -4,6 +4,11 @@ on:
     # JST 00:27, 03:27, 06:27, 09:27, 12:27, 15:27, 18:27, 21:27
     - cron: '27 */3 * * *'
   workflow_dispatch:
+    inputs:
+      force:
+        description: '観測済みの時間帯でも再取得する'
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -27,7 +32,6 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - run: python -m unittest -v
-      - run: python -m playwright install chromium
       - name: Configure persistence
         run: |
           git config user.name royal-tag-bot
@@ -56,19 +60,46 @@ jobs:
         run: |
           python trend.py notify
           /tmp/save-trend.sh 'Record trend notification retry'
+      - name: Check current observation slot
+        id: slot
+        env:
+          FORCE: ${{ inputs.force || false }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from datetime import datetime, timedelta, timezone
+          from pathlib import Path
+          jst=timezone(timedelta(hours=9))
+          now=datetime.now(jst)
+          slot=now.replace(hour=(now.hour//3)*3,minute=27,second=0,microsecond=0)
+          if slot>now: slot-=timedelta(hours=3)
+          s=json.loads(Path('data/master.json').read_text(encoding='utf-8'))
+          stamp=s.get('official_trend_status',{}).get('observed_at')
+          needed=os.environ.get('FORCE','').lower()=='true' or not stamp or datetime.fromisoformat(stamp)<slot
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f: f.write('needed='+str(needed).lower()+'\n')
+          print(f'Current slot={slot}; last success={stamp}; collect={needed}')
+          PY
+      - name: Install Chromium
+        if: steps.slot.outputs.needed == 'true'
+        run: python -m playwright install chromium
       - name: Collect all visible trend ranks
+        if: steps.slot.outputs.needed == 'true'
         run: python trend.py collect
       - name: Backup collected data
+        if: steps.slot.outputs.needed == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: royal-trend-${{ github.run_id }}-${{ github.run_attempt }}
           path: data/
           retention-days: 3
       - name: Save trend data
+        if: steps.slot.outputs.needed == 'true'
         run: /tmp/save-trend.sh 'Refresh intraday official trend'
-      - name: Notify Discord when ranking changes
+      - name: Notify Discord on successful observation
+        if: steps.slot.outputs.needed == 'true'
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: python trend.py notify
       - name: Record delivery
+        if: steps.slot.outputs.needed == 'true'
         run: /tmp/save-trend.sh 'Record trend Discord delivery'
