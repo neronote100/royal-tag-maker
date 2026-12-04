@@ -1,0 +1,27 @@
+import assert from 'node:assert/strict';
+import {slots,decision,check} from './worker.mjs';
+const at=s=>Date.parse('2026-12-04T'+s+'+09:00');
+const run=(s,status='completed',conclusion='success')=>({created_at:new Date(at(s)).toISOString(),status,conclusion});
+assert.equal(slots(at('05:30:00')).daily,null);
+assert.equal(slots(at('05:37:00')).daily,at('05:17:00'));
+assert.equal(slots(at('09:46:00')).trend,at('06:27:00'));
+assert.equal(slots(at('09:47:00')).trend,at('09:27:00'));
+assert.equal(slots(at('00:07:00')).trend,Date.parse('2026-12-03T21:27:00+09:00'));
+const daily=[run('06:32:00')];
+assert.equal(decision(at('12:52:00'),{daily,trend:[run('07:17:00')]}).action,'trend');
+assert.equal(decision(at('12:52:00'),{daily,trend:[run('12:29:00')]}).action,null);
+assert.equal(decision(at('12:52:00'),{daily,trend:[run('12:28:00','in_progress',null)]}).reason,'active');
+assert.equal(decision(at('12:52:00'),{daily,trend:[run('12:35:00','completed','failure')]}).action,null);
+assert.equal(decision(at('13:22:00'),{daily,trend:[run('12:35:00','completed','failure')]}).action,'trend');
+assert.equal(decision(at('14:22:00'),{daily,trend:['12:30:00','13:00:00','13:30:00'].map(s=>run(s,'completed','failure'))}).action,null);
+assert.equal(decision(at('07:00:00'),{daily:[],trend:[]}).action,'daily');
+let calls=[];
+globalThis.fetch=async (url,opts)=>{
+ calls.push([url,opts.method||'GET']);
+ return {ok:true,status:200,json:async()=>({workflow_runs:url.includes('daily-tags')?daily:[]})};
+};
+await check({},at('12:52:00'));assert.equal(calls.length,0);
+await check({GITHUB_DISPATCH_TOKEN:'test-only'},at('12:52:00'));
+assert.equal(calls.length,3);
+assert(calls[2][0].endsWith('/trend.yml/dispatches'));assert.equal(calls[2][1],'POST');
+console.log('Watchdog slot, cooldown, concurrency and authenticated dispatch tests passed');
