@@ -4,6 +4,7 @@ from datetime import datetime, timedelta
 from urllib.robotparser import RobotFileParser
 from urllib.parse import urlsplit
 import requests
+from build_site import advance_trend_records, trend_records
 from collect import BASE, UA, JST, STATE, DATA, read, save, collect_topics_browser, merge_official_trend
 
 PENDING=DATA/'trend_pending.json'
@@ -20,9 +21,13 @@ def record(state,names,observed_at):
     state['official_trend_times']={d:v for d,v in state['official_trend_times'].items() if d in state['official_trend_history']}
     samples[observed_at]={'ranks':names,'source':'rendered public trend page; bounded scroll'}
     cutoff=(datetime.fromisoformat(day)-timedelta(days=59)).date().isoformat()
+    archive=state.setdefault('official_trend_record_archive',{})
+    for k,v in sorted(samples.items()):
+        if k[:10]<cutoff: advance_trend_records(archive,k,v['ranks'])
     state['official_trend_samples']={k:v for k,v in samples.items() if k[:10]>=cutoff}
+    _,timeline=trend_records(state)
     state['official_trend_status']={'ok':True,'observed_at':observed_at}
-    return dict(observed_at=observed_at,ranks=names,previous=previous,entered=[n for n in names if n not in old] if previous else [],left=[n for n in old if n not in names],changed=names!=old,new=delta['new'])
+    return dict(observed_at=observed_at,records=timeline.get(observed_at,{}),ranks=names,previous=previous,entered=[n for n in names if n not in old] if previous else [],left=[n for n in old if n not in names],changed=names!=old,new=delta['new'])
 
 def collect():
     if PENDING.exists(): raise RuntimeError('Deliver previous pending trend notification first')
@@ -47,12 +52,14 @@ def notify():
     if u.scheme!='https' or u.hostname!='discord.com' or not u.path.startswith('/api/webhooks/'):
         raise RuntimeError('Discord webhook configuration missing')
     def show(names): return '、'.join('#'+n[:50] for n in names[:8]) + (f' ほか{len(names)-8}件' if len(names)>8 else '') if names else 'なし'
-    ranks='\n'.join(f'{i}位 #{n[:65]}' for i,n in enumerate(d['ranks'][:10],1))
+    ranks='\n'.join(f"{i}位 #{n[:45]}｜{d.get('records',{}).get(n,{}).get('label','記録未集計')}" for i,n in enumerate(d['ranks'][:10],1))
     msg=f"🌙 ROYAL TAG MAKER｜急上昇更新\n観測 {d['observed_at'].replace('T',' ')} ／ {len(d['ranks'])}件\n全順位・差分 {SITE}changes.html\n{ranks}"
     if not d.get('changed',True):
         msg=f"🌙 ROYAL TAG MAKER｜急上昇チェック完了\n観測 {d['observed_at'].replace('T',' ')} ／ {len(d['ranks'])}件\n前回から順位・掲載タグともに変化なし\n全順位・差分 {SITE}changes.html"
     elif d['previous']: msg+=f"\n新規ランクイン: {show(d['entered'])}\n圏外: {show(d['left'])}"
     else: msg+='\n初回の全順位観測（以前の不完全な記録とは比較しない）'
+    if not d.get('changed',True) and d.get('records'):
+        msg+='\n'+ '\n'.join(f"#{n[:35]}｜{d['records'][n]['label']}" for n in d['ranks'][:3] if n in d['records'])
     try:
         r=requests.post(url,params={'wait':'true'},json={'content':msg[:1900],'allowed_mentions':{'parse':[]}},timeout=20,allow_redirects=False)
     except requests.RequestException:
