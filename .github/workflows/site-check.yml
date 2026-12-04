@@ -8,6 +8,9 @@ on:
       - 'build_site.py'
       - 'collect.py'
       - 'trend.py'
+      - 'worker.mjs'
+      - 'test_worker.mjs'
+      - 'wrangler.jsonc'
       - 'test_*.py'
       - 'test_prompt.cjs'
       - '.github/workflows/site-check.yml'
@@ -29,6 +32,7 @@ jobs:
       - run: node --check site/prompt.js
       - run: node --check site/changes.js
       - run: node test_prompt.cjs
+      - run: node test_worker.mjs
       - name: Validate published data
         run: |
           python - <<'PY'
