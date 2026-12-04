@@ -1,6 +1,6 @@
 import unittest
 from datetime import date,timedelta
-from build_site import report,canonical_categories,genre_names,normalize_snapshot,daily_changes
+from build_site import report,canonical_categories,genre_names,normalize_snapshot,daily_changes,trend_records,advance_trend_records
 from collect import ordered_topics,parse_official_trend,merge_official_trend,message
 from trend import record
 
@@ -99,6 +99,35 @@ class TrendTests(unittest.TestCase):
         self.assertEqual(r['official_trend_rank'],20)
         self.assertEqual(r['trend_score'],50)
         with self.assertRaises(ValueError): record(s,names[:5],'2026-12-14T15:25:00+09:00')
+    def test_championship_records_and_archive(self):
+        s=self.state()
+        names=['AI']+[f'tag{i}' for i in range(19)]
+        other=['other']+names[1:]
+        record(s,names,'2026-12-14T06:28:00+09:00')
+        r=record(s,names,'2026-12-14T09:28:00+09:00')['records']['AI']
+        self.assertEqual((r['streak'],r['appearances']), (2,1))
+        r=record(s,names,'2026-12-14T09:45:00+09:00')['records']['AI']
+        self.assertEqual(r['streak'],2)
+        r=record(s,names,'2026-12-14T15:28:00+09:00')['records']['AI']
+        self.assertEqual((r['streak'],r['appearances']), (1,1))
+        self.assertIn('観測欠落',r['label'])
+        record(s,other,'2026-12-14T18:28:00+09:00')
+        r=record(s,names,'2026-12-14T21:28:00+09:00')['records']['AI']
+        self.assertEqual(r['label'],'同日再登場・通算2度目')
+        record(s,other,'2026-12-15T00:28:00+09:00')
+        r=record(s,names,'2026-12-19T06:28:00+09:00')['records']['AI']
+        self.assertEqual(r['label'],'5日ぶり・通算3度目')
+        self.assertEqual(r['best_streak'],2)
+        self.assertEqual(r['best_rank'],1)
+        r=record(s,names,'2027-03-01T06:28:00+09:00')['records']['AI']
+        self.assertEqual(r['appearances'],3)
+        self.assertEqual(r['observations'],7)
+        self.assertEqual(len(s['official_trend_samples']),1)
+        ledger,timeline=trend_records(s)
+        self.assertEqual(ledger['tracking_since'],'2026-12-14T06:28:00+09:00')
+        self.assertEqual(ledger['records']['AI']['appearances'],3)
+        self.assertEqual(daily_changes(s)['trend_records']['AI']['appearances'],3)
+        self.assertEqual(advance_trend_records({},'2026-12-04T06:28:00+09:00',['partial']),{})
     def test_daily_changes_common_pages_only(self):
         s=self.state()
         s['topic_observations']={'2026-12-13':{'complete':True,'pages':{'AI':['a','b'],'missing':['c']}},'2026-12-14':{'complete':True,'pages':{'AI':['b','d'],'newpage':['e']}}}
