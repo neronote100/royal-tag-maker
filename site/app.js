@@ -43,8 +43,9 @@ function renderOfficialTrend(){
  for(const [i,tag] of (t.tags||[]).entries()){
   const row=node('div',null,'row'),a=node('a',(i+1)+'位　#'+tag,'tag');
   a.href='https://note.com/tag/'+encodeURIComponent(tag);a.target='_blank';a.rel='noopener';
-  row.append(a);box.append(row);
+  row.append(a);const r=t.records?.[tag];if(r)row.append(node('p',r.label+' ｜ 最長 '+r.best_streak+'回連続・最高 '+r.best_rank+'位','muted'));box.append(row);
  }
+ if(t.tracking_since)$('officialTrendStatus').textContent+=' ｜ 出場記録開始 '+t.tracking_since.slice(0,10);
 }
 function render(){
  if(!dataset)return;
