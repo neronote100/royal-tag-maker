@@ -943,40 +943,40 @@
       "イン・ザ・メガチャーチ"
     ],
     "2026-12-05": [
-      "Amazon Ergo",
-      "M-1グランプリ2026",
-      "Spotifyまとめ",
-      "ゴジラ‑1.0",
-      "冬の料理",
-      "2027年カレンダー",
-      "マリメッコ展",
-      "デジモンアリシオン",
-      "おやゆび駅",
-      "クリスマスギフト",
-      "冬のヘアケア",
-      "PLATEAU",
-      "格子暗号",
-      "キャリア転職",
-      "事務効率化",
-      "サラリーキャップ",
-      "円山応挙",
+      "Qwen4-35B-A3B",
+      "しんみ",
+      "耐量子暗号",
       "クールジャパン機構",
-      "ブラインドドール",
-      "デスク整理",
-      "大徳寺展",
-      "料理レシピ",
-      "Berkshire Hathaway Inc. A（BRK.A）",
-      "第3子給付",
+      "段取り表",
+      "ベストバイ2026",
+      "冬のヘアケア",
+      "偏愛映画",
+      "Spotifyまとめ",
+      "年末年始休業",
+      "人口戦略本部",
+      "AIゲーム制作",
+      "おやゆび駅",
+      "シンシナティ美術館展",
+      "個別指導WAM",
+      "冬インターン",
+      "クリスマス絵本",
+      "冬の料理",
       "冬コーデ",
-      "紅葉狩り",
-      "Gemini Notebook",
       "ふたご座流星群",
-      "レザークラフト",
-      "風邪予防",
-      "光回線",
-      "日本武道館",
-      "ゲオルク・ヴィルヘルム・フリードリヒ・ヘーゲル",
-      "少女マンガ"
+      "マリメッコ展",
+      "ステイヤーズステークス",
+      "フライパン料理",
+      "予約ページ",
+      "半導体指数",
+      "Bambu Lab",
+      "ハドウシーカー",
+      "英語文法",
+      "AI指示文",
+      "大徳寺展",
+      "クリスマスリース",
+      "AIマンガ",
+      "作り置きレシピ",
+      "短編映画"
     ]
   },
   "official_trend_previous_samples": {
@@ -1153,15 +1153,54 @@
         "少女マンガ"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-05T17:07:03+09:00": {
+      "ranks": [
+        "Qwen4-35B-A3B",
+        "しんみ",
+        "耐量子暗号",
+        "クールジャパン機構",
+        "段取り表",
+        "ベストバイ2026",
+        "冬のヘアケア",
+        "偏愛映画",
+        "Spotifyまとめ",
+        "年末年始休業",
+        "人口戦略本部",
+        "AIゲーム制作",
+        "おやゆび駅",
+        "シンシナティ美術館展",
+        "個別指導WAM",
+        "冬インターン",
+        "クリスマス絵本",
+        "冬の料理",
+        "冬コーデ",
+        "ふたご座流星群",
+        "マリメッコ展",
+        "ステイヤーズステークス",
+        "フライパン料理",
+        "予約ページ",
+        "半導体指数",
+        "Bambu Lab",
+        "ハドウシーカー",
+        "英語文法",
+        "AI指示文",
+        "大徳寺展",
+        "クリスマスリース",
+        "AIマンガ",
+        "作り置きレシピ",
+        "短編映画"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-05T07:39:07+09:00",
+    "observed_at": "2026-12-05T17:07:03+09:00",
     "ok": true
   },
   "official_trend_times": {
     "2026-12-04": "2026-12-04T22:29:04+09:00",
-    "2026-12-05": "2026-12-05T07:39:07+09:00"
+    "2026-12-05": "2026-12-05T17:07:03+09:00"
   },
   "tags": {
     "100円ショップ": {
@@ -2286,6 +2325,16 @@
         "2026-12-05"
       ]
     },
+    "AI指示文": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-05",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-05",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "AI教育": {
       "congrats_reported": false,
       "contest_current": false,
@@ -3067,6 +3116,16 @@
         "2026-12-04",
         "2026-12-05"
       ]
+    },
+    "Bambu Lab": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-05",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-05",
+      "topic_categories": [],
+      "topic_days": []
     },
     "Bambu Lab A1 mini": {
       "congrats_reported": false,
@@ -19727,6 +19786,16 @@
         "2026-12-05"
       ]
     },
+    "予約ページ": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-05",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-05",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "予約管理": {
       "congrats_reported": false,
       "contest_current": false,
@@ -26871,6 +26940,16 @@
         "2026-12-05"
       ]
     },
+    "年末年始休業": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-05",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-05",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "年末挨拶メール": {
       "congrats_reported": false,
       "contest_current": false,
@@ -31755,6 +31834,16 @@
         "2026-12-05"
       ]
     },
+    "段取り表": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-05",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-05",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "毎日note": {
       "congrats_reported": false,
       "contest_current": false,
@@ -34179,6 +34268,16 @@
         "2026-12-04",
         "2026-12-05"
       ]
+    },
+    "短編映画": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-05",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-05",
+      "topic_categories": [],
+      "topic_days": []
     },
     "短編漫画": {
       "congrats_reported": false,
