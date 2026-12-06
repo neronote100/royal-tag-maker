@@ -1276,40 +1276,40 @@
       "短編映画"
     ],
     "2026-12-06": [
-      "しんみ",
-      "Qwen4-35B-A3B",
       "Pillowfort",
-      "kettle",
-      "MiniMax M4",
-      "紅葉ライトアップ",
-      "ビリーと魔法のはじまり",
+      "Qwen4-35B-A3B",
+      "しんみ",
       "ベストバイ2026",
-      "冬の旅行",
-      "オルセー美術館展",
+      "ビリーと魔法のはじまり",
+      "耐量子暗号",
+      "2026年振り返り",
       "Spotifyまとめ2026",
-      "ホームドア",
+      "冬インターン",
+      "オルセー美術館展",
+      "帰り道のイルミネーション",
       "冬のヘアケア",
-      "コンサル転職",
-      "子どもの主体性",
-      "クールジャパン機構",
-      "オーブン料理",
-      "ケガ予防",
-      "副業 確定申告",
-      "非課税枠",
-      "登山初心者",
-      "過去問活用",
-      "古い地図",
-      "冬コーデ",
+      "Spotify Wrapped",
+      "中川圭太",
+      "馬喰町駅",
+      "小学校算数",
+      "kettle",
+      "第3子給付",
+      "ハドウシーカー",
+      "福袋2027",
+      "フライパン料理",
+      "ランゲルハンス島",
+      "コムローイ祭り",
+      "第3子",
+      "ブラックフライデーセール",
+      "年末準備",
+      "ふたご座流星群",
+      "子ども教育",
+      "語彙学習",
+      "迪化街",
+      "クリスマスリース",
+      "ドラゴンボール（マンガ）",
       "カクヨム短歌賞",
-      "ワンピースカード",
-      "あみぐるみ",
-      "ダウンジャケット",
-      "英語コーチング",
-      "ミニシアター",
-      "AIデザイン",
-      "Kindleセール",
-      "脂肪肝",
-      "怪異"
+      "デザインシステム"
     ]
   },
   "official_trend_previous_samples": {
@@ -1603,16 +1603,55 @@
         "怪異"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-06T16:52:57+09:00": {
+      "ranks": [
+        "Pillowfort",
+        "Qwen4-35B-A3B",
+        "しんみ",
+        "ベストバイ2026",
+        "ビリーと魔法のはじまり",
+        "耐量子暗号",
+        "2026年振り返り",
+        "Spotifyまとめ2026",
+        "冬インターン",
+        "オルセー美術館展",
+        "帰り道のイルミネーション",
+        "冬のヘアケア",
+        "Spotify Wrapped",
+        "中川圭太",
+        "馬喰町駅",
+        "小学校算数",
+        "kettle",
+        "第3子給付",
+        "ハドウシーカー",
+        "福袋2027",
+        "フライパン料理",
+        "ランゲルハンス島",
+        "コムローイ祭り",
+        "第3子",
+        "ブラックフライデーセール",
+        "年末準備",
+        "ふたご座流星群",
+        "子ども教育",
+        "語彙学習",
+        "迪化街",
+        "クリスマスリース",
+        "ドラゴンボール（マンガ）",
+        "カクヨム短歌賞",
+        "デザインシステム"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-06T09:19:40+09:00",
+    "observed_at": "2026-12-06T16:52:57+09:00",
     "ok": true
   },
   "official_trend_times": {
     "2026-12-04": "2026-12-04T22:29:04+09:00",
     "2026-12-05": "2026-12-05T17:07:03+09:00",
-    "2026-12-06": "2026-12-06T09:19:40+09:00"
+    "2026-12-06": "2026-12-06T16:52:57+09:00"
   },
   "tags": {
     "100円ショップ": {
@@ -12369,6 +12408,16 @@
         "2026-12-05",
         "2026-12-06"
       ]
+    },
+    "コムローイ祭り": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-06",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-06",
+      "topic_categories": [],
+      "topic_days": []
     },
     "コンサドーレ札幌": {
       "congrats_reported": false,
@@ -27750,7 +27799,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-06",
       "topic_categories": [
         "子育て"
       ],
@@ -29491,6 +29540,16 @@
         "2026-12-05",
         "2026-12-06"
       ]
+    },
+    "年末準備": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-06",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-06",
+      "topic_categories": [],
+      "topic_days": []
     },
     "年末調整": {
       "congrats_reported": false,
@@ -37705,7 +37764,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-03",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-06",
       "topic_categories": [],
       "topic_days": []
     },
@@ -42367,6 +42426,16 @@
         "2026-12-05",
         "2026-12-06"
       ]
+    },
+    "迪化街": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-06",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-06",
+      "topic_categories": [],
+      "topic_days": []
     },
     "退職": {
       "congrats_reported": false,
