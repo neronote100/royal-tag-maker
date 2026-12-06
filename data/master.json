@@ -979,40 +979,40 @@
       "短編映画"
     ],
     "2026-12-06": [
+      "しんみ",
       "Qwen4-35B-A3B",
       "Pillowfort",
+      "kettle",
       "MiniMax M4",
-      "真空ジェシカ（お笑い芸人）",
+      "紅葉ライトアップ",
       "ビリーと魔法のはじまり",
       "ベストバイ2026",
+      "冬の旅行",
+      "オルセー美術館展",
       "Spotifyまとめ2026",
+      "ホームドア",
       "冬のヘアケア",
-      "2026年振り返り",
+      "コンサル転職",
+      "子どもの主体性",
       "クールジャパン機構",
+      "オーブン料理",
+      "ケガ予防",
       "副業 確定申告",
-      "冬インターン",
-      "ターナー展",
-      "第3子給付",
-      "個別指導WAM",
-      "京都紅葉",
-      "おやゆび駅",
-      "Berkshire Hathaway Inc. A（BRK.A）",
+      "非課税枠",
+      "登山初心者",
+      "過去問活用",
+      "古い地図",
       "冬コーデ",
-      "フライパン料理",
-      "ふたご座流星群",
-      "サラリーキャップ",
-      "Bambu Lab",
+      "カクヨム短歌賞",
+      "ワンピースカード",
+      "あみぐるみ",
+      "ダウンジャケット",
+      "英語コーチング",
+      "ミニシアター",
       "AIデザイン",
-      "英語文法",
-      "子どもの自主性",
-      "Thanksgiving",
-      "ちいかわ なんか小さくてかわいいやつ（マンガ）",
-      "ブラインドドール",
-      "白内障手術",
-      "レザークラフト",
-      "芥川龍之介賞",
-      "スピノザ",
-      "比例代表"
+      "Kindleセール",
+      "脂肪肝",
+      "怪異"
     ]
   },
   "official_trend_previous_samples": {
@@ -1267,16 +1267,55 @@
         "比例代表"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-06T09:19:40+09:00": {
+      "ranks": [
+        "しんみ",
+        "Qwen4-35B-A3B",
+        "Pillowfort",
+        "kettle",
+        "MiniMax M4",
+        "紅葉ライトアップ",
+        "ビリーと魔法のはじまり",
+        "ベストバイ2026",
+        "冬の旅行",
+        "オルセー美術館展",
+        "Spotifyまとめ2026",
+        "ホームドア",
+        "冬のヘアケア",
+        "コンサル転職",
+        "子どもの主体性",
+        "クールジャパン機構",
+        "オーブン料理",
+        "ケガ予防",
+        "副業 確定申告",
+        "非課税枠",
+        "登山初心者",
+        "過去問活用",
+        "古い地図",
+        "冬コーデ",
+        "カクヨム短歌賞",
+        "ワンピースカード",
+        "あみぐるみ",
+        "ダウンジャケット",
+        "英語コーチング",
+        "ミニシアター",
+        "AIデザイン",
+        "Kindleセール",
+        "脂肪肝",
+        "怪異"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-06T03:14:41+09:00",
+    "observed_at": "2026-12-06T09:19:40+09:00",
     "ok": true
   },
   "official_trend_times": {
     "2026-12-04": "2026-12-04T22:29:04+09:00",
     "2026-12-05": "2026-12-05T17:07:03+09:00",
-    "2026-12-06": "2026-12-06T03:14:41+09:00"
+    "2026-12-06": "2026-12-06T09:19:40+09:00"
   },
   "tags": {
     "100円ショップ": {
@@ -5063,6 +5102,16 @@
         "2026-12-05"
       ]
     },
+    "Kindleセール": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-06",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-06",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "K‑POP": {
       "congrats_reported": false,
       "contest_current": false,
@@ -7225,7 +7274,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "topic_categories": [
         "音楽"
       ],
@@ -7475,7 +7524,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "topic_categories": [
         "ハンドメイド"
       ],
@@ -8149,7 +8198,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-05",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "topic_categories": [
         "エンタメ全般"
       ],
@@ -9813,7 +9862,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "topic_categories": [
         "アート・デザイン"
       ],
@@ -9904,7 +9953,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-04",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-06",
       "topic_categories": [
         "料理・グルメ"
       ],
@@ -9998,6 +10047,16 @@
         "2026-12-04",
         "2026-12-05"
       ]
+    },
+    "カクヨム短歌賞": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-06",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-06",
+      "topic_categories": [],
+      "topic_days": []
     },
     "カシミヤ": {
       "congrats_reported": false,
@@ -11127,6 +11186,16 @@
         "2026-12-04"
       ]
     },
+    "ケガ予防": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-06",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-06",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "ゲオルク・ヴィルヘルム・フリードリヒ・ヘーゲル": {
       "congrats_reported": false,
       "contest_current": false,
@@ -11288,6 +11357,16 @@
       "topic_days": [
         "2026-12-02"
       ]
+    },
+    "コンサル転職": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-06",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-06",
+      "topic_categories": [],
+      "topic_days": []
     },
     "コンテンツ会議": {
       "congrats_reported": false,
@@ -13272,7 +13351,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "topic_categories": [
         "ファッション"
       ],
@@ -16843,7 +16922,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "topic_categories": [
         "国内ニュース",
         "社会問題・時事"
@@ -17654,6 +17733,16 @@
       "topic_days": [
         "2026-12-03"
       ]
+    },
+    "ミニシアター": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-06",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-06",
+      "topic_categories": [],
+      "topic_days": []
     },
     "ミニマリスト": {
       "congrats_reported": false,
@@ -18999,7 +19088,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-03",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-06",
       "topic_categories": [
         "ホビー"
       ],
@@ -22040,6 +22129,16 @@
         "2026-12-05"
       ]
     },
+    "冬の旅行": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-06",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-06",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "冬の暮らし": {
       "congrats_reported": false,
       "contest_current": false,
@@ -23306,7 +23405,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-05",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "topic_categories": [
         "創作全般",
         "小説"
@@ -25381,7 +25480,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "topic_categories": [
         "子育て"
       ],
@@ -27638,6 +27737,16 @@
         "2026-12-04",
         "2026-12-05"
       ]
+    },
+    "怪異": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-06",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-06",
+      "topic_categories": [],
+      "topic_days": []
     },
     "怪談": {
       "congrats_reported": false,
@@ -33969,7 +34078,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "topic_categories": [
         "アウトドア"
       ],
@@ -35446,7 +35555,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "topic_categories": [
         "旅行・お出かけ"
       ],
@@ -36516,6 +36625,16 @@
       "topic_categories": [],
       "topic_days": []
     },
+    "脂肪肝": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-06",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-06",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "腰痛": {
       "congrats_reported": false,
       "contest_current": false,
@@ -37246,7 +37365,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-06",
       "topic_categories": [
         "語学"
       ],
@@ -39220,7 +39339,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "topic_categories": [
         "教育・学び"
       ],
@@ -40493,6 +40612,16 @@
       "topic_days": [
         "2026-12-02"
       ]
+    },
+    "非課税枠": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-06",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-06",
+      "topic_categories": [],
+      "topic_days": []
     },
     "面接対策": {
       "congrats_reported": false,
