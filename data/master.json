@@ -1609,40 +1609,40 @@
       "デザインシステム"
     ],
     "2026-12-07": [
-      "ベストバイ2026",
+      "Pillowfort",
       "Qwen4-35B-A3B",
       "しんみ",
-      "Pillowfort",
-      "MiniMax M4",
-      "コミティア158",
-      "君の話",
-      "COMITIA158",
-      "クリスマス料理",
-      "年末挨拶メール",
-      "クリスマス絵本",
-      "マリメッコ展",
       "U-17ワールドカップ",
-      "馬喰町駅",
+      "ベストバイ2026",
+      "Ergo",
+      "コミティア158",
+      "年末挨拶メール",
+      "君の話",
+      "冬の食卓",
+      "紅葉散策",
+      "受渡日",
+      "COMITIA158",
+      "大徳寺展",
+      "冬インターン",
+      "帰り道のイルミネーション",
+      "年末帰省",
+      "30 MUSIC CHALLENGE",
+      "冬のスキンケア",
+      "クールジャパン機構",
+      "次期学習指導要領",
+      "ブラインドドール",
       "Spotifyまとめ2026",
-      "2027年度",
-      "古い地図",
-      "就業者負担軽減支援金",
-      "退職手続き",
-      "冬のヘアケア",
-      "共働き育児",
-      "カクヨム短歌賞",
-      "ワンストップ特例",
-      "スタッドレスタイヤ",
-      "福袋2027",
+      "JR馬喰町駅",
+      "子どもの自主性",
       "ふたご座流星群",
-      "黄帝内経",
-      "英語学習法",
-      "レザークラフト",
-      "政治資金パーティー",
-      "消費者庁",
-      "大人になる",
-      "ちいかわ なんか小さくてかわいいやつ（マンガ）",
-      "Webデザイナー"
+      "冬のヘアケア",
+      "カクヨム短歌賞",
+      "冬コーデ",
+      "十二月",
+      "AI文章作成",
+      "Grand Theft Auto VI",
+      "住宅設計",
+      "Anki"
     ]
   },
   "official_trend_previous_samples": {
@@ -2053,17 +2053,56 @@
         "Webデザイナー"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-07T17:44:14+09:00": {
+      "ranks": [
+        "Pillowfort",
+        "Qwen4-35B-A3B",
+        "しんみ",
+        "U-17ワールドカップ",
+        "ベストバイ2026",
+        "Ergo",
+        "コミティア158",
+        "年末挨拶メール",
+        "君の話",
+        "冬の食卓",
+        "紅葉散策",
+        "受渡日",
+        "COMITIA158",
+        "大徳寺展",
+        "冬インターン",
+        "帰り道のイルミネーション",
+        "年末帰省",
+        "30 MUSIC CHALLENGE",
+        "冬のスキンケア",
+        "クールジャパン機構",
+        "次期学習指導要領",
+        "ブラインドドール",
+        "Spotifyまとめ2026",
+        "JR馬喰町駅",
+        "子どもの自主性",
+        "ふたご座流星群",
+        "冬のヘアケア",
+        "カクヨム短歌賞",
+        "冬コーデ",
+        "十二月",
+        "AI文章作成",
+        "Grand Theft Auto VI",
+        "住宅設計",
+        "Anki"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-07T09:26:15+09:00",
+    "observed_at": "2026-12-07T17:44:14+09:00",
     "ok": true
   },
   "official_trend_times": {
     "2026-12-04": "2026-12-04T22:29:04+09:00",
     "2026-12-05": "2026-12-05T17:07:03+09:00",
     "2026-12-06": "2026-12-06T16:52:57+09:00",
-    "2026-12-07": "2026-12-07T09:26:15+09:00"
+    "2026-12-07": "2026-12-07T17:44:14+09:00"
   },
   "tags": {
     "100円ショップ": {
@@ -3354,6 +3393,16 @@
         "2026-12-07"
       ]
     },
+    "AI文章作成": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-07",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-07",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "AI時代": {
       "congrats_reported": false,
       "contest_current": false,
@@ -3984,6 +4033,16 @@
         "2026-12-06",
         "2026-12-07"
       ]
+    },
+    "Anki": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-07",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-07",
+      "topic_categories": [],
+      "topic_days": []
     },
     "Anthropic": {
       "congrats_reported": false,
@@ -27136,6 +27195,16 @@
         "2026-12-07"
       ]
     },
+    "受渡日": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-07",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-07",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "受験体験記": {
       "congrats_reported": false,
       "contest_current": true,
@@ -31568,6 +31637,16 @@
         "2026-12-06",
         "2026-12-07"
       ]
+    },
+    "年末帰省": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-07",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-07",
+      "topic_categories": [],
+      "topic_days": []
     },
     "年末年始休業": {
       "congrats_reported": false,
@@ -36979,6 +37058,16 @@
         "2026-12-03",
         "2026-12-04"
       ]
+    },
+    "次期学習指導要領": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-07",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-07",
+      "topic_categories": [],
+      "topic_days": []
     },
     "歌川広重": {
       "congrats_reported": false,
