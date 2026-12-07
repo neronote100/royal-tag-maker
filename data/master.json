@@ -1312,40 +1312,40 @@
       "デザインシステム"
     ],
     "2026-12-07": [
-      "Pillowfort",
-      "Qwen4-35B-A3B",
-      "ビリーと魔法のはじまり",
       "ベストバイ2026",
-      "真空ジェシカ（お笑い芸人）",
-      "U-17ワールドカップ",
+      "Qwen4-35B-A3B",
+      "しんみ",
+      "Pillowfort",
       "MiniMax M4",
-      "Spotifyまとめ2026",
+      "コミティア158",
+      "君の話",
+      "COMITIA158",
+      "クリスマス料理",
       "年末挨拶メール",
-      "オルセー美術館展",
-      "2026年振り返り",
-      "冬インターン",
-      "年末年始旅行",
-      "冬のヘアケア",
-      "帰り道のイルミネーション",
-      "クールジャパン機構",
-      "小学校算数",
+      "クリスマス絵本",
+      "マリメッコ展",
+      "U-17ワールドカップ",
       "馬喰町駅",
+      "Spotifyまとめ2026",
+      "2027年度",
+      "古い地図",
+      "就業者負担軽減支援金",
+      "退職手続き",
+      "冬のヘアケア",
+      "共働き育児",
       "カクヨム短歌賞",
-      "フライパン料理",
-      "Berkshire Hathaway Inc. A（BRK.A）",
+      "ワンストップ特例",
+      "スタッドレスタイヤ",
+      "福袋2027",
       "ふたご座流星群",
-      "子どもの自主性",
-      "冬コーデ",
-      "ランゲルハンス島",
-      "英語文法",
-      "Bambu Lab",
-      "棒針編み",
-      "丁未",
-      "AIデザイン",
+      "黄帝内経",
+      "英語学習法",
+      "レザークラフト",
+      "政治資金パーティー",
+      "消費者庁",
+      "大人になる",
       "ちいかわ なんか小さくてかわいいやつ（マンガ）",
-      "夜景撮影",
-      "新嘗祭",
-      "Thanksgiving"
+      "Webデザイナー"
     ]
   },
   "official_trend_previous_samples": {
@@ -1717,17 +1717,56 @@
         "Thanksgiving"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-07T09:26:15+09:00": {
+      "ranks": [
+        "ベストバイ2026",
+        "Qwen4-35B-A3B",
+        "しんみ",
+        "Pillowfort",
+        "MiniMax M4",
+        "コミティア158",
+        "君の話",
+        "COMITIA158",
+        "クリスマス料理",
+        "年末挨拶メール",
+        "クリスマス絵本",
+        "マリメッコ展",
+        "U-17ワールドカップ",
+        "馬喰町駅",
+        "Spotifyまとめ2026",
+        "2027年度",
+        "古い地図",
+        "就業者負担軽減支援金",
+        "退職手続き",
+        "冬のヘアケア",
+        "共働き育児",
+        "カクヨム短歌賞",
+        "ワンストップ特例",
+        "スタッドレスタイヤ",
+        "福袋2027",
+        "ふたご座流星群",
+        "黄帝内経",
+        "英語学習法",
+        "レザークラフト",
+        "政治資金パーティー",
+        "消費者庁",
+        "大人になる",
+        "ちいかわ なんか小さくてかわいいやつ（マンガ）",
+        "Webデザイナー"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-07T03:02:25+09:00",
+    "observed_at": "2026-12-07T09:26:15+09:00",
     "ok": true
   },
   "official_trend_times": {
     "2026-12-04": "2026-12-04T22:29:04+09:00",
     "2026-12-05": "2026-12-05T17:07:03+09:00",
     "2026-12-06": "2026-12-06T16:52:57+09:00",
-    "2026-12-07": "2026-12-07T03:02:25+09:00"
+    "2026-12-07": "2026-12-07T09:26:15+09:00"
   },
   "tags": {
     "100円ショップ": {
@@ -1913,6 +1952,16 @@
       "first_seen": "2026-12-05",
       "hashtag_usable_verified": null,
       "last_seen": "2026-12-05",
+      "topic_categories": [],
+      "topic_days": []
+    },
+    "2027年度": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-07",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-07",
       "topic_categories": [],
       "topic_days": []
     },
@@ -3919,7 +3968,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-06",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "topic_categories": [
         "創作全般"
       ],
@@ -7963,6 +8012,16 @@
         "2026-12-04"
       ]
     },
+    "Webデザイナー": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-07",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-07",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "Webデザイン": {
       "congrats_reported": false,
       "contest_current": false,
@@ -9144,7 +9203,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-05",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "topic_categories": [
         "エンタメ全般"
       ],
@@ -12143,6 +12202,16 @@
         "2026-12-06"
       ]
     },
+    "クリスマス料理": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-07",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-07",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "クリスマス映画": {
       "congrats_reported": false,
       "contest_current": false,
@@ -12167,7 +12236,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-04",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "topic_categories": [
         "レビュー",
         "本レビュー"
@@ -12476,6 +12545,16 @@
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
       "last_seen": "2026-12-06",
+      "topic_categories": [],
+      "topic_days": []
+    },
+    "コミティア158": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-07",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-07",
       "topic_categories": [],
       "topic_days": []
     },
@@ -13714,7 +13793,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "topic_categories": [
         "DIY"
       ],
@@ -19044,7 +19123,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "topic_categories": [
         "アート・デザイン"
       ],
@@ -20415,7 +20494,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "topic_categories": [
         "DIY",
         "ハンドメイド"
@@ -20780,7 +20859,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "topic_categories": [
         "ライフスタイル",
         "投資・マネー",
@@ -23841,6 +23920,16 @@
       "topic_categories": [],
       "topic_days": []
     },
+    "共働き育児": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-07",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-07",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "共通テスト": {
       "congrats_reported": false,
       "contest_current": false,
@@ -25469,7 +25558,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-05",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "topic_categories": [
         "創作全般",
         "小説"
@@ -25852,7 +25941,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "topic_categories": [
         "映画・ドラマ"
       ],
@@ -26998,6 +27087,16 @@
         "2026-12-05",
         "2026-12-06"
       ]
+    },
+    "大人になる": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-07",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-07",
+      "topic_categories": [],
+      "topic_days": []
     },
     "大人の恋愛": {
       "congrats_reported": false,
@@ -29061,7 +29160,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "topic_categories": [
         "政治・経済"
       ],
@@ -31603,7 +31702,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "topic_categories": [
         "政治・経済"
       ],
@@ -35630,7 +35729,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "topic_categories": [
         "社会問題・時事"
       ],
@@ -37850,7 +37949,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-03",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "topic_categories": [],
       "topic_days": []
     },
@@ -40734,7 +40833,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "topic_categories": [
         "語学"
       ],
@@ -42553,7 +42652,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "topic_categories": [
         "キャリア"
       ],
@@ -45184,7 +45283,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-04",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-07",
       "topic_categories": [
         "健康・医療"
       ],
