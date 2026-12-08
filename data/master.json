@@ -1943,40 +1943,40 @@
       "Anki"
     ],
     "2026-12-08": [
-      "冬の食卓",
       "Pillowfort",
-      "帰り道のイルミネーション",
       "Qwen4-35B-A3B",
-      "年末の振り返り",
-      "ベストバイ2026",
-      "U-17ワールドカップ",
-      "次期学習指導要領",
-      "静かな友人",
-      "しんみ",
-      "耐量子暗号",
-      "就業者負担軽減支援金",
-      "丸の内イルミネーション",
-      "ZINEフェス東京",
       "年末挨拶メール",
-      "冬の暮らし",
+      "静かな友人",
+      "U-17ワールドカップ",
+      "就業者負担軽減支援金",
+      "27 before 2027",
+      "M-1グランプリ2026",
       "冬インターン",
-      "Spotifyまとめ2026",
-      "シンシナティ美術館展",
-      "COMITIA158",
-      "カクヨム短歌賞",
-      "PQC",
+      "楕円曲線暗号",
+      "ターナー展",
+      "冬の食卓",
+      "次期学習指導要領",
+      "お姉ちゃんの翠くん",
       "冬のヘアケア",
+      "ほしぞらの庭",
       "冬ファッション",
-      "保護者支援",
-      "iPS細胞",
-      "ふたご座流星群",
-      "骨盤底筋",
-      "Sakana AI",
-      "ブラインドドール",
+      "ベストバイ2026",
+      "帰り道のイルミネーション",
       "馬喰町駅",
+      "ふたご座流星群",
+      "断熱シート",
+      "受渡日",
+      "Muse AI",
+      "版管理",
+      "&TEAM",
+      "永観堂",
       "AIデザイン",
-      "無色透名祭",
-      "社員インタビュー"
+      "黄帝内経",
+      "英語文法",
+      "Kindleセール",
+      "カクヨム短歌賞",
+      "売上分析",
+      "異業種転職"
     ]
   },
   "official_trend_previous_samples": {
@@ -2465,10 +2465,49 @@
         "社員インタビュー"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-08T20:03:03+09:00": {
+      "ranks": [
+        "Pillowfort",
+        "Qwen4-35B-A3B",
+        "年末挨拶メール",
+        "静かな友人",
+        "U-17ワールドカップ",
+        "就業者負担軽減支援金",
+        "27 before 2027",
+        "M-1グランプリ2026",
+        "冬インターン",
+        "楕円曲線暗号",
+        "ターナー展",
+        "冬の食卓",
+        "次期学習指導要領",
+        "お姉ちゃんの翠くん",
+        "冬のヘアケア",
+        "ほしぞらの庭",
+        "冬ファッション",
+        "ベストバイ2026",
+        "帰り道のイルミネーション",
+        "馬喰町駅",
+        "ふたご座流星群",
+        "断熱シート",
+        "受渡日",
+        "Muse AI",
+        "版管理",
+        "&TEAM",
+        "永観堂",
+        "AIデザイン",
+        "黄帝内経",
+        "英語文法",
+        "Kindleセール",
+        "カクヨム短歌賞",
+        "売上分析",
+        "異業種転職"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-08T08:04:28+09:00",
+    "observed_at": "2026-12-08T20:03:03+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -2476,9 +2515,19 @@
     "2026-12-05": "2026-12-05T17:07:03+09:00",
     "2026-12-06": "2026-12-06T16:52:57+09:00",
     "2026-12-07": "2026-12-07T17:44:14+09:00",
-    "2026-12-08": "2026-12-08T08:04:28+09:00"
+    "2026-12-08": "2026-12-08T20:03:03+09:00"
   },
   "tags": {
+    "&TEAM": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-08",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-08",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "100円ショップ": {
       "congrats_reported": false,
       "contest_current": false,
@@ -7716,6 +7765,16 @@
         "2026-12-07",
         "2026-12-08"
       ]
+    },
+    "Muse AI": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-08",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-08",
+      "topic_categories": [],
+      "topic_days": []
     },
     "NAHAマラソン": {
       "congrats_reported": false,
@@ -29231,7 +29290,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-07",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "topic_categories": [],
       "topic_days": []
     },
@@ -30809,6 +30868,16 @@
         "2026-12-07",
         "2026-12-08"
       ]
+    },
+    "売上分析": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-08",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-08",
+      "topic_categories": [],
+      "topic_days": []
     },
     "売上管理": {
       "congrats_reported": false,
@@ -41417,6 +41486,16 @@
         "2026-12-08"
       ]
     },
+    "版管理": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-08",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-08",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "牛乳レシピ": {
       "congrats_reported": false,
       "contest_current": true,
@@ -42198,6 +42277,16 @@
         "2026-12-07",
         "2026-12-08"
       ]
+    },
+    "異業種転職": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-08",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-08",
+      "topic_categories": [],
+      "topic_days": []
     },
     "病能探偵": {
       "congrats_reported": false,
