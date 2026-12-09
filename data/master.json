@@ -2277,38 +2277,40 @@
       "異業種転職"
     ],
     "2026-12-09": [
-      "アズールプロミリア",
+      "Agent i",
+      "ビリーと魔法のはじまり",
+      "Pillowfort",
       "年末挨拶メール",
-      "2026年振り返り",
-      "静かな友人",
-      "フールナイト",
-      "KEY TO LIT",
-      "冬の乾燥対策",
       "U-17ワールドカップ",
-      "冬の暮らし",
-      "MUSE",
-      "中学受験算数",
-      "窓掃除",
+      "MiniMax M4",
+      "正月事始め",
+      "麻枝准",
+      "しんみ",
+      "窓際の王子様",
+      "クリスマスレシピ",
+      "冬インターン",
+      "冬のスキンケア",
       "就業者負担軽減支援金",
-      "ダイエットレシピ",
-      "ZINEフェス東京",
-      "耐量子暗号",
-      "子育てと仕事の両立",
-      "秋の紅葉",
-      "40代美容",
-      "23時間取引",
-      "冬ファッション",
-      "地球のいびき",
-      "ライブ遠征",
       "ふたご座流星群",
+      "kettle",
       "ハドウシーカー",
+      "親子遊び",
+      "冬ファッション",
+      "23時間取引",
       "カクヨム短歌賞",
-      "ハングル",
-      "建築設計",
-      "ロゴデザイン",
-      "コミュニティ運営",
+      "ターナー展",
+      "中学受験算数",
+      "旅行予算",
+      "クリスマス絵本",
+      "年末掃除",
+      "AIデザイン",
+      "福岡県議会",
       "クリスマスリース",
-      "村上龍"
+      "政府広報",
+      "K‑POP",
+      "黄帝内経",
+      "氷の城壁",
+      "マイクロフォーサーズ"
     ]
   },
   "official_trend_previous_samples": {
@@ -2873,10 +2875,49 @@
         "村上龍"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-09T20:44:52+09:00": {
+      "ranks": [
+        "Agent i",
+        "ビリーと魔法のはじまり",
+        "Pillowfort",
+        "年末挨拶メール",
+        "U-17ワールドカップ",
+        "MiniMax M4",
+        "正月事始め",
+        "麻枝准",
+        "しんみ",
+        "窓際の王子様",
+        "クリスマスレシピ",
+        "冬インターン",
+        "冬のスキンケア",
+        "就業者負担軽減支援金",
+        "ふたご座流星群",
+        "kettle",
+        "ハドウシーカー",
+        "親子遊び",
+        "冬ファッション",
+        "23時間取引",
+        "カクヨム短歌賞",
+        "ターナー展",
+        "中学受験算数",
+        "旅行予算",
+        "クリスマス絵本",
+        "年末掃除",
+        "AIデザイン",
+        "福岡県議会",
+        "クリスマスリース",
+        "政府広報",
+        "K‑POP",
+        "黄帝内経",
+        "氷の城壁",
+        "マイクロフォーサーズ"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-09T08:40:26+09:00",
+    "observed_at": "2026-12-09T20:44:52+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -2885,7 +2926,7 @@
     "2026-12-06": "2026-12-06T16:52:57+09:00",
     "2026-12-07": "2026-12-07T17:44:14+09:00",
     "2026-12-08": "2026-12-08T20:03:03+09:00",
-    "2026-12-09": "2026-12-09T08:40:26+09:00"
+    "2026-12-09": "2026-12-09T20:44:52+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -4840,6 +4881,16 @@
         "2026-12-08",
         "2026-12-09"
       ]
+    },
+    "Agent i": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-09",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-09",
+      "topic_categories": [],
+      "topic_days": []
     },
     "AirPods Pro 3": {
       "congrats_reported": false,
@@ -39413,6 +39464,16 @@
       "topic_categories": [],
       "topic_days": []
     },
+    "旅行予算": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-09",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-09",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "旅行計画": {
       "congrats_reported": false,
       "contest_current": false,
@@ -50292,6 +50353,16 @@
         "2026-12-03",
         "2026-12-04"
       ]
+    },
+    "親子遊び": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-09",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-09",
+      "topic_categories": [],
+      "topic_days": []
     },
     "親子関係": {
       "congrats_reported": false,
