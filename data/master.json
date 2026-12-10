@@ -2645,6 +2645,42 @@
       "漫画感想",
       "フットサル",
       "伊坂幸太郎"
+    ],
+    "2026-12-11": [
+      "Nano Banana 3",
+      "ベストバイ2026",
+      "ビリーと魔法のはじまり",
+      "Pillowfort",
+      "しんみ",
+      "クリスマスレシピ",
+      "正月事始め",
+      "現役ドラフト",
+      "冬のヘアケア",
+      "シンシナティ美術館展",
+      "Spotifyまとめ2026",
+      "冬インターン",
+      "手取り計算",
+      "消費税減税法案",
+      "年末年始旅行",
+      "個別指導WAM",
+      "窓際の王子様",
+      "耐量子暗号",
+      "麻枝准",
+      "冬コーデ",
+      "ハドウシーカー",
+      "受渡日",
+      "馬喰町駅",
+      "断熱シート",
+      "保育園入園",
+      "ふたご座流星群",
+      "Spotifyまとめ",
+      "英語文法",
+      "萩尾望都",
+      "AIデザイン",
+      "手術体験",
+      "アドベント",
+      "クリスマスリース",
+      "短歌連作"
     ]
   },
   "official_trend_previous_samples": {
@@ -3287,10 +3323,49 @@
         "伊坂幸太郎"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-11T03:39:27+09:00": {
+      "ranks": [
+        "Nano Banana 3",
+        "ベストバイ2026",
+        "ビリーと魔法のはじまり",
+        "Pillowfort",
+        "しんみ",
+        "クリスマスレシピ",
+        "正月事始め",
+        "現役ドラフト",
+        "冬のヘアケア",
+        "シンシナティ美術館展",
+        "Spotifyまとめ2026",
+        "冬インターン",
+        "手取り計算",
+        "消費税減税法案",
+        "年末年始旅行",
+        "個別指導WAM",
+        "窓際の王子様",
+        "耐量子暗号",
+        "麻枝准",
+        "冬コーデ",
+        "ハドウシーカー",
+        "受渡日",
+        "馬喰町駅",
+        "断熱シート",
+        "保育園入園",
+        "ふたご座流星群",
+        "Spotifyまとめ",
+        "英語文法",
+        "萩尾望都",
+        "AIデザイン",
+        "手術体験",
+        "アドベント",
+        "クリスマスリース",
+        "短歌連作"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-10T12:24:17+09:00",
+    "observed_at": "2026-12-11T03:39:27+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -3300,7 +3375,8 @@
     "2026-12-07": "2026-12-07T17:44:14+09:00",
     "2026-12-08": "2026-12-08T20:03:03+09:00",
     "2026-12-09": "2026-12-09T20:44:52+09:00",
-    "2026-12-10": "2026-12-10T12:24:17+09:00"
+    "2026-12-10": "2026-12-10T12:24:17+09:00",
+    "2026-12-11": "2026-12-11T03:39:27+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -4322,7 +4398,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "デザイン"
       ],
@@ -9604,7 +9680,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-10",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "AI",
         "コンピュータ・IT"
@@ -10070,7 +10146,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-06",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "AI",
         "ゲーム",
@@ -10740,7 +10816,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-05",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "音楽"
       ],
@@ -10759,7 +10835,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-06",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "音楽"
       ],
@@ -12900,7 +12976,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-05",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "エンタメ全般"
       ],
@@ -13202,7 +13278,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "アウトドア"
       ],
@@ -13787,7 +13863,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-10",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [],
       "topic_days": []
     },
@@ -16593,7 +16669,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "DIY",
         "ハンドメイド"
@@ -16616,7 +16692,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-08",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "料理・グルメ"
       ],
@@ -18262,7 +18338,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "アート・デザイン"
       ],
@@ -21717,7 +21793,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "ゲーム",
         "ホビー"
@@ -22713,7 +22789,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-06",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "映画・ドラマ"
       ],
@@ -24371,7 +24447,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-03",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "ガジェット",
         "ライフスタイル",
@@ -30625,7 +30701,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "子育て"
       ],
@@ -30959,7 +31035,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "教育・学び"
       ],
@@ -31808,7 +31884,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-03",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "美容"
       ],
@@ -32000,7 +32076,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "キャリア"
       ],
@@ -32044,7 +32120,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "ファッション"
       ],
@@ -33534,7 +33610,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-07",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "topic_categories": [],
       "topic_days": []
     },
@@ -39015,7 +39091,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-06",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "旅行・お出かけ"
       ],
@@ -40531,6 +40607,16 @@
         "2026-12-10"
       ]
     },
+    "手取り計算": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-11",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-11",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "手塚治虫": {
       "congrats_reported": false,
       "contest_current": false,
@@ -40697,7 +40783,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "健康・医療"
       ],
@@ -42044,7 +42130,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "DIY"
       ],
@@ -45424,7 +45510,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-08",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "住まい・暮らし"
       ],
@@ -46520,7 +46606,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-10",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "政治・経済"
       ],
@@ -47749,7 +47835,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-09",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "スポーツ",
         "野球"
@@ -48824,6 +48910,16 @@
         "2026-12-10"
       ]
     },
+    "短歌連作": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-11",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-11",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "短編ホラー": {
       "congrats_reported": false,
       "contest_current": false,
@@ -49763,7 +49859,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-09",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "創作全般",
         "小説"
@@ -51560,7 +51656,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-03",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "AI・機械学習",
         "投資・マネー",
@@ -53012,7 +53108,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "語学"
       ],
@@ -53113,7 +53209,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-10",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "マンガ"
       ],
@@ -58165,7 +58261,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-03",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "国内ニュース",
         "社会問題・時事"
@@ -58699,7 +58795,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-09",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "topic_categories": [
         "ゲーム",
         "人物・社会"
