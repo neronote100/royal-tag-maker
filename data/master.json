@@ -2946,39 +2946,39 @@
     ],
     "2026-12-11": [
       "Nano Banana 3",
-      "ベストバイ2026",
-      "ビリーと魔法のはじまり",
-      "Pillowfort",
-      "しんみ",
-      "クリスマスレシピ",
-      "正月事始め",
-      "現役ドラフト",
-      "冬のヘアケア",
-      "シンシナティ美術館展",
+      "PUKEY GODDESS SHOT TRICK",
       "Spotifyまとめ2026",
-      "冬インターン",
-      "手取り計算",
+      "しんみ",
+      "偏愛映画",
+      "冬の洗濯",
+      "私的訓練",
+      "クリスマスレシピ",
+      "冬のヘアケア",
+      "丸の内イルミネーション",
+      "特別営業時間",
       "消費税減税法案",
-      "年末年始旅行",
-      "個別指導WAM",
-      "窓際の王子様",
-      "耐量子暗号",
-      "麻枝准",
-      "冬コーデ",
-      "ハドウシーカー",
-      "受渡日",
-      "馬喰町駅",
-      "断熱シート",
-      "保育園入園",
+      "現役ドラフト",
+      "メジャーSQ",
+      "COMITIA158",
+      "冬インターン",
+      "SSR鎌",
+      "ターナー展",
       "ふたご座流星群",
-      "Spotifyまとめ",
+      "ノーベル化学賞",
+      "子どもの質問",
+      "iPad mini 8",
+      "冬コーデ",
+      "過去問活用",
+      "ハドウシーカー",
+      "Muse AI",
+      "一年の振り返り",
+      "結露対策",
+      "麻枝准",
+      "ブラインドドール",
+      "メタ解析",
       "英語文法",
-      "萩尾望都",
-      "AIデザイン",
-      "手術体験",
-      "アドベント",
-      "クリスマスリース",
-      "短歌連作"
+      "絵本読み聞かせ",
+      "村上龍"
     ]
   },
   "official_trend_previous_samples": {
@@ -3660,10 +3660,49 @@
         "短歌連作"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-11T19:58:26+09:00": {
+      "ranks": [
+        "Nano Banana 3",
+        "PUKEY GODDESS SHOT TRICK",
+        "Spotifyまとめ2026",
+        "しんみ",
+        "偏愛映画",
+        "冬の洗濯",
+        "私的訓練",
+        "クリスマスレシピ",
+        "冬のヘアケア",
+        "丸の内イルミネーション",
+        "特別営業時間",
+        "消費税減税法案",
+        "現役ドラフト",
+        "メジャーSQ",
+        "COMITIA158",
+        "冬インターン",
+        "SSR鎌",
+        "ターナー展",
+        "ふたご座流星群",
+        "ノーベル化学賞",
+        "子どもの質問",
+        "iPad mini 8",
+        "冬コーデ",
+        "過去問活用",
+        "ハドウシーカー",
+        "Muse AI",
+        "一年の振り返り",
+        "結露対策",
+        "麻枝准",
+        "ブラインドドール",
+        "メタ解析",
+        "英語文法",
+        "絵本読み聞かせ",
+        "村上龍"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-11T03:39:27+09:00",
+    "observed_at": "2026-12-11T19:58:26+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -3674,7 +3713,7 @@
     "2026-12-08": "2026-12-08T20:03:03+09:00",
     "2026-12-09": "2026-12-09T20:44:52+09:00",
     "2026-12-10": "2026-12-10T12:24:17+09:00",
-    "2026-12-11": "2026-12-11T03:39:27+09:00"
+    "2026-12-11": "2026-12-11T19:58:26+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -10112,7 +10151,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-08",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "topic_categories": [],
       "topic_days": []
     },
@@ -50059,6 +50098,16 @@
       "topic_categories": [],
       "topic_days": []
     },
+    "特別営業時間": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-11",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-11",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "特別支援教育": {
       "congrats_reported": false,
       "contest_current": false,
@@ -53973,6 +54022,16 @@
         "2026-12-10",
         "2026-12-11"
       ]
+    },
+    "絵本読み聞かせ": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-11",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-11",
+      "topic_categories": [],
+      "topic_days": []
     },
     "絵画": {
       "congrats_reported": false,
