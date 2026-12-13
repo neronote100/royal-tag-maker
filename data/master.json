@@ -3613,40 +3613,40 @@
       "ハビットトラッカー"
     ],
     "2026-12-13": [
-      "亡妃の秘宝",
       "GPT-6.3 Astra",
-      "メガルカリオZ",
+      "正月事始め",
+      "The Game Awards 2026",
       "島田麻央",
-      "Anker Nano Charging Station",
-      "漢字の日",
-      "ニコライ・アストルップ",
-      "私的訓練",
+      "亡妃の秘宝",
+      "クリスマスレシピ",
       "イスラエル政権交代",
-      "ブラインドドール",
-      "冬のヘアケア",
-      "中学受験算数",
-      "メモ活用",
-      "クリスマス菓子",
       "しんみ",
-      "Spotifyまとめ2026",
-      "コミュニケーション改善",
-      "英語文法",
-      "コミティア158",
-      "丸の内イルミネーション",
+      "私的訓練",
+      "ニコライ・アストルップ",
+      "冬インターン",
+      "年末挨拶メール",
+      "冬のヘアケア",
       "受渡日",
-      "ファミリーキャンプ",
-      "年齢別相場",
-      "Ergo",
-      "SSR鎌",
+      "ふたご座流星群",
+      "福袋2027",
+      "学科試験対策",
+      "パンチくん",
+      "年末年始旅行",
       "冬コーデ",
-      "黄帝内経",
+      "Spotifyまとめ",
+      "ハドウシーカー",
+      "収納整理",
+      "格子暗号",
+      "大和和紀",
+      "英語文法",
       "断熱シート",
-      "カクヨム短歌賞",
-      "クリスマス飾り",
-      "超知能",
+      "メタ解析",
+      "置き手紙",
       "AIデザイン",
-      "KARTE",
-      "社員インタビュー"
+      "文学フリマ京都",
+      "クリスマスリース",
+      "年末商戦",
+      "認識論"
     ]
   },
   "official_trend_previous_samples": {
@@ -4445,10 +4445,49 @@
         "社員インタビュー"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-13T22:39:58+09:00": {
+      "ranks": [
+        "GPT-6.3 Astra",
+        "正月事始め",
+        "The Game Awards 2026",
+        "島田麻央",
+        "亡妃の秘宝",
+        "クリスマスレシピ",
+        "イスラエル政権交代",
+        "しんみ",
+        "私的訓練",
+        "ニコライ・アストルップ",
+        "冬インターン",
+        "年末挨拶メール",
+        "冬のヘアケア",
+        "受渡日",
+        "ふたご座流星群",
+        "福袋2027",
+        "学科試験対策",
+        "パンチくん",
+        "年末年始旅行",
+        "冬コーデ",
+        "Spotifyまとめ",
+        "ハドウシーカー",
+        "収納整理",
+        "格子暗号",
+        "大和和紀",
+        "英語文法",
+        "断熱シート",
+        "メタ解析",
+        "置き手紙",
+        "AIデザイン",
+        "文学フリマ京都",
+        "クリスマスリース",
+        "年末商戦",
+        "認識論"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-13T07:31:10+09:00",
+    "observed_at": "2026-12-13T22:39:58+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -4461,7 +4500,7 @@
     "2026-12-10": "2026-12-10T12:24:17+09:00",
     "2026-12-11": "2026-12-11T19:58:26+09:00",
     "2026-12-12": "2026-12-12T14:59:21+09:00",
-    "2026-12-13": "2026-12-13T07:31:10+09:00"
+    "2026-12-13": "2026-12-13T22:39:58+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -26746,6 +26785,16 @@
         "2026-12-13"
       ]
     },
+    "パンチくん": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-13",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-13",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "パーソナルAIエージェント": {
       "congrats_reported": false,
       "contest_current": false,
@@ -31138,7 +31187,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "topic_categories": [
         "健康・医療"
       ],
@@ -39605,6 +39654,16 @@
         "2026-12-03"
       ]
     },
+    "収納整理": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-13",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-13",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "取材": {
       "congrats_reported": false,
       "contest_current": false,
@@ -42244,7 +42303,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-11",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "topic_categories": [
         "アート・デザイン"
       ],
@@ -46081,6 +46140,16 @@
       "topic_categories": [],
       "topic_days": []
     },
+    "年末商戦": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-13",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-13",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "年末大掃除": {
       "congrats_reported": false,
       "contest_current": false,
@@ -49413,6 +49482,16 @@
         "2026-12-12",
         "2026-12-13"
       ]
+    },
+    "文学フリマ京都": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-13",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-13",
+      "topic_categories": [],
+      "topic_days": []
     },
     "文房具": {
       "congrats_reported": false,
@@ -57994,7 +58073,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-03",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-13",
       "topic_categories": [],
       "topic_days": []
     },
