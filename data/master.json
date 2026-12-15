@@ -4616,6 +4616,42 @@
       "お薬手帳",
       "間取り設計",
       "施工管理"
+    ],
+    "2026-12-16": [
+      "Skydive",
+      "アベンジャーズ ドゥームズデイ",
+      "わが家がくれる力",
+      "拡張リーマン予想",
+      "フールナイト",
+      "2026年振り返り",
+      "オラクル決算",
+      "キャリア転職",
+      "就業者負担軽減支援金",
+      "円山応挙",
+      "ルフィ事件",
+      "冬のヘアケア",
+      "クリスマスレシピ",
+      "999号室",
+      "年末年始旅行",
+      "島田麻央",
+      "見積",
+      "防災用品",
+      "冬ファッション",
+      "急性アルファベット中毒",
+      "kettle",
+      "Anker Nano Charging Station",
+      "次期学習指導要領",
+      "私的訓練",
+      "棒針編み",
+      "共働き家庭",
+      "タミヤ",
+      "商品ページ",
+      "カクヨム短歌賞",
+      "ESP32",
+      "インソール",
+      "英語文法",
+      "哲学エッセイ",
+      "社員インタビュー"
     ]
   },
   "official_trend_previous_samples": {
@@ -5531,10 +5567,49 @@
         "施工管理"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-16T08:31:16+09:00": {
+      "ranks": [
+        "Skydive",
+        "アベンジャーズ ドゥームズデイ",
+        "わが家がくれる力",
+        "拡張リーマン予想",
+        "フールナイト",
+        "2026年振り返り",
+        "オラクル決算",
+        "キャリア転職",
+        "就業者負担軽減支援金",
+        "円山応挙",
+        "ルフィ事件",
+        "冬のヘアケア",
+        "クリスマスレシピ",
+        "999号室",
+        "年末年始旅行",
+        "島田麻央",
+        "見積",
+        "防災用品",
+        "冬ファッション",
+        "急性アルファベット中毒",
+        "kettle",
+        "Anker Nano Charging Station",
+        "次期学習指導要領",
+        "私的訓練",
+        "棒針編み",
+        "共働き家庭",
+        "タミヤ",
+        "商品ページ",
+        "カクヨム短歌賞",
+        "ESP32",
+        "インソール",
+        "英語文法",
+        "哲学エッセイ",
+        "社員インタビュー"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-15T11:17:17+09:00",
+    "observed_at": "2026-12-16T08:31:16+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -5549,7 +5624,8 @@
     "2026-12-12": "2026-12-12T14:59:21+09:00",
     "2026-12-13": "2026-12-13T22:39:58+09:00",
     "2026-12-14": "2026-12-14T14:46:57+09:00",
-    "2026-12-15": "2026-12-15T11:17:17+09:00"
+    "2026-12-15": "2026-12-15T11:17:17+09:00",
+    "2026-12-16": "2026-12-16T08:31:16+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -20024,6 +20100,16 @@
         "2026-12-15"
       ]
     },
+    "インソール": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-16",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-16",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "インタビュー": {
       "congrats_reported": false,
       "contest_current": false,
@@ -20734,6 +20820,16 @@
         "2026-12-15",
         "2026-12-16"
       ]
+    },
+    "オラクル決算": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-16",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-16",
+      "topic_categories": [],
+      "topic_days": []
     },
     "オリジナルキャラクター": {
       "congrats_reported": false,
@@ -42447,6 +42543,16 @@
       "topic_categories": [],
       "topic_days": []
     },
+    "共働き家庭": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-16",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-16",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "共働き育児": {
       "congrats_reported": false,
       "contest_current": false,
@@ -45994,6 +46100,16 @@
         "2026-12-15",
         "2026-12-16"
       ]
+    },
+    "商品ページ": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-16",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-16",
+      "topic_categories": [],
+      "topic_days": []
     },
     "問責決議案": {
       "congrats_reported": false,
@@ -71350,6 +71466,16 @@
         "2026-12-03"
       ]
     },
+    "見積": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-16",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-16",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "見積書": {
       "congrats_reported": false,
       "contest_current": false,
@@ -75605,6 +75731,16 @@
       "topic_days": [
         "2026-12-13"
       ]
+    },
+    "防災用品": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-16",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-16",
+      "topic_categories": [],
+      "topic_days": []
     },
     "防衛特別所得税": {
       "congrats_reported": false,
