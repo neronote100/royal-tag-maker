@@ -4619,39 +4619,39 @@
     ],
     "2026-12-16": [
       "Skydive",
-      "アベンジャーズ ドゥームズデイ",
       "わが家がくれる力",
+      "劇場版薬屋のひとりごと",
+      "年末挨拶メール",
+      "G20サミット",
+      "白銀の城",
       "拡張リーマン予想",
-      "フールナイト",
-      "2026年振り返り",
+      "AIセキュリティ",
+      "クリスマス菓子",
+      "Nano Banana 3",
+      "楽天市場",
+      "AIコード生成",
       "オラクル決算",
-      "キャリア転職",
-      "就業者負担軽減支援金",
-      "円山応挙",
-      "ルフィ事件",
-      "冬のヘアケア",
-      "クリスマスレシピ",
-      "999号室",
+      "フールナイト",
       "年末年始旅行",
-      "島田麻央",
-      "見積",
-      "防災用品",
-      "冬ファッション",
-      "急性アルファベット中毒",
-      "kettle",
-      "Anker Nano Charging Station",
-      "次期学習指導要領",
+      "リスニング年齢",
+      "冬のスキンケア",
+      "文学フリマ京都11",
+      "2027年目標",
       "私的訓練",
-      "棒針編み",
-      "共働き家庭",
-      "タミヤ",
-      "商品ページ",
-      "カクヨム短歌賞",
-      "ESP32",
-      "インソール",
+      "冬コーデ",
+      "OM SYSTEM PEN",
+      "断熱シート",
+      "COMITIA158",
+      "個別指導WAM",
+      "AI下書き",
+      "次期学習指導要領",
+      "冬キャンプ",
+      "急性アルファベット中毒",
       "英語文法",
-      "哲学エッセイ",
-      "社員インタビュー"
+      "ペット防災",
+      "黄帝内経",
+      "販売手数料",
+      "AI時代"
     ]
   },
   "official_trend_previous_samples": {
@@ -5606,10 +5606,49 @@
         "社員インタビュー"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-16T20:50:25+09:00": {
+      "ranks": [
+        "Skydive",
+        "わが家がくれる力",
+        "劇場版薬屋のひとりごと",
+        "年末挨拶メール",
+        "G20サミット",
+        "白銀の城",
+        "拡張リーマン予想",
+        "AIセキュリティ",
+        "クリスマス菓子",
+        "Nano Banana 3",
+        "楽天市場",
+        "AIコード生成",
+        "オラクル決算",
+        "フールナイト",
+        "年末年始旅行",
+        "リスニング年齢",
+        "冬のスキンケア",
+        "文学フリマ京都11",
+        "2027年目標",
+        "私的訓練",
+        "冬コーデ",
+        "OM SYSTEM PEN",
+        "断熱シート",
+        "COMITIA158",
+        "個別指導WAM",
+        "AI下書き",
+        "次期学習指導要領",
+        "冬キャンプ",
+        "急性アルファベット中毒",
+        "英語文法",
+        "ペット防災",
+        "黄帝内経",
+        "販売手数料",
+        "AI時代"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-16T08:31:16+09:00",
+    "observed_at": "2026-12-16T20:50:25+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -5625,7 +5664,7 @@
     "2026-12-13": "2026-12-13T22:39:58+09:00",
     "2026-12-14": "2026-12-14T14:46:57+09:00",
     "2026-12-15": "2026-12-15T11:17:17+09:00",
-    "2026-12-16": "2026-12-16T08:31:16+09:00"
+    "2026-12-16": "2026-12-16T20:50:25+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -6015,6 +6054,16 @@
         "2026-12-15",
         "2026-12-16"
       ]
+    },
+    "2027年目標": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-16",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-16",
+      "topic_categories": [],
+      "topic_days": []
     },
     "2027年運勢": {
       "congrats_reported": false,
@@ -6969,6 +7018,16 @@
         "2026-12-16"
       ]
     },
+    "AIセキュリティ": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-16",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-16",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "AIデザイン": {
       "congrats_reported": false,
       "contest_current": false,
@@ -7211,7 +7270,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-03",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-16",
       "topic_categories": [
         "AI"
       ],
@@ -72796,6 +72855,16 @@
         "2026-12-11",
         "2026-12-12"
       ]
+    },
+    "販売手数料": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-16",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-16",
+      "topic_categories": [],
+      "topic_days": []
     },
     "買い物リスト": {
       "congrats_reported": false,
