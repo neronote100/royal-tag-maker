@@ -4953,40 +4953,40 @@
       "AI時代"
     ],
     "2026-12-17": [
-      "Sakana Code",
-      "わが家がくれる力",
-      "拡張リーマン予想",
-      "アベンジャーズ ドゥームズデイ",
-      "白銀の城",
-      "ベストバイ2026",
+      "ACE Music V1 Flash",
+      "劇場版薬屋のひとりごと",
+      "Higgsfield",
+      "Advent Calendar 2026",
+      "T3 Code",
+      "コミティア158",
+      "クリスマススイーツ",
       "年末挨拶メール",
-      "G20サミット",
-      "エントロピロリン",
-      "M-1グランプリ2026",
-      "冬のヘアケア",
-      "クリスマス料理",
-      "オラクル決算",
-      "オルセー美術館展",
-      "AIセキュリティ",
-      "年末年始旅行",
-      "個別指導WAM",
-      "999号室",
-      "AIコード生成",
-      "私的訓練",
-      "リスニング年齢",
+      "スマホ写真整理",
+      "フールナイト",
+      "冬のスキンケア",
+      "受渡日",
+      "紅葉ライトアップ",
+      "食料品消費税",
+      "依頼文テンプレート",
+      "20パーセントに賭ける",
+      "拡張リーマン予想",
+      "サッカー育成",
+      "魔法騎士レイアース",
+      "育児分担",
+      "Gemini 4 Neon",
+      "中学受験算数",
       "冬コーデ",
-      "1歳児",
-      "文学フリマ京都11",
-      "奈良マラソン",
-      "Midjourney V9",
-      "小栗忠順",
-      "クリスマス飾り",
-      "冬キャンプ",
+      "指宿市（旅先）",
+      "歌詞分析",
+      "私的訓練",
+      "TOPIK",
+      "汝星のごとく",
+      "あみぐるみ",
+      "Anki",
+      "ゴールデンレトリバー",
       "人事労務",
-      "VO2max",
-      "語彙学習",
-      "哲学エッセイ",
-      "冬の花"
+      "お薬手帳",
+      "哲学エッセイ"
     ]
   },
   "official_trend_previous_samples": {
@@ -6019,10 +6019,49 @@
         "冬の花"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-17T10:50:51+09:00": {
+      "ranks": [
+        "ACE Music V1 Flash",
+        "劇場版薬屋のひとりごと",
+        "Higgsfield",
+        "Advent Calendar 2026",
+        "T3 Code",
+        "コミティア158",
+        "クリスマススイーツ",
+        "年末挨拶メール",
+        "スマホ写真整理",
+        "フールナイト",
+        "冬のスキンケア",
+        "受渡日",
+        "紅葉ライトアップ",
+        "食料品消費税",
+        "依頼文テンプレート",
+        "20パーセントに賭ける",
+        "拡張リーマン予想",
+        "サッカー育成",
+        "魔法騎士レイアース",
+        "育児分担",
+        "Gemini 4 Neon",
+        "中学受験算数",
+        "冬コーデ",
+        "指宿市（旅先）",
+        "歌詞分析",
+        "私的訓練",
+        "TOPIK",
+        "汝星のごとく",
+        "あみぐるみ",
+        "Anki",
+        "ゴールデンレトリバー",
+        "人事労務",
+        "お薬手帳",
+        "哲学エッセイ"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-17T06:16:50+09:00",
+    "observed_at": "2026-12-17T10:50:51+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -6039,7 +6078,7 @@
     "2026-12-14": "2026-12-14T14:46:57+09:00",
     "2026-12-15": "2026-12-15T11:17:17+09:00",
     "2026-12-16": "2026-12-16T20:50:25+09:00",
-    "2026-12-17": "2026-12-17T06:16:50+09:00"
+    "2026-12-17": "2026-12-17T10:50:51+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -7044,6 +7083,16 @@
         "2026-12-16",
         "2026-12-17"
       ]
+    },
+    "ACE Music V1 Flash": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-17",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-17",
+      "topic_categories": [],
+      "topic_days": []
     },
     "ACP": {
       "congrats_reported": false,
@@ -9289,7 +9338,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-07",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-17",
       "topic_categories": [],
       "topic_days": []
     },
@@ -11709,7 +11758,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-17",
       "topic_categories": [
         "AI",
         "AI・機械学習",
@@ -12509,6 +12558,16 @@
         "2026-12-16",
         "2026-12-17"
       ]
+    },
+    "Higgsfield": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-17",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-17",
+      "topic_categories": [],
+      "topic_days": []
     },
     "Hugging Face": {
       "congrats_reported": false,
@@ -16568,7 +16627,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-17",
       "topic_categories": [
         "AI",
         "コンピュータ・IT"
@@ -27846,6 +27905,16 @@
         "2026-12-16",
         "2026-12-17"
       ]
+    },
+    "スマホ写真整理": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-17",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-17",
+      "topic_categories": [],
+      "topic_days": []
     },
     "スマホ壁紙": {
       "congrats_reported": false,
@@ -43241,6 +43310,16 @@
         "2026-12-17"
       ]
     },
+    "依頼文テンプレート": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-17",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-17",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "価値観の違い": {
       "congrats_reported": false,
       "contest_current": false,
@@ -57821,6 +57900,16 @@
         "2026-12-17"
       ]
     },
+    "指宿市（旅先）": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-17",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-17",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "指導者": {
       "congrats_reported": false,
       "contest_current": false,
@@ -63790,6 +63879,16 @@
         "2026-12-14"
       ]
     },
+    "歌詞分析": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-17",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-17",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "歌詞考察": {
       "congrats_reported": false,
       "contest_current": false,
@@ -64705,7 +64804,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-15",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "topic_categories": [
         "本レビュー"
       ],
@@ -70531,7 +70630,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-17",
       "topic_categories": [
         "旅行・お出かけ"
       ],
@@ -72479,6 +72578,16 @@
         "2026-12-16",
         "2026-12-17"
       ]
+    },
+    "育児分担": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-17",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-17",
+      "topic_categories": [],
+      "topic_days": []
     },
     "育児日記": {
       "congrats_reported": false,
