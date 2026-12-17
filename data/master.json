@@ -4990,38 +4990,38 @@
     ],
     "2026-12-18": [
       "Sakana Code",
-      "2027年の目標",
-      "アベンジャーズ ドゥームズデイ",
-      "白銀の城",
-      "クリスマスレシピ",
+      "ファーザー マザー シスター ブラザー",
+      "超PayPay祭",
+      "デュエル・マスターズ プレイス",
+      "クリスマス料理",
+      "八村塁",
+      "台帳",
+      "掃除グッズ",
       "コミティア158",
-      "織田翔希",
+      "クリスマスギフト",
       "冬のヘアケア",
+      "AIデザイン",
       "G20サミット",
-      "年末挨拶メール",
       "私的訓練",
+      "2026年音楽",
+      "楕円曲線暗号",
+      "冬インターン",
+      "冬コーデ",
       "M-1グランプリ2026",
-      "楽天アフィリエイト",
-      "拡張リーマン予想",
-      "過去問解説",
+      "受渡日",
+      "数学教育",
+      "エントロピロリン",
       "親子コミュニケーション",
       "英語発音",
-      "USB-C充電",
-      "AIデザイン",
-      "冬インターン",
-      "日銀金融政策",
-      "オルセー美術館展",
-      "エントロピロリン",
-      "Spotifyまとめ2026",
-      "年末帰省",
+      "年末年始帰省",
+      "お薬手帳",
+      "聖ニコラウス",
       "断熱シート",
-      "小栗忠順",
-      "トイプードル",
       "大和和紀",
-      "冬キャンプ",
+      "和紙",
+      "サビキ釣り",
       "哲学エッセイ",
-      "あみぐるみ",
-      "芥川龍之介賞",
+      "百人一首",
       "AI時代"
     ]
   },
@@ -6172,10 +6172,49 @@
         "AI時代"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-18T07:19:04+09:00": {
+      "ranks": [
+        "Sakana Code",
+        "ファーザー マザー シスター ブラザー",
+        "超PayPay祭",
+        "デュエル・マスターズ プレイス",
+        "クリスマス料理",
+        "八村塁",
+        "台帳",
+        "掃除グッズ",
+        "コミティア158",
+        "クリスマスギフト",
+        "冬のヘアケア",
+        "AIデザイン",
+        "G20サミット",
+        "私的訓練",
+        "2026年音楽",
+        "楕円曲線暗号",
+        "冬インターン",
+        "冬コーデ",
+        "M-1グランプリ2026",
+        "受渡日",
+        "数学教育",
+        "エントロピロリン",
+        "親子コミュニケーション",
+        "英語発音",
+        "年末年始帰省",
+        "お薬手帳",
+        "聖ニコラウス",
+        "断熱シート",
+        "大和和紀",
+        "和紙",
+        "サビキ釣り",
+        "哲学エッセイ",
+        "百人一首",
+        "AI時代"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-18T02:59:05+09:00",
+    "observed_at": "2026-12-18T07:19:04+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -6193,7 +6232,7 @@
     "2026-12-15": "2026-12-15T11:17:17+09:00",
     "2026-12-16": "2026-12-16T20:50:25+09:00",
     "2026-12-17": "2026-12-17T19:11:13+09:00",
-    "2026-12-18": "2026-12-18T02:59:05+09:00"
+    "2026-12-18": "2026-12-18T07:19:04+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -6549,7 +6588,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-15",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
       "topic_categories": [
         "音楽"
       ],
@@ -19045,7 +19084,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-10",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "topic_categories": [
         "健康・医療"
       ],
@@ -24404,7 +24443,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-05",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "topic_categories": [
         "レビュー"
       ],
@@ -24693,7 +24732,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-07",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "topic_categories": [
         "料理・グルメ"
       ],
@@ -26115,7 +26154,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-14",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "topic_categories": [
         "アウトドア"
       ],
@@ -30192,7 +30231,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-17",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "topic_categories": [
         "ゲーム"
       ],
@@ -33463,7 +33502,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "topic_categories": [
         "映画・ドラマ"
       ],
@@ -44899,6 +44938,16 @@
         "2026-12-17"
       ]
     },
+    "八村塁": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-18",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-18",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "公園": {
       "congrats_reported": false,
       "contest_current": false,
@@ -45604,7 +45653,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "topic_categories": [
         "ファッション"
       ],
@@ -47640,7 +47689,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-07",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "topic_categories": [
         "投資・マネー"
       ],
@@ -48002,6 +48051,16 @@
         "2026-12-15",
         "2026-12-16"
       ]
+    },
+    "台帳": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-18",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-18",
+      "topic_categories": [],
+      "topic_days": []
     },
     "台湾問題": {
       "congrats_reported": false,
@@ -48580,6 +48639,16 @@
         "2026-12-16",
         "2026-12-17"
       ]
+    },
+    "和紙": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-18",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-18",
+      "topic_categories": [],
+      "topic_days": []
     },
     "和風ファンタジー": {
       "congrats_reported": false,
@@ -55374,6 +55443,16 @@
         "2026-12-11"
       ]
     },
+    "年末年始帰省": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-18",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-18",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "年末年始旅行": {
       "congrats_reported": false,
       "contest_current": false,
@@ -58187,7 +58266,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-17",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "topic_categories": [
         "住まい・暮らし"
       ],
@@ -59068,7 +59147,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-05",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "topic_categories": [
         "教育・学び"
       ],
@@ -63339,7 +63418,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-08",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "topic_categories": [
         "科学・テクノロジー"
       ],
@@ -68221,7 +68300,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "topic_categories": [
         "文学・文芸"
       ],
@@ -72472,6 +72551,16 @@
         "2026-12-16",
         "2026-12-17"
       ]
+    },
+    "聖ニコラウス": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-18",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-18",
+      "topic_categories": [],
+      "topic_days": []
     },
     "職務経歴書": {
       "congrats_reported": false,
@@ -77043,6 +77132,16 @@
       "topic_days": [
         "2026-12-17"
       ]
+    },
+    "超PayPay祭": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-18",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-18",
+      "topic_categories": [],
+      "topic_days": []
     },
     "超かぐや姫": {
       "congrats_reported": false,
