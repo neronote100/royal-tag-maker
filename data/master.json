@@ -4953,40 +4953,40 @@
       "AI時代"
     ],
     "2026-12-17": [
-      "ACE Music V1 Flash",
-      "劇場版薬屋のひとりごと",
+      "Sakana Code",
+      "アベンジャーズ ドゥームズデイ",
+      "冬の洗濯",
+      "クリスマスレシピ",
+      "織田翔希",
+      "Claudeウィジェット",
+      "白銀の城",
+      "G20サミット",
+      "冬のヘアケア",
+      "過去問解説",
+      "親子コミュニケーション",
+      "AIデザイン",
       "Higgsfield",
-      "Advent Calendar 2026",
-      "T3 Code",
-      "コミティア158",
-      "クリスマススイーツ",
-      "年末挨拶メール",
-      "スマホ写真整理",
-      "フールナイト",
-      "冬のスキンケア",
-      "受渡日",
-      "紅葉ライトアップ",
-      "食料品消費税",
-      "依頼文テンプレート",
-      "20パーセントに賭ける",
-      "拡張リーマン予想",
-      "サッカー育成",
-      "魔法騎士レイアース",
-      "育児分担",
-      "Gemini 4 Neon",
-      "中学受験算数",
-      "冬コーデ",
-      "指宿市（旅先）",
-      "歌詞分析",
       "私的訓練",
-      "TOPIK",
-      "汝星のごとく",
-      "あみぐるみ",
-      "Anki",
-      "ゴールデンレトリバー",
-      "人事労務",
-      "お薬手帳",
-      "哲学エッセイ"
+      "受渡日",
+      "Spotifyまとめ2026",
+      "エントロピロリン",
+      "コミティア158",
+      "冬インターン",
+      "冬ファッション",
+      "SynthID Detector",
+      "M-1グランプリ2026",
+      "オルセー美術館展",
+      "トイプードル",
+      "クリスマスイルミネーション",
+      "断熱シート",
+      "小栗忠順",
+      "フールナイト",
+      "クリスマス飾り",
+      "英語文法",
+      "船釣り",
+      "再帰的自己改善",
+      "哲学エッセイ",
+      "芥川龍之介賞"
     ]
   },
   "official_trend_previous_samples": {
@@ -6058,10 +6058,49 @@
         "哲学エッセイ"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-17T19:11:13+09:00": {
+      "ranks": [
+        "Sakana Code",
+        "アベンジャーズ ドゥームズデイ",
+        "冬の洗濯",
+        "クリスマスレシピ",
+        "織田翔希",
+        "Claudeウィジェット",
+        "白銀の城",
+        "G20サミット",
+        "冬のヘアケア",
+        "過去問解説",
+        "親子コミュニケーション",
+        "AIデザイン",
+        "Higgsfield",
+        "私的訓練",
+        "受渡日",
+        "Spotifyまとめ2026",
+        "エントロピロリン",
+        "コミティア158",
+        "冬インターン",
+        "冬ファッション",
+        "SynthID Detector",
+        "M-1グランプリ2026",
+        "オルセー美術館展",
+        "トイプードル",
+        "クリスマスイルミネーション",
+        "断熱シート",
+        "小栗忠順",
+        "フールナイト",
+        "クリスマス飾り",
+        "英語文法",
+        "船釣り",
+        "再帰的自己改善",
+        "哲学エッセイ",
+        "芥川龍之介賞"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-17T10:50:51+09:00",
+    "observed_at": "2026-12-17T19:11:13+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -6078,7 +6117,7 @@
     "2026-12-14": "2026-12-14T14:46:57+09:00",
     "2026-12-15": "2026-12-15T11:17:17+09:00",
     "2026-12-16": "2026-12-16T20:50:25+09:00",
-    "2026-12-17": "2026-12-17T10:50:51+09:00"
+    "2026-12-17": "2026-12-17T19:11:13+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -10562,6 +10601,16 @@
         "2026-12-09",
         "2026-12-10"
       ]
+    },
+    "Claudeウィジェット": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-17",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-17",
+      "topic_categories": [],
+      "topic_days": []
     },
     "Closer": {
       "congrats_reported": false,
@@ -16620,6 +16669,16 @@
         "2026-12-16",
         "2026-12-17"
       ]
+    },
+    "SynthID Detector": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-17",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-17",
+      "topic_categories": [],
+      "topic_days": []
     },
     "T3 Code": {
       "congrats_reported": false,
@@ -71729,7 +71788,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-17",
       "topic_categories": [
         "スポーツ",
         "野球"
@@ -77872,7 +77931,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-17",
       "topic_categories": [
         "教育・学び"
       ],
