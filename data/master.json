@@ -5290,40 +5290,40 @@
       "芥川龍之介賞"
     ],
     "2026-12-18": [
-      "Sakana Code",
-      "ファーザー マザー シスター ブラザー",
-      "超PayPay祭",
-      "デュエル・マスターズ プレイス",
-      "クリスマス料理",
-      "八村塁",
-      "台帳",
-      "掃除グッズ",
-      "コミティア158",
-      "クリスマスギフト",
-      "冬のヘアケア",
-      "AIデザイン",
-      "G20サミット",
-      "私的訓練",
-      "2026年音楽",
-      "楕円曲線暗号",
-      "冬インターン",
-      "冬コーデ",
+      "Muse Video 2",
+      "2026年の振り返り",
+      "年末年始休業",
+      "アベンジャーズ ドゥームズデイ",
+      "Bluetooth接続",
       "M-1グランプリ2026",
-      "受渡日",
-      "数学教育",
-      "エントロピロリン",
-      "親子コミュニケーション",
-      "英語発音",
-      "年末年始帰省",
-      "お薬手帳",
-      "聖ニコラウス",
-      "断熱シート",
-      "大和和紀",
-      "和紙",
-      "サビキ釣り",
-      "哲学エッセイ",
-      "百人一首",
-      "AI時代"
+      "過去問解説",
+      "光と闇の儀式",
+      "Lyria 4",
+      "文学フリマ京都11",
+      "私的訓練",
+      "オルセー美術館展",
+      "AI献立",
+      "クジラの背中",
+      "織田翔希",
+      "冬インターン",
+      "防衛特別所得税",
+      "冬のスキンケア",
+      "雪の夜",
+      "日銀金融政策",
+      "冬コーデ",
+      "一年の振り返り",
+      "親子遊び",
+      "登別温泉（旅先）",
+      "英検準1級",
+      "太田裕美（アーティスト）",
+      "サンワサプライ",
+      "ノロウイルス",
+      "あかね噺（マンガ）",
+      "土地選び",
+      "ユネスコ無形文化遺産",
+      "ファミリーキャンプ",
+      "iPS細胞",
+      "和紙"
     ]
   },
   "official_trend_previous_samples": {
@@ -6512,10 +6512,49 @@
         "AI時代"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-18T14:40:32+09:00": {
+      "ranks": [
+        "Muse Video 2",
+        "2026年の振り返り",
+        "年末年始休業",
+        "アベンジャーズ ドゥームズデイ",
+        "Bluetooth接続",
+        "M-1グランプリ2026",
+        "過去問解説",
+        "光と闇の儀式",
+        "Lyria 4",
+        "文学フリマ京都11",
+        "私的訓練",
+        "オルセー美術館展",
+        "AI献立",
+        "クジラの背中",
+        "織田翔希",
+        "冬インターン",
+        "防衛特別所得税",
+        "冬のスキンケア",
+        "雪の夜",
+        "日銀金融政策",
+        "冬コーデ",
+        "一年の振り返り",
+        "親子遊び",
+        "登別温泉（旅先）",
+        "英検準1級",
+        "太田裕美（アーティスト）",
+        "サンワサプライ",
+        "ノロウイルス",
+        "あかね噺（マンガ）",
+        "土地選び",
+        "ユネスコ無形文化遺産",
+        "ファミリーキャンプ",
+        "iPS細胞",
+        "和紙"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-18T07:19:04+09:00",
+    "observed_at": "2026-12-18T14:40:32+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -6533,7 +6572,7 @@
     "2026-12-15": "2026-12-15T11:17:17+09:00",
     "2026-12-16": "2026-12-16T20:50:25+09:00",
     "2026-12-17": "2026-12-17T19:11:13+09:00",
-    "2026-12-18": "2026-12-18T07:19:04+09:00"
+    "2026-12-18": "2026-12-18T14:40:32+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -10515,6 +10554,16 @@
       "topic_days": [
         "2026-12-03"
       ]
+    },
+    "Bluetooth接続": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-18",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-18",
+      "topic_categories": [],
+      "topic_days": []
     },
     "Broadcom Inc.（AVGO）": {
       "congrats_reported": false,
@@ -18615,7 +18664,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-18",
       "topic_categories": [
         "科学・テクノロジー"
       ],
@@ -27402,7 +27451,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-14",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "topic_categories": [
         "レビュー"
       ],
@@ -51271,6 +51320,16 @@
         "2026-12-09"
       ]
     },
+    "土地選び": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-18",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-18",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "土星": {
       "congrats_reported": false,
       "contest_current": false,
@@ -57572,7 +57631,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-05",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-18",
       "topic_categories": [
         "ビジネス"
       ],
@@ -70681,6 +70740,16 @@
         "2026-12-17",
         "2026-12-18"
       ]
+    },
+    "登別温泉（旅先）": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-18",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-18",
+      "topic_categories": [],
+      "topic_days": []
     },
     "登山": {
       "congrats_reported": false,
