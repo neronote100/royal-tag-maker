@@ -5324,6 +5324,42 @@
       "がん検診",
       "かぎ針編み",
       "マルティン・ハイデガー"
+    ],
+    "2026-12-19": [
+      "Claude Conjectures",
+      "Muse Video 2",
+      "アベンジャーズ ドゥームズデイ",
+      "年末買い出し",
+      "GHOSTツアー",
+      "織田翔希",
+      "クリスマスレシピ",
+      "年末年始営業案内",
+      "白銀の城",
+      "マイクロン決算",
+      "M-1グランプリ2026",
+      "冬のヘアケア",
+      "AIデザイン",
+      "冬インターン",
+      "私的訓練",
+      "クリスマス絵本",
+      "シンシナティ美術館展",
+      "クジラの背中",
+      "文学フリマ京都11",
+      "安保3文書",
+      "冬コーデ",
+      "過去問分析",
+      "Canon",
+      "コミティア158",
+      "999号室",
+      "クリスマスマーケット",
+      "断熱シート",
+      "親子遊び",
+      "パンチくん",
+      "冬キャンプ",
+      "クリスマスリース",
+      "お薬手帳",
+      "言語哲学",
+      "インディーズバンド"
     ]
   },
   "official_trend_previous_samples": {
@@ -6590,10 +6626,49 @@
         "マルティン・ハイデガー"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-19T04:53:13+09:00": {
+      "ranks": [
+        "Claude Conjectures",
+        "Muse Video 2",
+        "アベンジャーズ ドゥームズデイ",
+        "年末買い出し",
+        "GHOSTツアー",
+        "織田翔希",
+        "クリスマスレシピ",
+        "年末年始営業案内",
+        "白銀の城",
+        "マイクロン決算",
+        "M-1グランプリ2026",
+        "冬のヘアケア",
+        "AIデザイン",
+        "冬インターン",
+        "私的訓練",
+        "クリスマス絵本",
+        "シンシナティ美術館展",
+        "クジラの背中",
+        "文学フリマ京都11",
+        "安保3文書",
+        "冬コーデ",
+        "過去問分析",
+        "Canon",
+        "コミティア158",
+        "999号室",
+        "クリスマスマーケット",
+        "断熱シート",
+        "親子遊び",
+        "パンチくん",
+        "冬キャンプ",
+        "クリスマスリース",
+        "お薬手帳",
+        "言語哲学",
+        "インディーズバンド"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-18T22:05:10+09:00",
+    "observed_at": "2026-12-19T04:53:13+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -6611,7 +6686,8 @@
     "2026-12-15": "2026-12-15T11:17:17+09:00",
     "2026-12-16": "2026-12-16T20:50:25+09:00",
     "2026-12-17": "2026-12-17T19:11:13+09:00",
-    "2026-12-18": "2026-12-18T22:05:10+09:00"
+    "2026-12-18": "2026-12-18T22:05:10+09:00",
+    "2026-12-19": "2026-12-19T04:53:13+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -7622,7 +7698,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-15",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "マンガ"
       ],
@@ -8171,7 +8247,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "デザイン"
       ],
@@ -10926,7 +11002,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-18",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [],
       "topic_days": []
     },
@@ -11176,6 +11252,16 @@
         "2026-12-17",
         "2026-12-18"
       ]
+    },
+    "Claude Conjectures": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-19",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-19",
+      "topic_categories": [],
+      "topic_days": []
     },
     "Claude Duet": {
       "congrats_reported": false,
@@ -12245,7 +12331,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-18",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [],
       "topic_days": []
     },
@@ -14665,7 +14751,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "エンタメ全般"
       ],
@@ -15381,7 +15467,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-18",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "AI",
         "コンピュータ・IT"
@@ -19933,7 +20019,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-10",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "健康・医療"
       ],
@@ -21889,7 +21975,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-15",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "映画・ドラマ"
       ],
@@ -22571,6 +22657,16 @@
         "2026-12-17",
         "2026-12-18"
       ]
+    },
+    "インディーズバンド": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-19",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-19",
+      "topic_categories": [],
+      "topic_days": []
     },
     "インデックス投資": {
       "congrats_reported": false,
@@ -25304,7 +25400,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-18",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "創作全般",
         "小説"
@@ -25690,7 +25786,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "ライフスタイル",
         "旅行・お出かけ"
@@ -25735,7 +25831,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "DIY",
         "ハンドメイド"
@@ -25766,7 +25862,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-08",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "料理・グルメ"
       ],
@@ -25863,7 +25959,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-04",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "レビュー",
         "本レビュー"
@@ -26469,7 +26565,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-07",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "ホビー",
         "マンガ",
@@ -28143,7 +28239,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "アート・デザイン"
       ],
@@ -33999,7 +34095,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-13",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "ペット",
         "人物・社会",
@@ -38066,6 +38162,16 @@
         "2026-12-17",
         "2026-12-18"
       ]
+    },
+    "マイクロン決算": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-19",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-19",
+      "topic_categories": [],
+      "topic_days": []
     },
     "マイルチャンピオンシップ": {
       "congrats_reported": false,
@@ -47221,7 +47327,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-03",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "美容"
       ],
@@ -47496,7 +47602,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "キャリア"
       ],
@@ -47526,7 +47632,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "アウトドア"
       ],
@@ -47556,7 +47662,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "ファッション"
       ],
@@ -54999,6 +55105,16 @@
         "2026-12-18"
       ]
     },
+    "安保3文書": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-19",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-19",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "安藤忠雄": {
       "congrats_reported": false,
       "contest_current": false,
@@ -57709,6 +57825,16 @@
         "2026-12-11"
       ]
     },
+    "年末年始営業案内": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-19",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-19",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "年末年始帰省": {
       "congrats_reported": false,
       "contest_current": false,
@@ -57885,6 +58011,16 @@
         "2026-12-17",
         "2026-12-18"
       ]
+    },
+    "年末買い出し": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-19",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-19",
+      "topic_categories": [],
+      "topic_days": []
     },
     "年神様": {
       "congrats_reported": false,
@@ -61761,7 +61897,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-16",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "創作全般",
         "文学・文芸"
@@ -62029,7 +62165,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "DIY"
       ],
@@ -70948,7 +71084,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-15",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "ゲーム"
       ],
@@ -72468,7 +72604,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-11",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "人物・社会",
         "国内ニュース",
@@ -74828,7 +74964,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "スポーツ",
         "野球"
@@ -78644,7 +78780,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-09",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "子育て"
       ],
@@ -78898,7 +79034,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-04",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "人文・思想"
       ],
@@ -81190,7 +81326,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "教育・学び",
         "語学"
