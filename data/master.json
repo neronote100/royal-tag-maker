@@ -5291,39 +5291,39 @@
     ],
     "2026-12-18": [
       "Muse Video 2",
-      "2026年の振り返り",
-      "年末年始休業",
       "アベンジャーズ ドゥームズデイ",
-      "Bluetooth接続",
-      "M-1グランプリ2026",
-      "過去問解説",
-      "光と闇の儀式",
-      "Lyria 4",
-      "文学フリマ京都11",
-      "私的訓練",
-      "オルセー美術館展",
-      "AI献立",
-      "クジラの背中",
+      "2026年の振り返り",
+      "GHOSTツアー",
       "織田翔希",
+      "年末年始休業",
+      "白銀の城",
+      "私的訓練",
       "冬インターン",
-      "防衛特別所得税",
-      "冬のスキンケア",
-      "雪の夜",
+      "クリスマス料理",
+      "iPhone Duo",
+      "Lyria 4",
+      "シンシナティ美術館展",
+      "Canon",
+      "冬のヘアケア",
+      "過去問分析",
+      "クジラの背中",
+      "999号室",
+      "クリスマスマーケット",
+      "M-1グランプリ2026",
       "日銀金融政策",
       "冬コーデ",
-      "一年の振り返り",
+      "コミティア158",
+      "文学フリマ京都11",
+      "文民統制",
+      "断熱シート",
       "親子遊び",
-      "登別温泉（旅先）",
-      "英検準1級",
-      "太田裕美（アーティスト）",
-      "サンワサプライ",
-      "ノロウイルス",
-      "あかね噺（マンガ）",
-      "土地選び",
-      "ユネスコ無形文化遺産",
-      "ファミリーキャンプ",
-      "iPS細胞",
-      "和紙"
+      "パンチくん",
+      "キャリア転職",
+      "デザインシステム",
+      "船釣り",
+      "がん検診",
+      "かぎ針編み",
+      "マルティン・ハイデガー"
     ]
   },
   "official_trend_previous_samples": {
@@ -6551,10 +6551,49 @@
         "和紙"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-18T22:05:10+09:00": {
+      "ranks": [
+        "Muse Video 2",
+        "アベンジャーズ ドゥームズデイ",
+        "2026年の振り返り",
+        "GHOSTツアー",
+        "織田翔希",
+        "年末年始休業",
+        "白銀の城",
+        "私的訓練",
+        "冬インターン",
+        "クリスマス料理",
+        "iPhone Duo",
+        "Lyria 4",
+        "シンシナティ美術館展",
+        "Canon",
+        "冬のヘアケア",
+        "過去問分析",
+        "クジラの背中",
+        "999号室",
+        "クリスマスマーケット",
+        "M-1グランプリ2026",
+        "日銀金融政策",
+        "冬コーデ",
+        "コミティア158",
+        "文学フリマ京都11",
+        "文民統制",
+        "断熱シート",
+        "親子遊び",
+        "パンチくん",
+        "キャリア転職",
+        "デザインシステム",
+        "船釣り",
+        "がん検診",
+        "かぎ針編み",
+        "マルティン・ハイデガー"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-18T14:40:32+09:00",
+    "observed_at": "2026-12-18T22:05:10+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -6572,7 +6611,7 @@
     "2026-12-15": "2026-12-15T11:17:17+09:00",
     "2026-12-16": "2026-12-16T20:50:25+09:00",
     "2026-12-17": "2026-12-17T19:11:13+09:00",
-    "2026-12-18": "2026-12-18T14:40:32+09:00"
+    "2026-12-18": "2026-12-18T22:05:10+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -10881,6 +10920,16 @@
         "2026-12-18"
       ]
     },
+    "Canon": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-18",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-18",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "Canva": {
       "congrats_reported": false,
       "contest_current": false,
@@ -12189,6 +12238,16 @@
         "2026-12-17",
         "2026-12-18"
       ]
+    },
+    "GHOSTツアー": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-18",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-18",
+      "topic_categories": [],
+      "topic_days": []
     },
     "GLM-5.4": {
       "congrats_reported": false,
@@ -19945,6 +20004,16 @@
         "2026-12-17",
         "2026-12-18"
       ]
+    },
+    "がん検診": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-18",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-18",
+      "topic_categories": [],
+      "topic_days": []
     },
     "がん治療": {
       "congrats_reported": false,
@@ -38377,7 +38446,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "topic_categories": [
         "人文・思想"
       ],
