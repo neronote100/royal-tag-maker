@@ -5666,35 +5666,35 @@
       "GPT‑Live‑1.2",
       "Claude Conjectures",
       "アベンジャーズ ドゥームズデイ",
-      "わが家がくれる力",
+      "Steamウィンターセール",
+      "楽天大感謝祭",
       "M-1グランプリ2026",
+      "忘れん坊のサンタクロース",
       "クリスマスレシピ",
-      "白銀の城",
-      "デンバー・ナゲッツ",
+      "織田翔希",
       "ベストバイ2026",
       "コミティア158",
+      "安保3文書",
       "年末年始営業案内",
       "面接質問例",
       "冬のヘアケア",
       "2026年音楽",
       "冬休み宿題",
-      "安保3文書",
       "私的訓練",
+      "シンシナティ美術館展",
       "丸の内イルミネーション",
       "Muse AI",
       "冬インターン",
       "999号室",
-      "シンシナティ美術館展",
+      "非課税保有限度額",
       "冬コーデ",
-      "マイクロン",
-      "クジラの背中",
       "小栗忠順",
       "冬キャンプ",
       "VO2max",
       "ルフィ事件",
       "英語文法",
       "AIデザイン",
-      "棒針編み",
+      "ハンドメイド販売",
       "芥川龍之介賞",
       "採用ブランディング"
     ]
@@ -7119,10 +7119,49 @@
         "採用ブランディング"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-20T06:31:12+09:00": {
+      "ranks": [
+        "GPT‑Live‑1.2",
+        "Claude Conjectures",
+        "アベンジャーズ ドゥームズデイ",
+        "Steamウィンターセール",
+        "楽天大感謝祭",
+        "M-1グランプリ2026",
+        "忘れん坊のサンタクロース",
+        "クリスマスレシピ",
+        "織田翔希",
+        "ベストバイ2026",
+        "コミティア158",
+        "安保3文書",
+        "年末年始営業案内",
+        "面接質問例",
+        "冬のヘアケア",
+        "2026年音楽",
+        "冬休み宿題",
+        "私的訓練",
+        "シンシナティ美術館展",
+        "丸の内イルミネーション",
+        "Muse AI",
+        "冬インターン",
+        "999号室",
+        "非課税保有限度額",
+        "冬コーデ",
+        "小栗忠順",
+        "冬キャンプ",
+        "VO2max",
+        "ルフィ事件",
+        "英語文法",
+        "AIデザイン",
+        "ハンドメイド販売",
+        "芥川龍之介賞",
+        "採用ブランディング"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-20T02:13:52+09:00",
+    "observed_at": "2026-12-20T06:31:12+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -7142,7 +7181,7 @@
     "2026-12-17": "2026-12-17T19:11:13+09:00",
     "2026-12-18": "2026-12-18T22:05:10+09:00",
     "2026-12-19": "2026-12-19T18:28:33+09:00",
-    "2026-12-20": "2026-12-20T02:13:52+09:00"
+    "2026-12-20": "2026-12-20T06:31:12+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -18434,6 +18473,16 @@
         "2026-12-18",
         "2026-12-19"
       ]
+    },
+    "Steamウィンターセール": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-20",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-20",
+      "topic_categories": [],
+      "topic_days": []
     },
     "Strata": {
       "congrats_reported": false,
@@ -34961,7 +35010,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "topic_categories": [
         "ハンドメイド",
         "ビジネス"
@@ -61204,6 +61253,16 @@
       "topic_categories": [],
       "topic_days": []
     },
+    "忘れん坊のサンタクロース": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-20",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-20",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "忘年会": {
       "congrats_reported": false,
       "contest_current": false,
@@ -69137,7 +69196,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-19",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "topic_categories": [],
       "topic_days": []
     },
@@ -77994,7 +78053,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "topic_categories": [
         "スポーツ",
         "野球"
@@ -87774,6 +87833,16 @@
         "2026-12-18",
         "2026-12-19"
       ]
+    },
+    "非課税保有限度額": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-20",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-20",
+      "topic_categories": [],
+      "topic_days": []
     },
     "非課税枠": {
       "congrats_reported": false,
