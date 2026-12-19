@@ -5628,39 +5628,39 @@
     ],
     "2026-12-19": [
       "Claude Conjectures",
-      "Muse Video 2",
       "アベンジャーズ ドゥームズデイ",
-      "年末買い出し",
+      "Muse Video 2",
+      "2026年の振り返り",
+      "USB-C充電器",
+      "PUKEY GODDESS SHOT TRICK",
+      "個別指導WAM",
+      "年末帰省",
       "GHOSTツアー",
+      "U-NEXT",
+      "Advent Calendar 2026",
       "織田翔希",
-      "クリスマスレシピ",
-      "年末年始営業案内",
-      "白銀の城",
-      "マイクロン決算",
-      "M-1グランプリ2026",
+      "AI業務自動化",
+      "私的訓練",
+      "冬コーデ",
+      "保育園入園",
+      "結露対策",
+      "メガルカリオZex",
+      "表記ゆれ",
       "冬のヘアケア",
       "AIデザイン",
       "冬インターン",
-      "私的訓練",
-      "クリスマス絵本",
-      "シンシナティ美術館展",
       "クジラの背中",
-      "文学フリマ京都11",
+      "M-1グランプリ2026",
+      "シンシナティ美術館展",
       "安保3文書",
-      "冬コーデ",
-      "過去問分析",
+      "文学フリマ京都11",
       "Canon",
       "コミティア158",
-      "999号室",
-      "クリスマスマーケット",
-      "断熱シート",
-      "親子遊び",
-      "パンチくん",
-      "冬キャンプ",
-      "クリスマスリース",
-      "お薬手帳",
+      "大腸カメラ",
+      "カワセミ",
+      "棒針編み",
       "言語哲学",
-      "インディーズバンド"
+      "公務員試験"
     ]
   },
   "official_trend_previous_samples": {
@@ -6966,10 +6966,49 @@
         "インディーズバンド"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-19T09:44:31+09:00": {
+      "ranks": [
+        "Claude Conjectures",
+        "アベンジャーズ ドゥームズデイ",
+        "Muse Video 2",
+        "2026年の振り返り",
+        "USB-C充電器",
+        "PUKEY GODDESS SHOT TRICK",
+        "個別指導WAM",
+        "年末帰省",
+        "GHOSTツアー",
+        "U-NEXT",
+        "Advent Calendar 2026",
+        "織田翔希",
+        "AI業務自動化",
+        "私的訓練",
+        "冬コーデ",
+        "保育園入園",
+        "結露対策",
+        "メガルカリオZex",
+        "表記ゆれ",
+        "冬のヘアケア",
+        "AIデザイン",
+        "冬インターン",
+        "クジラの背中",
+        "M-1グランプリ2026",
+        "シンシナティ美術館展",
+        "安保3文書",
+        "文学フリマ京都11",
+        "Canon",
+        "コミティア158",
+        "大腸カメラ",
+        "カワセミ",
+        "棒針編み",
+        "言語哲学",
+        "公務員試験"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-19T04:53:13+09:00",
+    "observed_at": "2026-12-19T09:44:31+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -6988,7 +7027,7 @@
     "2026-12-16": "2026-12-16T20:50:25+09:00",
     "2026-12-17": "2026-12-17T19:11:13+09:00",
     "2026-12-18": "2026-12-18T22:05:10+09:00",
-    "2026-12-19": "2026-12-19T04:53:13+09:00"
+    "2026-12-19": "2026-12-19T09:44:31+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -9470,6 +9509,16 @@
         "2026-12-09",
         "2026-12-10"
       ]
+    },
+    "AI業務自動化": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-19",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-19",
+      "topic_categories": [],
+      "topic_days": []
     },
     "AI活用": {
       "congrats_reported": false,
@@ -18709,6 +18758,16 @@
         "2026-12-15",
         "2026-12-16"
       ]
+    },
+    "U-NEXT": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-19",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-19",
+      "topic_categories": [],
+      "topic_days": []
     },
     "U2（アーティスト）": {
       "congrats_reported": false,
@@ -48640,6 +48699,16 @@
       "topic_categories": [],
       "topic_days": []
     },
+    "公務員試験": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-19",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-19",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "公園": {
       "congrats_reported": false,
       "contest_current": false,
@@ -55182,7 +55251,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-06",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-19",
       "topic_categories": [
         "健康・医療"
       ],
@@ -59876,7 +59945,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-07",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "topic_categories": [],
       "topic_days": []
     },
@@ -81299,6 +81368,16 @@
         "2026-12-07",
         "2026-12-08"
       ]
+    },
+    "表記ゆれ": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-19",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-19",
+      "topic_categories": [],
+      "topic_days": []
     },
     "装甲騎兵ボトムズ": {
       "congrats_reported": false,
