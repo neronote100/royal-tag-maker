@@ -6638,39 +6638,39 @@
     ],
     "2026-12-22": [
       "Muse Glimmer 1.5",
-      "M-1グランプリ2026",
-      "Claude Conjectures",
-      "長野東",
-      "アベンジャーズ ドゥームズデイ",
+      "デジモンアリシオン",
+      "インカージョン",
+      "ジャンプフェスタ2027",
       "年末年始 休業案内",
-      "年末買い物",
       "民主主義まつり",
-      "ベストバイ2026",
-      "クリスマスレシピ",
-      "Steamウィンターセール",
-      "2026年音楽",
+      "冬の洗濯",
+      "Brain",
+      "長野東",
+      "法人事業税",
+      "Muse Glimmer",
+      "手作りレシピ",
+      "間違いノート",
+      "USB-C充電器",
+      "面接質問例",
+      "2027年カレンダー",
+      "よみうりランド（旅先）",
+      "親子遊び",
+      "FUJIFILM",
+      "4Kリマスター",
       "忘れん坊のサンタクロース",
-      "オルセー美術館展",
-      "冬休み宿題",
-      "就活早期化",
-      "税制改正大綱",
+      "氷の城壁",
+      "水垢",
       "四国旅行",
+      "デザインシステム",
       "冬のヘアケア",
-      "過去問分析",
-      "受渡日",
-      "冬旅行",
+      "堤防釣り",
+      "筋膜",
       "逆賊の幕臣",
-      "Muse AI",
+      "暮らしの知恵",
       "ChatGPT dot",
-      "OM SYSTEM PEN",
-      "クリスマス絵本",
-      "冬キャンプ",
-      "英語文法",
-      "Canva Cora",
-      "胚移植",
-      "薬屋のひとりごと（マンガ）",
-      "哲学エッセイ",
-      "棒針編み"
+      "中学数学",
+      "あかね噺（マンガ）",
+      "日常英会話"
     ]
   },
   "official_trend_previous_samples": {
@@ -8366,10 +8366,49 @@
         "棒針編み"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-22T11:46:10+09:00": {
+      "ranks": [
+        "Muse Glimmer 1.5",
+        "デジモンアリシオン",
+        "インカージョン",
+        "ジャンプフェスタ2027",
+        "年末年始 休業案内",
+        "民主主義まつり",
+        "冬の洗濯",
+        "Brain",
+        "長野東",
+        "法人事業税",
+        "Muse Glimmer",
+        "手作りレシピ",
+        "間違いノート",
+        "USB-C充電器",
+        "面接質問例",
+        "2027年カレンダー",
+        "よみうりランド（旅先）",
+        "親子遊び",
+        "FUJIFILM",
+        "4Kリマスター",
+        "忘れん坊のサンタクロース",
+        "氷の城壁",
+        "水垢",
+        "四国旅行",
+        "デザインシステム",
+        "冬のヘアケア",
+        "堤防釣り",
+        "筋膜",
+        "逆賊の幕臣",
+        "暮らしの知恵",
+        "ChatGPT dot",
+        "中学数学",
+        "あかね噺（マンガ）",
+        "日常英会話"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-22T06:12:22+09:00",
+    "observed_at": "2026-12-22T11:46:10+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -8391,7 +8430,7 @@
     "2026-12-19": "2026-12-19T18:28:33+09:00",
     "2026-12-20": "2026-12-20T21:41:49+09:00",
     "2026-12-21": "2026-12-21T19:56:33+09:00",
-    "2026-12-22": "2026-12-22T06:12:22+09:00"
+    "2026-12-22": "2026-12-22T11:46:10+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -8867,7 +8906,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-05",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-22",
       "topic_categories": [],
       "topic_days": []
     },
@@ -9477,7 +9516,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-03",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-22",
       "topic_categories": [
         "映画・ドラマ"
       ],
@@ -13021,6 +13060,16 @@
       "first_seen": "2026-12-18",
       "hashtag_usable_verified": null,
       "last_seen": "2026-12-18",
+      "topic_categories": [],
+      "topic_days": []
+    },
+    "Brain": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-22",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-22",
       "topic_categories": [],
       "topic_days": []
     },
@@ -18532,6 +18581,16 @@
         "2026-12-21",
         "2026-12-22"
       ]
+    },
+    "Muse Glimmer": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-22",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-22",
+      "topic_categories": [],
+      "topic_days": []
     },
     "Muse Glimmer 1.5": {
       "congrats_reported": false,
@@ -24995,6 +25054,16 @@
         "2026-12-21",
         "2026-12-22"
       ]
+    },
+    "よみうりランド（旅先）": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-22",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-22",
+      "topic_categories": [],
+      "topic_days": []
     },
     "りくりゅう": {
       "congrats_reported": false,
@@ -75008,6 +75077,16 @@
         "2026-12-22"
       ]
     },
+    "暮らしの知恵": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-22",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-22",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "曖昧な関係": {
       "congrats_reported": false,
       "contest_current": false,
@@ -85324,6 +85403,16 @@
         "2026-12-22"
       ]
     },
+    "筋膜": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-22",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-22",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "算命学": {
       "congrats_reported": false,
       "contest_current": false,
@@ -91606,7 +91695,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-09",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "topic_categories": [
         "子育て"
       ],
