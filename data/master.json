@@ -6975,39 +6975,39 @@
     ],
     "2026-12-23": [
       "Claude Opus 5.6",
-      "Astra6.3",
+      "Claude 3D Builds",
       "恋する地球人",
       "EIM1",
-      "年末チェックリスト",
-      "Lyria 4",
-      "豪快キャプテン（お笑い芸人）",
-      "国会前デモ",
-      "受渡日",
-      "クリスマス装飾",
-      "ACE COMBAT 8",
-      "依頼文テンプレート",
+      "年末買い出し",
+      "英語フレーズ",
+      "Amazonクリスマスセール",
       "クリスマス料理",
-      "面接質問例",
-      "中学受験算数",
+      "豪快キャプテン（お笑い芸人）",
+      "Path of Exile 2",
+      "飲食店集客",
+      "Astra6.3",
+      "冬ファッション",
+      "丸の内イルミネーション",
+      "Lyria 4",
+      "受渡日",
+      "冬休み宿題",
+      "個別指導WAM",
+      "聖ニコラウス",
+      "マイナビ調査",
+      "冬のヘアケア",
+      "織田翔希",
+      "部分編集",
+      "第九交響曲",
+      "家計影響",
+      "国会前デモ",
       "忘れん坊のサンタクロース",
-      "結婚式費用",
-      "xG",
-      "クリスマス映画",
-      "ブラインドドール",
-      "議員定数削減",
-      "ヘアミルク",
-      "クリスマスコーデ",
-      "マジックザギャザリング",
-      "Qwen4-35B-A3B",
-      "フィナステリド",
-      "50代の暮らし",
-      "AI相棒",
-      "ドラゴンボール（マンガ）",
-      "ドパガキ",
-      "ゲオルク・ヴィルヘルム・フリードリヒ・ヘーゲル",
-      "寝袋",
-      "自己救済",
-      "ウォーレン・バフェット"
+      "Kindle+",
+      "煤払い",
+      "大人の塗り絵",
+      "冬キャンプ",
+      "入金確認",
+      "骨盤底筋",
+      "AI執筆"
     ]
   },
   "official_trend_previous_samples": {
@@ -8859,10 +8859,49 @@
         "ウォーレン・バフェット"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-23T19:31:26+09:00": {
+      "ranks": [
+        "Claude Opus 5.6",
+        "Claude 3D Builds",
+        "恋する地球人",
+        "EIM1",
+        "年末買い出し",
+        "英語フレーズ",
+        "Amazonクリスマスセール",
+        "クリスマス料理",
+        "豪快キャプテン（お笑い芸人）",
+        "Path of Exile 2",
+        "飲食店集客",
+        "Astra6.3",
+        "冬ファッション",
+        "丸の内イルミネーション",
+        "Lyria 4",
+        "受渡日",
+        "冬休み宿題",
+        "個別指導WAM",
+        "聖ニコラウス",
+        "マイナビ調査",
+        "冬のヘアケア",
+        "織田翔希",
+        "部分編集",
+        "第九交響曲",
+        "家計影響",
+        "国会前デモ",
+        "忘れん坊のサンタクロース",
+        "Kindle+",
+        "煤払い",
+        "大人の塗り絵",
+        "冬キャンプ",
+        "入金確認",
+        "骨盤底筋",
+        "AI執筆"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-23T10:30:53+09:00",
+    "observed_at": "2026-12-23T19:31:26+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -8885,7 +8924,7 @@
     "2026-12-20": "2026-12-20T21:41:49+09:00",
     "2026-12-21": "2026-12-21T19:56:33+09:00",
     "2026-12-22": "2026-12-22T19:32:27+09:00",
-    "2026-12-23": "2026-12-23T10:30:53+09:00"
+    "2026-12-23": "2026-12-23T19:31:26+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -11349,6 +11388,16 @@
         "2026-12-22",
         "2026-12-23"
       ]
+    },
+    "AI執筆": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-23",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-23",
+      "topic_categories": [],
+      "topic_days": []
     },
     "AI安全": {
       "congrats_reported": false,
@@ -14311,6 +14360,16 @@
         "2026-12-22",
         "2026-12-23"
       ]
+    },
+    "Claude 3D Builds": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-23",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-23",
+      "topic_categories": [],
+      "topic_days": []
     },
     "Claude Code": {
       "congrats_reported": false,
@@ -17897,7 +17956,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-10",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "topic_categories": [
         "レビュー"
       ],
@@ -53013,7 +53072,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-08",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "topic_categories": [
         "旅行・お出かけ"
       ],
@@ -57020,6 +57079,16 @@
         "2026-12-23"
       ]
     },
+    "入金確認": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-23",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-23",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "入金管理": {
       "congrats_reported": false,
       "contest_current": false,
@@ -58167,7 +58236,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-20",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "topic_categories": [],
       "topic_days": []
     },
@@ -84319,7 +84388,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-05",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "topic_categories": [
         "ライフスタイル",
         "人物・社会",
@@ -91648,7 +91717,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-18",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "topic_categories": [
         "人物・社会"
       ],
@@ -99066,6 +99135,16 @@
         "2026-12-23"
       ]
     },
+    "部分編集": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-23",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-23",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "部屋干し": {
       "congrats_reported": false,
       "contest_current": false,
@@ -103916,6 +103995,16 @@
         "2026-12-22",
         "2026-12-23"
       ]
+    },
+    "飲食店集客": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-23",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-23",
+      "topic_categories": [],
+      "topic_days": []
     },
     "餃子": {
       "congrats_reported": false,
