@@ -7311,40 +7311,40 @@
       "AI執筆"
     ],
     "2026-12-24": [
-      "Muse Network",
-      "EIM1",
-      "恋する地球人",
-      "インテージ調査",
-      "クリスマス料理",
-      "英語フレーズ",
-      "豪快キャプテン（お笑い芸人）",
-      "半導体輸出規制",
-      "冬休み宿題",
-      "年末年始 休業案内",
-      "長野東",
-      "Amazonクリスマスセール",
-      "丸の内イルミネーション",
-      "冬のヘアケア",
-      "冬ファッション",
-      "就活早期化",
-      "GHOSTツアー",
+      "Claude 3D Builds",
+      "Astra6.3",
       "Path of Exile 2",
-      "オルセー美術館展",
+      "ポール・アトレイデス",
+      "英語フレーズ",
+      "M-1グランプリ",
+      "特別営業時間",
+      "しんみ",
+      "Apple Watch SE 3",
+      "わが家がくれる力",
+      "クリスマス料理",
+      "デュエル・マスターズ プレイス",
+      "車なし旅行",
+      "選挙制度改革",
+      "公務員試験",
+      "Muse AI",
+      "半導体輸出規制",
+      "有馬記念2026",
+      "生活発表会",
+      "関ヶ原のトナカイ",
+      "リップケア",
+      "クリスマスイルミネーション",
+      "AI資料作成",
+      "クリスマスギフト",
       "聖ニコラウス",
-      "ニトムズ",
-      "AIロボット",
-      "個別指導WAM",
-      "忘れん坊のサンタクロース",
-      "Midjourney V9",
+      "カフネ",
+      "中学受験算数",
+      "クリスマスリース",
+      "筋膜リリース",
+      "CLIP STUDIO PAINT",
+      "福岡県議会",
       "堤防釣り",
-      "国会前デモ",
-      "第九交響曲",
-      "哲学エッセイ",
-      "大人の塗り絵",
-      "ちいかわ なんか小さくてかわいいやつ（マンガ）",
-      "メタ解析",
-      "棒針編み",
-      "新潮文庫"
+      "持ち家",
+      "第九交響曲"
     ]
   },
   "official_trend_previous_samples": {
@@ -9274,10 +9274,49 @@
         "新潮文庫"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-24T10:36:45+09:00": {
+      "ranks": [
+        "Claude 3D Builds",
+        "Astra6.3",
+        "Path of Exile 2",
+        "ポール・アトレイデス",
+        "英語フレーズ",
+        "M-1グランプリ",
+        "特別営業時間",
+        "しんみ",
+        "Apple Watch SE 3",
+        "わが家がくれる力",
+        "クリスマス料理",
+        "デュエル・マスターズ プレイス",
+        "車なし旅行",
+        "選挙制度改革",
+        "公務員試験",
+        "Muse AI",
+        "半導体輸出規制",
+        "有馬記念2026",
+        "生活発表会",
+        "関ヶ原のトナカイ",
+        "リップケア",
+        "クリスマスイルミネーション",
+        "AI資料作成",
+        "クリスマスギフト",
+        "聖ニコラウス",
+        "カフネ",
+        "中学受験算数",
+        "クリスマスリース",
+        "筋膜リリース",
+        "CLIP STUDIO PAINT",
+        "福岡県議会",
+        "堤防釣り",
+        "持ち家",
+        "第九交響曲"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-24T04:11:17+09:00",
+    "observed_at": "2026-12-24T10:36:45+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -9301,7 +9340,7 @@
     "2026-12-21": "2026-12-21T19:56:33+09:00",
     "2026-12-22": "2026-12-22T19:32:27+09:00",
     "2026-12-23": "2026-12-23T19:31:26+09:00",
-    "2026-12-24": "2026-12-24T04:11:17+09:00"
+    "2026-12-24": "2026-12-24T10:36:45+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -12661,6 +12700,16 @@
         "2026-12-23"
       ]
     },
+    "AI資料作成": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-24",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-24",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "AI開発": {
       "congrats_reported": false,
       "contest_current": false,
@@ -13630,7 +13679,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-09",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-24",
       "topic_categories": [
         "ガジェット",
         "レビュー"
@@ -13720,7 +13769,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-21",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "topic_categories": [],
       "topic_days": []
     },
@@ -14300,6 +14349,16 @@
         "2026-12-07",
         "2026-12-08"
       ]
+    },
+    "CLIP STUDIO PAINT": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-24",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-24",
+      "topic_categories": [],
+      "topic_days": []
     },
     "CL千葉": {
       "congrats_reported": false,
@@ -20055,7 +20114,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-08",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
       "topic_categories": [],
       "topic_days": []
     },
@@ -59150,7 +59209,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-19",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-24",
       "topic_categories": [],
       "topic_days": []
     },
@@ -76309,6 +76368,16 @@
         "2026-12-24"
       ]
     },
+    "持ち家": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-24",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-24",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "指宿市（旅先）": {
       "congrats_reported": false,
       "contest_current": false,
@@ -87432,7 +87501,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-11",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-24",
       "topic_categories": [
         "ビジネス"
       ],
@@ -88490,6 +88559,16 @@
         "2026-12-23",
         "2026-12-24"
       ]
+    },
+    "生活発表会": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-24",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-24",
+      "topic_categories": [],
+      "topic_days": []
     },
     "生物がすき": {
       "congrats_reported": false,
@@ -91873,6 +91952,16 @@
       "first_seen": "2026-12-22",
       "hashtag_usable_verified": null,
       "last_seen": "2026-12-22",
+      "topic_categories": [],
+      "topic_days": []
+    },
+    "筋膜リリース": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-24",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-24",
       "topic_categories": [],
       "topic_days": []
     },
@@ -100760,6 +100849,16 @@
         "2026-12-08",
         "2026-12-09"
       ]
+    },
+    "車なし旅行": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-24",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-24",
+      "topic_categories": [],
+      "topic_days": []
     },
     "車中泊": {
       "congrats_reported": false,
