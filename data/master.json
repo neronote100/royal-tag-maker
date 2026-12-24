@@ -7312,39 +7312,39 @@
     ],
     "2026-12-24": [
       "Claude 3D Builds",
-      "Astra6.3",
+      "年末年始営業案内",
+      "2026年音楽",
+      "インテージ調査",
+      "クリスマスレシピ",
+      "面接質問例",
+      "AI倫理",
+      "シークレット・ウォーズ",
+      "年末年始帰省",
       "Path of Exile 2",
-      "ポール・アトレイデス",
-      "英語フレーズ",
-      "M-1グランプリ",
-      "特別営業時間",
-      "しんみ",
-      "Apple Watch SE 3",
-      "わが家がくれる力",
-      "クリスマス料理",
-      "デュエル・マスターズ プレイス",
-      "車なし旅行",
-      "選挙制度改革",
-      "公務員試験",
-      "Muse AI",
-      "半導体輸出規制",
-      "有馬記念2026",
-      "生活発表会",
-      "関ヶ原のトナカイ",
-      "リップケア",
-      "クリスマスイルミネーション",
-      "AI資料作成",
-      "クリスマスギフト",
       "聖ニコラウス",
-      "カフネ",
-      "中学受験算数",
-      "クリスマスリース",
-      "筋膜リリース",
-      "CLIP STUDIO PAINT",
-      "福岡県議会",
-      "堤防釣り",
-      "持ち家",
-      "第九交響曲"
+      "クリスマスイラスト",
+      "しんみ",
+      "シュート",
+      "サンタクロースラリー",
+      "COSORI ノンフライヤー",
+      "有馬記念2026",
+      "旅行チェックリスト",
+      "英語フレーズ",
+      "選挙制度改革",
+      "クリスマス・キャロル",
+      "デュエル・マスターズ プレイス",
+      "個別指導WAM",
+      "ファッションコーディネート",
+      "冬のヘアケア",
+      "関ヶ原のトナカイ",
+      "後発地震注意情報",
+      "落穂拾い",
+      "冬キャンプ",
+      "AIデザイン",
+      "Hugging Face",
+      "耐荷重",
+      "姿勢矯正",
+      "クリスマスリース"
     ]
   },
   "official_trend_previous_samples": {
@@ -9313,10 +9313,49 @@
         "第九交響曲"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-24T19:43:57+09:00": {
+      "ranks": [
+        "Claude 3D Builds",
+        "年末年始営業案内",
+        "2026年音楽",
+        "インテージ調査",
+        "クリスマスレシピ",
+        "面接質問例",
+        "AI倫理",
+        "シークレット・ウォーズ",
+        "年末年始帰省",
+        "Path of Exile 2",
+        "聖ニコラウス",
+        "クリスマスイラスト",
+        "しんみ",
+        "シュート",
+        "サンタクロースラリー",
+        "COSORI ノンフライヤー",
+        "有馬記念2026",
+        "旅行チェックリスト",
+        "英語フレーズ",
+        "選挙制度改革",
+        "クリスマス・キャロル",
+        "デュエル・マスターズ プレイス",
+        "個別指導WAM",
+        "ファッションコーディネート",
+        "冬のヘアケア",
+        "関ヶ原のトナカイ",
+        "後発地震注意情報",
+        "落穂拾い",
+        "冬キャンプ",
+        "AIデザイン",
+        "Hugging Face",
+        "耐荷重",
+        "姿勢矯正",
+        "クリスマスリース"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-24T10:36:45+09:00",
+    "observed_at": "2026-12-24T19:43:57+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -9340,7 +9379,7 @@
     "2026-12-21": "2026-12-21T19:56:33+09:00",
     "2026-12-22": "2026-12-22T19:32:27+09:00",
     "2026-12-23": "2026-12-23T19:31:26+09:00",
-    "2026-12-24": "2026-12-24T10:36:45+09:00"
+    "2026-12-24": "2026-12-24T19:43:57+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -33029,7 +33068,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-24",
       "topic_categories": [
         "映画・ドラマ"
       ],
@@ -35107,6 +35146,16 @@
         "2026-12-24"
       ]
     },
+    "サンタクロースラリー": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-24",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-24",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "サンフレッチェ広島": {
       "congrats_reported": false,
       "contest_current": false,
@@ -35725,6 +35774,16 @@
         "2026-12-08",
         "2026-12-09"
       ]
+    },
+    "シュート": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-24",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-24",
+      "topic_categories": [],
+      "topic_days": []
     },
     "ショウナンガレオン": {
       "congrats_reported": false,
@@ -68109,7 +68168,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-06",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-24",
       "topic_categories": [
         "健康・医療"
       ],
@@ -72776,7 +72835,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-19",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-24",
       "topic_categories": [],
       "topic_days": []
     },
@@ -72786,7 +72845,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-18",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
       "topic_categories": [],
       "topic_days": []
     },
@@ -78684,6 +78743,16 @@
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
       "last_seen": "2026-12-02",
+      "topic_categories": [],
+      "topic_days": []
+    },
+    "旅行チェックリスト": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-24",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-24",
       "topic_categories": [],
       "topic_days": []
     },
