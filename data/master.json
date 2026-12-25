@@ -7648,40 +7648,40 @@
       "クリスマスリース"
     ],
     "2026-12-25": [
-      "Claude 3D Builds",
-      "インテージ調査",
-      "クリスマス料理",
-      "年末年始営業案内",
-      "METR",
-      "冬休み学習",
       "2026年音楽",
-      "有馬記念2026",
-      "シークレット・ウォーズ",
-      "Steamウィンターセール",
-      "豪快キャプテン（お笑い芸人）",
-      "クリスマスイラスト",
-      "ベストバイ2026",
+      "AI業務自動化",
+      "冬休み学習",
+      "インテージ調査",
+      "クリスマスツリー",
+      "SASUKE2026",
+      "米中貿易休戦",
+      "過去問解説",
+      "Astra6.3",
+      "年末年始営業案内",
+      "クリスマス料理",
+      "アベンジャーズ ドゥームズデイ",
+      "Fate Grand Order",
       "聖ニコラウス",
-      "冬休み宿題",
-      "冬のヘアケア",
-      "面接質問例",
-      "比例定数削減",
+      "Steamウィンターセール",
+      "ホーム画面ウィジェット",
+      "冬旅行",
+      "METR",
+      "冬の乾燥",
+      "公務員試験",
+      "note記事",
+      "銀に光るロバの耳",
+      "冬コーデ",
+      "大人の塗り絵",
+      "語彙学習",
+      "e-Tax",
+      "ミレー",
       "YouTube収益化",
-      "受渡日",
-      "冬アウター",
-      "車なし旅行",
-      "英語フレーズ",
-      "ESP32",
-      "クリスマス・キャロル",
-      "Chrome",
-      "忘れん坊のサンタクロース",
-      "後発地震注意情報",
-      "AIデザイン",
-      "デュエル・マスターズ",
-      "哲学エッセイ",
-      "クリスマスリース",
-      "お薬手帳",
-      "社員インタビュー"
+      "安保3文書",
+      "AI相棒",
+      "筋膜リリース",
+      "認識論",
+      "百人一首",
+      "小説執筆"
     ]
   },
   "official_trend_previous_samples": {
@@ -9728,10 +9728,49 @@
         "社員インタビュー"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-25T10:29:26+09:00": {
+      "ranks": [
+        "2026年音楽",
+        "AI業務自動化",
+        "冬休み学習",
+        "インテージ調査",
+        "クリスマスツリー",
+        "SASUKE2026",
+        "米中貿易休戦",
+        "過去問解説",
+        "Astra6.3",
+        "年末年始営業案内",
+        "クリスマス料理",
+        "アベンジャーズ ドゥームズデイ",
+        "Fate Grand Order",
+        "聖ニコラウス",
+        "Steamウィンターセール",
+        "ホーム画面ウィジェット",
+        "冬旅行",
+        "METR",
+        "冬の乾燥",
+        "公務員試験",
+        "note記事",
+        "銀に光るロバの耳",
+        "冬コーデ",
+        "大人の塗り絵",
+        "語彙学習",
+        "e-Tax",
+        "ミレー",
+        "YouTube収益化",
+        "安保3文書",
+        "AI相棒",
+        "筋膜リリース",
+        "認識論",
+        "百人一首",
+        "小説執筆"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-25T04:00:05+09:00",
+    "observed_at": "2026-12-25T10:29:26+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -9756,7 +9795,7 @@
     "2026-12-22": "2026-12-22T19:32:27+09:00",
     "2026-12-23": "2026-12-23T19:31:26+09:00",
     "2026-12-24": "2026-12-24T19:43:57+09:00",
-    "2026-12-25": "2026-12-25T04:00:05+09:00"
+    "2026-12-25": "2026-12-25T10:29:26+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -12781,7 +12820,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-19",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-25",
       "topic_categories": [],
       "topic_days": []
     },
@@ -12958,7 +12997,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-21",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
       "topic_categories": [],
       "topic_days": []
     },
@@ -14333,7 +14372,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-21",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "topic_categories": [],
       "topic_days": []
     },
@@ -16841,6 +16880,16 @@
         "2026-12-24",
         "2026-12-25"
       ]
+    },
+    "Fate Grand Order": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-25",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-25",
+      "topic_categories": [],
+      "topic_days": []
     },
     "Figma": {
       "congrats_reported": false,
@@ -25306,7 +25355,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-08",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-25",
       "topic_categories": [
         "ビジネス"
       ],
@@ -25914,6 +25963,16 @@
       "first_seen": "2026-12-03",
       "hashtag_usable_verified": null,
       "last_seen": "2026-12-03",
+      "topic_categories": [],
+      "topic_days": []
+    },
+    "note記事": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-25",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-25",
       "topic_categories": [],
       "topic_days": []
     },
@@ -49305,6 +49364,16 @@
         "2026-12-25"
       ]
     },
+    "ホーム画面ウィジェット": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-25",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-25",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "ボイジャー1号": {
       "congrats_reported": false,
       "contest_current": false,
@@ -61094,7 +61163,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-19",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "topic_categories": [],
       "topic_days": []
     },
@@ -62241,7 +62310,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-20",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-25",
       "topic_categories": [],
       "topic_days": []
     },
@@ -94798,7 +94867,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-24",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "topic_categories": [],
       "topic_days": []
     },
@@ -105170,7 +105239,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-25",
       "topic_categories": [
         "教育・学び"
       ],
