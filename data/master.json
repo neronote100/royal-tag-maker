@@ -7648,40 +7648,40 @@
       "クリスマスリース"
     ],
     "2026-12-25": [
-      "2026年音楽",
-      "AI業務自動化",
-      "冬休み学習",
+      "Museネットワーク",
       "インテージ調査",
-      "クリスマスツリー",
-      "SASUKE2026",
       "米中貿易休戦",
-      "過去問解説",
-      "Astra6.3",
-      "年末年始営業案内",
       "クリスマス料理",
-      "アベンジャーズ ドゥームズデイ",
-      "Fate Grand Order",
-      "聖ニコラウス",
-      "Steamウィンターセール",
-      "ホーム画面ウィジェット",
-      "冬旅行",
+      "2026年音楽",
+      "SASUKE2026",
       "METR",
+      "Steamウィンターセール",
+      "冬休み学習",
+      "聖ニコラウス",
+      "年末年始旅行",
+      "年末年始営業",
+      "有馬記念2026",
+      "ポール・アトレイデス",
+      "冬休み宿題",
+      "サンタクロースラリー",
+      "ベストバイ2026",
+      "止水栓",
+      "自動製氷機",
+      "冬アウター",
       "冬の乾燥",
-      "公務員試験",
-      "note記事",
-      "銀に光るロバの耳",
-      "冬コーデ",
+      "薬屋のひとりごと（マンガ）",
+      "冬インターン",
+      "堤防釣り",
+      "ターナー展",
+      "忘れん坊のサンタクロース",
+      "AIデザイン",
       "大人の塗り絵",
-      "語彙学習",
-      "e-Tax",
-      "ミレー",
-      "YouTube収益化",
-      "安保3文書",
-      "AI相棒",
-      "筋膜リリース",
-      "認識論",
-      "百人一首",
-      "小説執筆"
+      "英語文法",
+      "お薬手帳",
+      "販売手数料",
+      "魏志倭人伝",
+      "幻想文学",
+      "ストリートファッション"
     ]
   },
   "official_trend_previous_samples": {
@@ -9767,10 +9767,49 @@
         "小説執筆"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-25T19:51:54+09:00": {
+      "ranks": [
+        "Museネットワーク",
+        "インテージ調査",
+        "米中貿易休戦",
+        "クリスマス料理",
+        "2026年音楽",
+        "SASUKE2026",
+        "METR",
+        "Steamウィンターセール",
+        "冬休み学習",
+        "聖ニコラウス",
+        "年末年始旅行",
+        "年末年始営業",
+        "有馬記念2026",
+        "ポール・アトレイデス",
+        "冬休み宿題",
+        "サンタクロースラリー",
+        "ベストバイ2026",
+        "止水栓",
+        "自動製氷機",
+        "冬アウター",
+        "冬の乾燥",
+        "薬屋のひとりごと（マンガ）",
+        "冬インターン",
+        "堤防釣り",
+        "ターナー展",
+        "忘れん坊のサンタクロース",
+        "AIデザイン",
+        "大人の塗り絵",
+        "英語文法",
+        "お薬手帳",
+        "販売手数料",
+        "魏志倭人伝",
+        "幻想文学",
+        "ストリートファッション"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-25T10:29:26+09:00",
+    "observed_at": "2026-12-25T19:51:54+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -9795,7 +9834,7 @@
     "2026-12-22": "2026-12-22T19:32:27+09:00",
     "2026-12-23": "2026-12-23T19:31:26+09:00",
     "2026-12-24": "2026-12-24T19:43:57+09:00",
-    "2026-12-25": "2026-12-25T10:29:26+09:00"
+    "2026-12-25": "2026-12-25T19:51:54+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -21082,6 +21121,16 @@
         "2026-12-24",
         "2026-12-25"
       ]
+    },
+    "Museネットワーク": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-25",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-25",
+      "topic_categories": [],
+      "topic_days": []
     },
     "NAHAマラソン": {
       "congrats_reported": false,
@@ -75120,6 +75169,16 @@
         "2026-12-25"
       ]
     },
+    "年末年始営業": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-25",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-25",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "年末年始営業案内": {
       "congrats_reported": false,
       "contest_current": false,
@@ -75599,6 +75658,16 @@
         "2026-12-21",
         "2026-12-25"
       ]
+    },
+    "幻想文学": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-25",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-25",
+      "topic_categories": [],
+      "topic_days": []
     },
     "幼児食": {
       "congrats_reported": false,
@@ -86747,6 +86816,16 @@
         "2026-12-24",
         "2026-12-25"
       ]
+    },
+    "止水栓": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-25",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-25",
+      "topic_categories": [],
+      "topic_days": []
     },
     "正しさ": {
       "congrats_reported": false,
@@ -98654,6 +98733,16 @@
         "2026-12-14"
       ]
     },
+    "自動製氷機": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-25",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-25",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "自動調光": {
       "congrats_reported": false,
       "contest_current": false,
@@ -103416,7 +103505,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-16",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-25",
       "topic_categories": [
         "ハンドメイド"
       ],
