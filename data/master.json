@@ -7984,40 +7984,40 @@
       "ストリートファッション"
     ],
     "2026-12-26": [
+      "タモリ（お笑い芸人）",
+      "Claude 3D Builds",
+      "長野東",
+      "冬の洗濯",
       "Museネットワーク",
-      "インテージ調査",
-      "クリスマス料理",
+      "クリスマスレシピ",
+      "年末年始営業",
       "米中貿易休戦",
-      "2026年音楽",
-      "年末年始営業案内",
-      "SASUKE2026",
+      "卓上加湿器",
+      "中学受験算数",
+      "インディーゲーム開発",
+      "ポリティカルパン（ドラマ）",
+      "面接質問例",
+      "Kimi K3.2 Flash",
+      "選挙制度改革",
+      "クリスマスライブ",
+      "サンタさん",
+      "夜景撮影",
       "3D Builds",
-      "ベストバイ2026",
-      "METR",
-      "白銀の城",
-      "クリスマス映画",
-      "有馬記念2026",
-      "修正サンラグ式",
-      "冬休み学習",
-      "聖ニコラウス",
-      "年末年始旅行",
-      "家くらい大きい猫",
-      "クリスマスイラスト",
-      "冬休み宿題",
-      "冬のヘアケア",
-      "冬アウター",
+      "横須賀製鉄所",
+      "冬コーデ",
+      "Skydive",
+      "Lean",
       "こども性暴力防止法",
-      "マイナビ調査",
-      "薬屋のひとりごと（マンガ）",
-      "堤防釣り",
+      "家くらい大きい猫",
+      "クリスマスリース",
+      "ファミリーキャンプ",
       "AIデザイン",
-      "大人の塗り絵",
-      "英語文法",
-      "哲学エッセイ",
-      "キャリア転職",
-      "腰痛予防",
-      "ハンドメイド販売",
-      "短歌連作"
+      "筋膜",
+      "冬のヘアケア",
+      "AIマンガ",
+      "英語リスニング",
+      "不動産売却",
+      "日本文学"
     ]
   },
   "official_trend_previous_samples": {
@@ -10181,10 +10181,49 @@
         "短歌連作"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-26T10:25:37+09:00": {
+      "ranks": [
+        "タモリ（お笑い芸人）",
+        "Claude 3D Builds",
+        "長野東",
+        "冬の洗濯",
+        "Museネットワーク",
+        "クリスマスレシピ",
+        "年末年始営業",
+        "米中貿易休戦",
+        "卓上加湿器",
+        "中学受験算数",
+        "インディーゲーム開発",
+        "ポリティカルパン（ドラマ）",
+        "面接質問例",
+        "Kimi K3.2 Flash",
+        "選挙制度改革",
+        "クリスマスライブ",
+        "サンタさん",
+        "夜景撮影",
+        "3D Builds",
+        "横須賀製鉄所",
+        "冬コーデ",
+        "Skydive",
+        "Lean",
+        "こども性暴力防止法",
+        "家くらい大きい猫",
+        "クリスマスリース",
+        "ファミリーキャンプ",
+        "AIデザイン",
+        "筋膜",
+        "冬のヘアケア",
+        "AIマンガ",
+        "英語リスニング",
+        "不動産売却",
+        "日本文学"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-26T03:52:53+09:00",
+    "observed_at": "2026-12-26T10:25:37+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -10210,7 +10249,7 @@
     "2026-12-23": "2026-12-23T19:31:26+09:00",
     "2026-12-24": "2026-12-24T19:43:57+09:00",
     "2026-12-25": "2026-12-25T19:51:54+09:00",
-    "2026-12-26": "2026-12-26T03:52:53+09:00"
+    "2026-12-26": "2026-12-26T10:25:37+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -19969,6 +20008,16 @@
         "2026-12-24",
         "2026-12-25"
       ]
+    },
+    "Kimi K3.2 Flash": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-26",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-26",
+      "topic_categories": [],
+      "topic_days": []
     },
     "Kindle": {
       "congrats_reported": false,
@@ -57786,6 +57835,16 @@
         "2026-12-23"
       ]
     },
+    "不動産売却": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-26",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-26",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "不同意性交等罪": {
       "congrats_reported": false,
       "contest_current": false,
@@ -77361,7 +77420,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-25",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "topic_categories": [],
       "topic_days": []
     },
@@ -97615,7 +97674,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-22",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-26",
       "topic_categories": [],
       "topic_days": []
     },
@@ -112637,7 +112696,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-03",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "topic_categories": [
         "キャリア"
       ],
