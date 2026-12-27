@@ -8320,40 +8320,40 @@
       "青空文庫"
     ],
     "2026-12-27": [
-      "あけおめLINE",
+      "年末買い出し",
+      "Claude 3D Builds",
+      "SUKIYAKI 上を向いて歩こう",
       "EIM-1",
-      "iOS 27.3.1",
-      "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース",
-      "タモリ（お笑い芸人）",
-      "2027年度予算",
       "3D Builds",
-      "森本裕介",
-      "年越しの夜",
-      "デューン 砂の惑星PART3",
-      "冬休み学習",
-      "AI生成ゲーム",
-      "Apple Watch SE 3",
-      "年末業務",
-      "特別防衛監察",
-      "サンタクロースラリー",
-      "2027年目標",
-      "ChatGPT dot",
-      "冬の散歩",
-      "登別温泉（旅先）",
-      "冬のヘアケア",
-      "AI点検",
+      "2027年度予算案",
+      "タモリ（お笑い芸人）",
       "2026年ベストアルバム",
+      "年越しの夜",
+      "ベストバイ2026",
+      "Steamウィンターセール",
+      "大納会",
+      "クリスマス献立",
+      "有馬記念2026",
+      "サンタ業務",
+      "判定表",
+      "シンシナティ美術館展",
+      "年末帰省",
       "小栗忠順",
-      "クリスマスディナー",
-      "冬コーデ",
-      "英語リスニング",
-      "自己振り返り",
-      "丸の内イルミネーション",
+      "冬休み学習",
+      "特別防衛監察",
+      "給与内訳",
+      "冬のスキンケア",
+      "プチプラファッション",
       "冬キャンプ",
-      "薬屋のひとりごと（マンガ）",
+      "逆賊の幕臣",
+      "フールナイト",
+      "英語文法",
       "お薬手帳",
-      "青空文庫",
-      "サカナクション"
+      "PSA10",
+      "名前付け",
+      "クロスステッチ",
+      "凪良ゆう",
+      "色違い"
     ]
   },
   "official_trend_previous_samples": {
@@ -10712,10 +10712,49 @@
         "サカナクション"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-27T22:42:49+09:00": {
+      "ranks": [
+        "年末買い出し",
+        "Claude 3D Builds",
+        "SUKIYAKI 上を向いて歩こう",
+        "EIM-1",
+        "3D Builds",
+        "2027年度予算案",
+        "タモリ（お笑い芸人）",
+        "2026年ベストアルバム",
+        "年越しの夜",
+        "ベストバイ2026",
+        "Steamウィンターセール",
+        "大納会",
+        "クリスマス献立",
+        "有馬記念2026",
+        "サンタ業務",
+        "判定表",
+        "シンシナティ美術館展",
+        "年末帰省",
+        "小栗忠順",
+        "冬休み学習",
+        "特別防衛監察",
+        "給与内訳",
+        "冬のスキンケア",
+        "プチプラファッション",
+        "冬キャンプ",
+        "逆賊の幕臣",
+        "フールナイト",
+        "英語文法",
+        "お薬手帳",
+        "PSA10",
+        "名前付け",
+        "クロスステッチ",
+        "凪良ゆう",
+        "色違い"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-27T15:07:05+09:00",
+    "observed_at": "2026-12-27T22:42:49+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -10742,7 +10781,7 @@
     "2026-12-24": "2026-12-24T19:43:57+09:00",
     "2026-12-25": "2026-12-25T19:51:54+09:00",
     "2026-12-26": "2026-12-26T19:23:23+09:00",
-    "2026-12-27": "2026-12-27T15:07:05+09:00"
+    "2026-12-27": "2026-12-27T22:42:49+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -67020,6 +67059,16 @@
       "topic_categories": [],
       "topic_days": []
     },
+    "判定表": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-27",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-27",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "利上げ": {
       "congrats_reported": false,
       "contest_current": false,
@@ -70131,7 +70180,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-25",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "topic_categories": [
         "子育て"
       ],
@@ -73802,6 +73851,16 @@
         "2026-12-06",
         "2026-12-07"
       ]
+    },
+    "大納会": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-27",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-27",
+      "topic_categories": [],
+      "topic_days": []
     },
     "大腸カメラ": {
       "congrats_reported": false,
@@ -79844,7 +79903,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-07",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-27",
       "topic_categories": [],
       "topic_days": []
     },
@@ -105757,6 +105816,16 @@
       "topic_days": [
         "2026-12-22"
       ]
+    },
+    "色違い": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-27",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-27",
+      "topic_categories": [],
+      "topic_days": []
     },
     "色鉛筆": {
       "congrats_reported": false,
