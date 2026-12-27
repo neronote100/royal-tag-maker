@@ -8320,38 +8320,38 @@
       "青空文庫"
     ],
     "2026-12-27": [
-      "3D Builds",
-      "EIM-1",
-      "rattle",
-      "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース",
       "あけおめLINE",
+      "EIM-1",
+      "iOS 27.3.1",
+      "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース",
       "タモリ（お笑い芸人）",
-      "デューン 砂の惑星PART3",
-      "ベストバイ2026",
-      "年越しの夜",
-      "商談メモ",
-      "2026年ベストアルバム",
-      "冬のヘアケア",
-      "2027年度予算案",
-      "栗林公園（旅先）",
-      "求人比較",
-      "クリスマスディナー",
+      "2027年度予算",
+      "3D Builds",
       "森本裕介",
-      "中学受験算数",
-      "AI編集",
-      "年末相場",
-      "推理ゲーム",
-      "冬キャンプ",
-      "冬休み宿題",
-      "年末の挨拶",
-      "大人の塗り絵",
-      "萩尾望都",
-      "聖ニコラウス",
-      "筋膜",
-      "押井守",
-      "民主主義まつり",
+      "年越しの夜",
+      "デューン 砂の惑星PART3",
+      "冬休み学習",
+      "AI生成ゲーム",
+      "Apple Watch SE 3",
+      "年末業務",
+      "特別防衛監察",
+      "サンタクロースラリー",
+      "2027年目標",
+      "ChatGPT dot",
+      "冬の散歩",
+      "登別温泉（旅先）",
+      "冬のヘアケア",
+      "AI点検",
+      "2026年ベストアルバム",
+      "小栗忠順",
+      "クリスマスディナー",
       "冬コーデ",
-      "Anki",
+      "英語リスニング",
+      "自己振り返り",
+      "丸の内イルミネーション",
+      "冬キャンプ",
+      "薬屋のひとりごと（マンガ）",
+      "お薬手帳",
       "青空文庫",
       "サカナクション"
     ]
@@ -10673,10 +10673,49 @@
         "サカナクション"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-27T15:07:05+09:00": {
+      "ranks": [
+        "あけおめLINE",
+        "EIM-1",
+        "iOS 27.3.1",
+        "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース",
+        "タモリ（お笑い芸人）",
+        "2027年度予算",
+        "3D Builds",
+        "森本裕介",
+        "年越しの夜",
+        "デューン 砂の惑星PART3",
+        "冬休み学習",
+        "AI生成ゲーム",
+        "Apple Watch SE 3",
+        "年末業務",
+        "特別防衛監察",
+        "サンタクロースラリー",
+        "2027年目標",
+        "ChatGPT dot",
+        "冬の散歩",
+        "登別温泉（旅先）",
+        "冬のヘアケア",
+        "AI点検",
+        "2026年ベストアルバム",
+        "小栗忠順",
+        "クリスマスディナー",
+        "冬コーデ",
+        "英語リスニング",
+        "自己振り返り",
+        "丸の内イルミネーション",
+        "冬キャンプ",
+        "薬屋のひとりごと（マンガ）",
+        "お薬手帳",
+        "青空文庫",
+        "サカナクション"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-27T07:08:51+09:00",
+    "observed_at": "2026-12-27T15:07:05+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -10703,7 +10742,7 @@
     "2026-12-24": "2026-12-24T19:43:57+09:00",
     "2026-12-25": "2026-12-25T19:51:54+09:00",
     "2026-12-26": "2026-12-26T19:23:23+09:00",
-    "2026-12-27": "2026-12-27T07:08:51+09:00"
+    "2026-12-27": "2026-12-27T15:07:05+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -11405,7 +11444,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-16",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-27",
       "topic_categories": [],
       "topic_days": []
     },
@@ -14001,6 +14040,16 @@
         "2026-12-27"
       ]
     },
+    "AI点検": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-27",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-27",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "AI献立": {
       "congrats_reported": false,
       "contest_current": false,
@@ -15471,7 +15520,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-09",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-27",
       "topic_categories": [
         "ガジェット",
         "レビュー"
@@ -16709,7 +16758,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-15",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-27",
       "topic_categories": [
         "AI",
         "コンピュータ・IT"
@@ -27279,7 +27328,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-26",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "topic_categories": [],
       "topic_days": []
     },
@@ -60526,7 +60575,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-08",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-27",
       "topic_categories": [
         "旅行・お出かけ"
       ],
@@ -65824,6 +65873,16 @@
         "2026-12-26",
         "2026-12-27"
       ]
+    },
+    "冬の散歩": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-27",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-27",
+      "topic_categories": [],
+      "topic_days": []
     },
     "冬の料理": {
       "congrats_reported": false,
@@ -80066,6 +80125,16 @@
         "2026-12-26",
         "2026-12-27"
       ]
+    },
+    "年末業務": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-27",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-27",
+      "topic_categories": [],
+      "topic_days": []
     },
     "年末準備": {
       "congrats_reported": false,
@@ -97757,7 +97826,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-18",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-27",
       "topic_categories": [],
       "topic_days": []
     },
@@ -105028,6 +105097,16 @@
         "2026-12-23",
         "2026-12-27"
       ]
+    },
+    "自己振り返り": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-27",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-27",
+      "topic_categories": [],
+      "topic_days": []
     },
     "自己探求": {
       "congrats_reported": false,
