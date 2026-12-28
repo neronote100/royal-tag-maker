@@ -8657,39 +8657,39 @@
     ],
     "2026-12-28": [
       "LLM-jp-4.2",
-      "国民クイズ（ドラマ）",
-      "にじなな",
-      "2026年ベストアルバム",
       "年末買い出し",
-      "AI結婚式",
-      "NBAトレード",
-      "2026年ベストバイ",
-      "ビジネスメール文例",
-      "サンタ業務",
-      "C109",
-      "タモリ（お笑い芸人）",
-      "受験勉強法",
+      "BSD予想",
+      "国民クイズ（ドラマ）",
+      "2026年ベストアルバム",
+      "にじなな",
       "年末年始営業",
-      "冬旅行",
-      "領収書管理",
-      "レコルト自動調理ポット",
-      "足元暖房",
+      "完結漫画",
+      "C109",
       "2027年度予算案",
-      "ワンダンス",
-      "大納会",
+      "タモリ（お笑い芸人）",
+      "冬休み宿題",
+      "Kling 4.5 Preview",
+      "年末相場",
+      "冬休み学習",
+      "中井亜美",
+      "クリスマス料理",
+      "就活早期化",
+      "特別防衛監察",
+      "冬のヘアケア",
+      "凍結対策",
       "冬コーデ",
-      "DIY修理",
-      "印刷設定",
-      "未年",
-      "私的訓練",
+      "コミティア158",
       "年末挨拶",
+      "冬旅",
+      "大人の塗り絵",
+      "ファンタジー短編",
+      "私的訓練",
       "英語文法",
-      "年越しの夜",
-      "提案資料",
-      "魏志倭人伝",
-      "顎関節症",
-      "青空文庫",
-      "ハーブ"
+      "Dots",
+      "ホームアローン",
+      "オープンウェイト",
+      "聖夜",
+      "販売ページ"
     ]
   },
   "official_trend_previous_samples": {
@@ -11165,10 +11165,49 @@
         "ハーブ"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-28T20:58:00+09:00": {
+      "ranks": [
+        "LLM-jp-4.2",
+        "年末買い出し",
+        "BSD予想",
+        "国民クイズ（ドラマ）",
+        "2026年ベストアルバム",
+        "にじなな",
+        "年末年始営業",
+        "完結漫画",
+        "C109",
+        "2027年度予算案",
+        "タモリ（お笑い芸人）",
+        "冬休み宿題",
+        "Kling 4.5 Preview",
+        "年末相場",
+        "冬休み学習",
+        "中井亜美",
+        "クリスマス料理",
+        "就活早期化",
+        "特別防衛監察",
+        "冬のヘアケア",
+        "凍結対策",
+        "冬コーデ",
+        "コミティア158",
+        "年末挨拶",
+        "冬旅",
+        "大人の塗り絵",
+        "ファンタジー短編",
+        "私的訓練",
+        "英語文法",
+        "Dots",
+        "ホームアローン",
+        "オープンウェイト",
+        "聖夜",
+        "販売ページ"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-28T10:24:40+09:00",
+    "observed_at": "2026-12-28T20:58:00+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -11196,7 +11235,7 @@
     "2026-12-25": "2026-12-25T19:51:54+09:00",
     "2026-12-26": "2026-12-26T19:23:23+09:00",
     "2026-12-27": "2026-12-27T22:42:49+09:00",
-    "2026-12-28": "2026-12-28T10:24:40+09:00"
+    "2026-12-28": "2026-12-28T20:58:00+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -18158,7 +18197,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-04",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "topic_categories": [
         "AI",
         "コンピュータ・IT"
@@ -21654,6 +21693,16 @@
         "2026-12-27",
         "2026-12-28"
       ]
+    },
+    "Kling 4.5 Preview": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-28",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-28",
+      "topic_categories": [],
+      "topic_days": []
     },
     "K‑POP": {
       "congrats_reported": false,
@@ -34682,7 +34731,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-05",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-28",
       "topic_categories": [
         "AI",
         "AI・機械学習",
@@ -50440,7 +50489,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "topic_categories": [
         "創作全般",
         "小説"
@@ -54020,7 +54069,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-17",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-28",
       "topic_categories": [
         "映画・ドラマ"
       ],
@@ -68237,6 +68286,16 @@
         "2026-12-20"
       ]
     },
+    "冬旅": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-28",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-28",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "冬旅行": {
       "congrats_reported": false,
       "contest_current": false,
@@ -78303,6 +78362,16 @@
         "2026-12-13",
         "2026-12-20"
       ]
+    },
+    "完結漫画": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-28",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-28",
+      "topic_categories": [],
+      "topic_days": []
     },
     "官民ファンド": {
       "congrats_reported": false,
@@ -112805,6 +112874,16 @@
         "2026-12-27",
         "2026-12-28"
       ]
+    },
+    "販売ページ": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-28",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-28",
+      "topic_categories": [],
+      "topic_days": []
     },
     "販売手数料": {
       "congrats_reported": false,
