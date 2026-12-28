@@ -8656,40 +8656,40 @@
       "色違い"
     ],
     "2026-12-28": [
-      "年末買い出し",
-      "EIM-1",
-      "SUKIYAKI 上を向いて歩こう",
-      "Claude 3D Builds",
+      "LLM-jp-4.2",
+      "国民クイズ（ドラマ）",
+      "にじなな",
       "2026年ベストアルバム",
-      "2027年度予算案",
-      "3D Builds",
+      "年末買い出し",
+      "AI結婚式",
+      "NBAトレード",
+      "2026年ベストバイ",
+      "ビジネスメール文例",
+      "サンタ業務",
+      "C109",
       "タモリ（お笑い芸人）",
-      "年越しの夜",
-      "島田麻央",
-      "ベストバイ2026",
-      "年末年始 休業案内",
-      "Steamウィンターセール",
+      "受験勉強法",
+      "年末年始営業",
+      "冬旅行",
+      "領収書管理",
+      "レコルト自動調理ポット",
+      "足元暖房",
+      "2027年度予算案",
+      "ワンダンス",
       "大納会",
-      "冬休み学習",
-      "冬休み宿題",
-      "冬のヘアケア",
-      "特別防衛監察",
-      "クリスマス献立",
-      "冬インターン",
-      "シンシナティ美術館展",
-      "小栗忠順",
-      "年末年始旅行",
-      "冬アウター",
-      "冬キャンプ",
-      "ジャンプフェスタ2027",
-      "接客英語",
-      "ジャンプフェスタ",
-      "30th CELEBRATION",
-      "お薬手帳",
-      "デザイン初心者",
-      "クリスマスリース",
-      "日本文学",
-      "フォトエッセイ"
+      "冬コーデ",
+      "DIY修理",
+      "印刷設定",
+      "未年",
+      "私的訓練",
+      "年末挨拶",
+      "英語文法",
+      "年越しの夜",
+      "提案資料",
+      "魏志倭人伝",
+      "顎関節症",
+      "青空文庫",
+      "ハーブ"
     ]
   },
   "official_trend_previous_samples": {
@@ -11126,10 +11126,49 @@
         "フォトエッセイ"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-28T10:24:40+09:00": {
+      "ranks": [
+        "LLM-jp-4.2",
+        "国民クイズ（ドラマ）",
+        "にじなな",
+        "2026年ベストアルバム",
+        "年末買い出し",
+        "AI結婚式",
+        "NBAトレード",
+        "2026年ベストバイ",
+        "ビジネスメール文例",
+        "サンタ業務",
+        "C109",
+        "タモリ（お笑い芸人）",
+        "受験勉強法",
+        "年末年始営業",
+        "冬旅行",
+        "領収書管理",
+        "レコルト自動調理ポット",
+        "足元暖房",
+        "2027年度予算案",
+        "ワンダンス",
+        "大納会",
+        "冬コーデ",
+        "DIY修理",
+        "印刷設定",
+        "未年",
+        "私的訓練",
+        "年末挨拶",
+        "英語文法",
+        "年越しの夜",
+        "提案資料",
+        "魏志倭人伝",
+        "顎関節症",
+        "青空文庫",
+        "ハーブ"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-28T04:54:41+09:00",
+    "observed_at": "2026-12-28T10:24:40+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -11157,7 +11196,7 @@
     "2026-12-25": "2026-12-25T19:51:54+09:00",
     "2026-12-26": "2026-12-26T19:23:23+09:00",
     "2026-12-27": "2026-12-27T22:42:49+09:00",
-    "2026-12-28": "2026-12-28T04:54:41+09:00"
+    "2026-12-28": "2026-12-28T10:24:40+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -16767,6 +16806,16 @@
         "2026-12-28"
       ]
     },
+    "C109": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-28",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-28",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "CBT方式": {
       "congrats_reported": false,
       "contest_current": false,
@@ -17961,7 +18010,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-21",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "topic_categories": [
         "DIY"
       ],
@@ -22025,6 +22074,16 @@
         "2026-12-27",
         "2026-12-28"
       ]
+    },
+    "LLM-jp-4.2": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-28",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-28",
+      "topic_categories": [],
+      "topic_days": []
     },
     "LOST10": {
       "congrats_reported": false,
@@ -48397,6 +48456,16 @@
         "2026-12-28"
       ]
     },
+    "ハーブ": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-28",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-28",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "バイオレント・ナイト2": {
       "congrats_reported": false,
       "contest_current": false,
@@ -49648,6 +49717,16 @@
         "2026-12-26",
         "2026-12-27"
       ]
+    },
+    "ビジネスメール文例": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-28",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-28",
+      "topic_categories": [],
+      "topic_days": []
     },
     "ビジネス書": {
       "congrats_reported": false,
@@ -60306,7 +60385,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-28",
       "topic_categories": [
         "映画・ドラマ"
       ],
@@ -68164,7 +68243,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-20",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
       "topic_categories": [],
       "topic_days": []
     },
@@ -70503,6 +70582,16 @@
         "2026-12-27",
         "2026-12-28"
       ]
+    },
+    "印刷設定": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-28",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-28",
+      "topic_categories": [],
+      "topic_days": []
     },
     "印象派": {
       "congrats_reported": false,
@@ -82024,7 +82113,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-25",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
       "topic_categories": [],
       "topic_days": []
     },
@@ -82109,6 +82198,16 @@
         "2026-12-27",
         "2026-12-28"
       ]
+    },
+    "年末挨拶": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-28",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-28",
+      "topic_categories": [],
+      "topic_days": []
     },
     "年末挨拶メール": {
       "congrats_reported": false,
@@ -86667,6 +86766,16 @@
         "2026-12-21",
         "2026-12-22"
       ]
+    },
+    "提案資料": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-28",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-28",
+      "topic_categories": [],
+      "topic_days": []
     },
     "揚げ物": {
       "congrats_reported": false,
@@ -120018,6 +120127,16 @@
         "2026-12-24"
       ]
     },
+    "領収書管理": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-28",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-28",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "頭皮ケア": {
       "congrats_reported": false,
       "contest_current": false,
@@ -120093,6 +120212,16 @@
         "2026-12-14",
         "2026-12-16"
       ]
+    },
+    "顎関節症": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-28",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-28",
+      "topic_categories": [],
+      "topic_days": []
     },
     "顔タイプ診断": {
       "congrats_reported": false,
