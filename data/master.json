@@ -9332,39 +9332,39 @@
     ],
     "2026-12-30": [
       "Codex Cloud",
-      "Ling-3.3-flash",
-      "にじなな",
-      "国民クイズ（ドラマ）",
-      "宮崎県知事選",
-      "ベストバイ2026",
-      "Amazon初売り",
-      "自炊レシピ",
-      "Ayumu Imazu（アーティスト）",
-      "冬旅行",
-      "中小企業AX実装ガイドライン",
-      "面接質問例",
-      "JLCPCB",
-      "いのちの党",
-      "年末相場",
+      "きみに贈る最強のうた",
+      "大納会",
       "完結漫画",
-      "点検表",
-      "AI生成イラスト",
-      "EBiDAN（アーティスト）",
+      "年末の暮らし",
+      "ベートーヴェン第九",
+      "にじなな",
+      "Ling-3.3-flash",
+      "C109",
+      "年末行事",
+      "自炊レシピ",
+      "宮崎県知事選",
+      "就活早期化",
+      "全国高校サッカー選手権",
+      "レコルト自動調理ポット",
       "ひつじのこ書店",
-      "高校バスケットボール",
-      "メトロポリタン美術館",
+      "特別営業時間",
+      "冬のスキンケア",
+      "コミティア158",
+      "次期学習指導要領",
       "植松聖",
-      "冬のヘアケア",
-      "知育プリント",
-      "間違いノート",
-      "歯間ブラシ",
+      "Lienel（アーティスト）",
+      "断熱シート",
+      "おもちゃ収納",
+      "冬の乾燥",
+      "2027年カレンダー",
       "哲学エッセイ",
-      "アメカジ",
-      "AIアニメ",
-      "堤防釣り",
-      "英単語学習",
+      "Muse AI",
+      "冬キャンプ",
+      "年末挨拶",
+      "サイズ比較",
+      "AIデザイン",
       "青空文庫",
-      "壁画"
+      "ルノルマンカード"
     ]
   },
   "official_trend_previous_samples": {
@@ -12035,10 +12035,49 @@
         "壁画"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2026-12-30T15:54:00+09:00": {
+      "ranks": [
+        "Codex Cloud",
+        "きみに贈る最強のうた",
+        "大納会",
+        "完結漫画",
+        "年末の暮らし",
+        "ベートーヴェン第九",
+        "にじなな",
+        "Ling-3.3-flash",
+        "C109",
+        "年末行事",
+        "自炊レシピ",
+        "宮崎県知事選",
+        "就活早期化",
+        "全国高校サッカー選手権",
+        "レコルト自動調理ポット",
+        "ひつじのこ書店",
+        "特別営業時間",
+        "冬のスキンケア",
+        "コミティア158",
+        "次期学習指導要領",
+        "植松聖",
+        "Lienel（アーティスト）",
+        "断熱シート",
+        "おもちゃ収納",
+        "冬の乾燥",
+        "2027年カレンダー",
+        "哲学エッセイ",
+        "Muse AI",
+        "冬キャンプ",
+        "年末挨拶",
+        "サイズ比較",
+        "AIデザイン",
+        "青空文庫",
+        "ルノルマンカード"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2026-12-30T08:48:58+09:00",
+    "observed_at": "2026-12-30T15:54:00+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -12068,7 +12107,7 @@
     "2026-12-27": "2026-12-27T22:42:49+09:00",
     "2026-12-28": "2026-12-28T20:58:00+09:00",
     "2026-12-29": "2026-12-29T16:28:12+09:00",
-    "2026-12-30": "2026-12-30T08:48:58+09:00"
+    "2026-12-30": "2026-12-30T15:54:00+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -12702,7 +12741,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-05",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-30",
       "topic_categories": [],
       "topic_days": []
     },
@@ -23407,6 +23446,16 @@
         "2026-12-18"
       ]
     },
+    "Lienel（アーティスト）": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-30",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-30",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "Ling-3.3-flash": {
       "congrats_reported": false,
       "contest_current": false,
@@ -24485,7 +24534,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-08",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-30",
       "topic_categories": [],
       "topic_days": []
     },
@@ -30968,7 +31017,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-27",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-30",
       "topic_categories": [
         "子育て"
       ],
@@ -40516,7 +40565,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-07",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "topic_categories": [
         "ホビー",
         "マンガ",
@@ -41220,6 +41269,16 @@
         "2026-12-28",
         "2026-12-29"
       ]
+    },
+    "サイズ比較": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-30",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-30",
+      "topic_categories": [],
+      "topic_days": []
     },
     "サイズ選び": {
       "congrats_reported": false,
@@ -55494,7 +55553,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-20",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "topic_categories": [
         "音楽"
       ],
@@ -61270,6 +61329,16 @@
         "2026-12-28",
         "2026-12-29"
       ]
+    },
+    "ルノルマンカード": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-30",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-30",
+      "topic_categories": [],
+      "topic_days": []
     },
     "ルフィ": {
       "congrats_reported": false,
@@ -70169,7 +70238,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "topic_categories": [
         "美容"
       ],
@@ -70260,7 +70329,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-10",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "topic_categories": [
         "美容"
       ],
@@ -83534,7 +83603,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-21",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "topic_categories": [
         "キャリア"
       ],
@@ -85052,6 +85121,16 @@
         "2026-12-30"
       ]
     },
+    "年末の暮らし": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-30",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-30",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "年末の片付け": {
       "congrats_reported": false,
       "contest_current": false,
@@ -85349,7 +85428,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-28",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-30",
       "topic_categories": [],
       "topic_days": []
     },
@@ -85529,6 +85608,16 @@
         "2026-12-28",
         "2026-12-29"
       ]
+    },
+    "年末行事": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2026-12-30",
+      "hashtag_usable_verified": null,
+      "last_seen": "2026-12-30",
+      "topic_categories": [],
+      "topic_days": []
     },
     "年末調整": {
       "congrats_reported": false,
@@ -91582,7 +91671,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "topic_categories": [
         "DIY"
       ],
@@ -98010,7 +98099,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-07",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "topic_categories": [
         "教育・学び"
       ],
@@ -102181,7 +102270,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-11",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-30",
       "topic_categories": [
         "ビジネス"
       ],
