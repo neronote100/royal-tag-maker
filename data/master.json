@@ -9699,40 +9699,40 @@
       "歌詞分析"
     ],
     "2027-01-01": [
-      "Qwen-Image-3.5",
-      "2026年ベスト本",
+      "2027年抱負",
+      "2026年映画ベスト",
       "2026年楽曲",
-      "2026年映画ベスト10",
-      "年末エッセイ",
+      "2026年TVアニメ",
       "2026年 ゲーム振り返り",
-      "第77回NHK紅白歌合戦",
+      "Qwen-Image-3.5",
       "年末料理",
-      "2026年読書",
-      "100Wh",
-      "NBAトレード",
-      "中小企業AX実装ガイドライン",
-      "大納会",
-      "LineageOS",
+      "弁論2026",
       "完結漫画",
-      "冬休み学習",
-      "EIM-1",
-      "C109",
-      "防衛特別所得税",
+      "調整授業時数制度",
+      "高校バスケットボール",
+      "フェリー旅行",
+      "ES作成",
+      "内見チェックリスト",
+      "逆賊の幕臣",
+      "止水栓",
       "ポケット神社",
-      "冬休み宿題",
-      "ターナー展",
-      "マイナビ調査",
-      "乾かし方",
+      "ソー",
+      "2026年読書",
+      "子どもの質問",
+      "デューン",
+      "Kindle+",
+      "冬コーデ",
+      "福岡県議会",
+      "家計棚卸し",
+      "お正月飾り",
+      "予約導線",
+      "メトロポリタン美術館",
+      "サビキ釣り",
+      "40代美容",
       "応急手当",
-      "植松聖",
-      "間取り設計",
-      "50代ファッション",
-      "雪山登山",
-      "英語学習アプリ",
-      "津久井やまゆり園",
-      "ハンドメイド販売",
-      "言語哲学",
-      "政治資金"
+      "英語リスニング",
+      "私的訓練",
+      "米10年債利回り"
     ]
   },
   "official_trend_previous_samples": {
@@ -12598,10 +12598,49 @@
         "政治資金"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2027-01-01T08:46:29+09:00": {
+      "ranks": [
+        "2027年抱負",
+        "2026年映画ベスト",
+        "2026年楽曲",
+        "2026年TVアニメ",
+        "2026年 ゲーム振り返り",
+        "Qwen-Image-3.5",
+        "年末料理",
+        "弁論2026",
+        "完結漫画",
+        "調整授業時数制度",
+        "高校バスケットボール",
+        "フェリー旅行",
+        "ES作成",
+        "内見チェックリスト",
+        "逆賊の幕臣",
+        "止水栓",
+        "ポケット神社",
+        "ソー",
+        "2026年読書",
+        "子どもの質問",
+        "デューン",
+        "Kindle+",
+        "冬コーデ",
+        "福岡県議会",
+        "家計棚卸し",
+        "お正月飾り",
+        "予約導線",
+        "メトロポリタン美術館",
+        "サビキ釣り",
+        "40代美容",
+        "応急手当",
+        "英語リスニング",
+        "私的訓練",
+        "米10年債利回り"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2027-01-01T02:24:33+09:00",
+    "observed_at": "2027-01-01T08:46:29+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -12633,7 +12672,7 @@
     "2026-12-29": "2026-12-29T16:28:12+09:00",
     "2026-12-30": "2026-12-30T15:54:00+09:00",
     "2026-12-31": "2026-12-31T15:56:12+09:00",
-    "2027-01-01": "2027-01-01T02:24:33+09:00"
+    "2027-01-01": "2027-01-01T08:46:29+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -13061,6 +13100,16 @@
         "2026-12-31"
       ]
     },
+    "2026年TVアニメ": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-01",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-01",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "2026年の振り返り": {
       "congrats_reported": false,
       "contest_current": true,
@@ -13267,6 +13316,16 @@
         "2026-12-28",
         "2026-12-29"
       ]
+    },
+    "2026年映画ベスト": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-01",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-01",
+      "topic_categories": [],
+      "topic_days": []
     },
     "2026年映画ベスト10": {
       "congrats_reported": false,
@@ -13550,6 +13609,16 @@
         "2026-12-25",
         "2026-12-29"
       ]
+    },
+    "2027年抱負": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-01",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-01",
+      "topic_categories": [],
+      "topic_days": []
     },
     "2027年目標": {
       "congrats_reported": false,
@@ -14141,7 +14210,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "topic_categories": [
         "美容"
       ],
@@ -20454,6 +20523,16 @@
         "2026-12-31"
       ]
     },
+    "ES作成": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-01",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-01",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "Echo Show 5": {
       "congrats_reported": false,
       "contest_current": false,
@@ -23751,7 +23830,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-10",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "topic_categories": [
         "レビュー"
       ],
@@ -32463,6 +32542,16 @@
         "2026-12-29",
         "2026-12-31"
       ]
+    },
+    "お正月飾り": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-01",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-01",
+      "topic_categories": [],
+      "topic_days": []
     },
     "お歳暮": {
       "congrats_reported": false,
@@ -43342,7 +43431,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-14",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "topic_categories": [
         "アウトドア"
       ],
@@ -47418,6 +47507,16 @@
         "2026-12-31"
       ]
     },
+    "ソー": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-01",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-01",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "タイミー": {
       "congrats_reported": false,
       "contest_current": false,
@@ -49646,7 +49745,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-21",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
       "topic_categories": [
         "映画・ドラマ"
       ],
@@ -55096,6 +55195,16 @@
         "2026-12-30",
         "2026-12-31"
       ]
+    },
+    "フェリー旅行": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-01",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-01",
+      "topic_categories": [],
+      "topic_days": []
     },
     "フォトウォーク": {
       "congrats_reported": false,
@@ -61505,7 +61614,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-12",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "topic_categories": [
         "アート・デザイン"
       ],
@@ -67468,6 +67577,16 @@
       "topic_categories": [],
       "topic_days": []
     },
+    "予約導線": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-01",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-01",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "予約管理": {
       "congrats_reported": false,
       "contest_current": false,
@@ -72207,6 +72326,16 @@
         "2026-12-29"
       ]
     },
+    "内見チェックリスト": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-01",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-01",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "円安": {
       "congrats_reported": false,
       "contest_current": false,
@@ -73205,7 +73334,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "topic_categories": [
         "ファッション"
       ],
@@ -82952,7 +83081,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-11",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-25",
+      "last_seen": "2027-01-01",
       "topic_categories": [
         "子育て"
       ],
@@ -84837,6 +84966,16 @@
         "2026-12-27",
         "2026-12-28"
       ]
+    },
+    "家計棚卸し": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-01",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-01",
+      "topic_categories": [],
+      "topic_days": []
     },
     "家計管理": {
       "congrats_reported": false,
@@ -89230,7 +89369,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-31",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "topic_categories": [
         "エンタメ全般"
       ],
@@ -101445,7 +101584,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-25",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "topic_categories": [
         "DIY"
       ],
@@ -109545,7 +109684,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-09",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "topic_categories": [
         "人物・社会",
         "政治・経済",
@@ -109855,7 +109994,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-11",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "topic_categories": [
         "人物・社会",
         "国内ニュース",
@@ -111203,6 +111342,16 @@
       "topic_days": [
         "2026-12-20"
       ]
+    },
+    "米10年債利回り": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-01",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-01",
+      "topic_categories": [],
+      "topic_days": []
     },
     "米中貿易休戦": {
       "congrats_reported": false,
@@ -116779,7 +116928,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "topic_categories": [
         "語学"
       ],
@@ -120212,7 +120361,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-11",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "topic_categories": [
         "教育・学び"
       ],
@@ -122214,7 +122363,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-17",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "topic_categories": [
         "レビュー",
         "人物・社会",
@@ -130053,7 +130202,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-29",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "topic_categories": [
         "スポーツ"
       ],
