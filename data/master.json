@@ -10034,40 +10034,40 @@
       "対談"
     ],
     "2027-01-02": [
+      "2026年ベストソング",
       "2027年の抱負",
       "Qwen-Image-3.5",
-      "2026年映画ベスト",
-      "2026年TVアニメ",
-      "天皇杯決勝",
-      "2026年楽曲",
-      "手作りおせち",
+      "C109",
+      "Grok 5",
+      "映画ベスト10",
+      "ひつじ年",
+      "丸餅",
+      "逆賊の幕臣",
+      "請求書テンプレート",
+      "面接日程調整",
+      "ベストバイ2026",
+      "森本しんたろう（お笑い芸人）",
+      "織田翔希",
       "100Wh",
       "2026年 ゲーム振り返り",
-      "ベストバイ2026",
-      "完結漫画",
+      "雪山登山",
+      "切り餅",
+      "学習プリント",
       "防衛特別所得税",
       "LineageOS",
-      "大発会",
+      "完結漫画",
+      "Nano Banana 3",
       "冬休み宿題",
+      "死刑制度",
       "2026年読書",
-      "給与支払報告書",
-      "C109",
+      "ペーパークラフト",
+      "筋膜リリース",
       "冬のヘアケア",
-      "仕事振り返り",
-      "逆賊の幕臣",
+      "ターナー展",
       "ポケット神社",
-      "AI結婚式",
-      "テート美術館",
-      "冬コーデ",
-      "調整授業時数制度",
-      "応急手当",
+      "ワードローブ",
       "デューン",
-      "冬キャンプ",
-      "AIデザイン",
-      "モチタン",
-      "AI操作",
-      "ハンドメイド販売",
-      "対談"
+      "グループディスカッション"
     ]
   },
   "official_trend_previous_samples": {
@@ -13050,10 +13050,49 @@
         "対談"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2027-01-02T08:54:12+09:00": {
+      "ranks": [
+        "2026年ベストソング",
+        "2027年の抱負",
+        "Qwen-Image-3.5",
+        "C109",
+        "Grok 5",
+        "映画ベスト10",
+        "ひつじ年",
+        "丸餅",
+        "逆賊の幕臣",
+        "請求書テンプレート",
+        "面接日程調整",
+        "ベストバイ2026",
+        "森本しんたろう（お笑い芸人）",
+        "織田翔希",
+        "100Wh",
+        "2026年 ゲーム振り返り",
+        "雪山登山",
+        "切り餅",
+        "学習プリント",
+        "防衛特別所得税",
+        "LineageOS",
+        "完結漫画",
+        "Nano Banana 3",
+        "冬休み宿題",
+        "死刑制度",
+        "2026年読書",
+        "ペーパークラフト",
+        "筋膜リリース",
+        "冬のヘアケア",
+        "ターナー展",
+        "ポケット神社",
+        "ワードローブ",
+        "デューン",
+        "グループディスカッション"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2027-01-02T02:38:01+09:00",
+    "observed_at": "2027-01-02T08:54:12+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -13086,7 +13125,7 @@
     "2026-12-30": "2026-12-30T15:54:00+09:00",
     "2026-12-31": "2026-12-31T15:56:12+09:00",
     "2027-01-01": "2027-01-01T16:20:22+09:00",
-    "2027-01-02": "2027-01-02T02:38:01+09:00"
+    "2027-01-02": "2027-01-02T08:54:12+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -13683,7 +13722,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-31",
       "hashtag_usable_verified": null,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "topic_categories": [
         "音楽"
       ],
@@ -23342,6 +23381,16 @@
         "2027-01-01"
       ]
     },
+    "Grok 5": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-02",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-02",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "Grok Bot": {
       "congrats_reported": false,
       "contest_current": false,
@@ -27248,7 +27297,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-10",
       "hashtag_usable_verified": null,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "topic_categories": [
         "AI",
         "AI・機械学習",
@@ -35024,6 +35073,16 @@
         "2026-12-31",
         "2027-01-01"
       ]
+    },
+    "ひつじ年": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-02",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-02",
+      "topic_categories": [],
+      "topic_days": []
     },
     "ひなくり2026": {
       "congrats_reported": false,
@@ -43266,7 +43325,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-31",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-02",
       "topic_categories": [],
       "topic_days": []
     },
@@ -49694,7 +49753,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "topic_categories": [
         "アート・デザイン"
       ],
@@ -60000,7 +60059,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-25",
       "hashtag_usable_verified": null,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "topic_categories": [
         "ハンドメイド"
       ],
@@ -67402,7 +67461,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "topic_categories": [
         "ファッション"
       ],
@@ -69277,7 +69336,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-31",
       "hashtag_usable_verified": null,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "topic_categories": [
         "料理・グルメ"
       ],
@@ -76499,7 +76558,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-31",
       "hashtag_usable_verified": null,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "topic_categories": [
         "料理・グルメ"
       ],
@@ -86383,7 +86442,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-31",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-02",
       "topic_categories": [],
       "topic_days": []
     },
@@ -100221,7 +100280,7 @@
       "contest_ever": false,
       "first_seen": "2027-01-01",
       "hashtag_usable_verified": null,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "topic_categories": [
         "映画・ドラマ"
       ],
@@ -103442,7 +103501,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-06",
       "hashtag_usable_verified": null,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "topic_categories": [
         "エンタメ全般"
       ],
@@ -105040,7 +105099,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-30",
       "hashtag_usable_verified": null,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "topic_categories": [
         "社会問題・時事"
       ],
@@ -114358,7 +114417,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-24",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
       "topic_categories": [],
       "topic_days": []
     },
@@ -116911,7 +116970,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "topic_categories": [
         "スポーツ",
         "野球"
@@ -124095,6 +124154,16 @@
         "2027-01-01"
       ]
     },
+    "請求書テンプレート": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-02",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-02",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "論理哲学論考": {
       "congrats_reported": false,
       "contest_current": false,
@@ -130765,7 +130834,7 @@
       "contest_ever": false,
       "first_seen": "2027-01-01",
       "hashtag_usable_verified": null,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "topic_categories": [
         "アウトドア"
       ],
@@ -131796,6 +131865,16 @@
         "2026-12-31",
         "2027-01-01"
       ]
+    },
+    "面接日程調整": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-02",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-02",
+      "topic_categories": [],
+      "topic_days": []
     },
     "面接質問": {
       "congrats_reported": false,
