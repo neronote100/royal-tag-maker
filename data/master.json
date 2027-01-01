@@ -9998,40 +9998,40 @@
       "歌詞分析"
     ],
     "2027-01-01": [
-      "2027年抱負",
+      "2027年の抱負",
+      "Qwen-Image-3.5",
       "2026年映画ベスト",
       "2026年楽曲",
-      "2026年TVアニメ",
+      "第77回NHK紅白歌合戦",
       "2026年 ゲーム振り返り",
-      "Qwen-Image-3.5",
-      "年末料理",
+      "角餅",
       "弁論2026",
+      "箱根駅伝2027",
+      "防衛特別所得税",
       "完結漫画",
-      "調整授業時数制度",
-      "高校バスケットボール",
-      "フェリー旅行",
+      "特別営業時間",
+      "LineageOS",
+      "大発会",
+      "冬休み宿題",
+      "BSD予想",
+      "住吉大社（旅先）",
       "ES作成",
-      "内見チェックリスト",
-      "逆賊の幕臣",
-      "止水栓",
+      "調整授業時数制度",
       "ポケット神社",
-      "ソー",
-      "2026年読書",
-      "子どもの質問",
+      "2027年カレンダー",
+      "冬のヘアケア",
+      "ChatGPT Skydive",
       "デューン",
+      "50代ファッション",
+      "逆賊の幕臣",
+      "2026年読書",
       "Kindle+",
-      "冬コーデ",
-      "福岡県議会",
-      "家計棚卸し",
-      "お正月飾り",
-      "予約導線",
-      "メトロポリタン美術館",
-      "サビキ釣り",
-      "40代美容",
-      "応急手当",
-      "英語リスニング",
-      "私的訓練",
-      "米10年債利回り"
+      "英語文法",
+      "船釣り",
+      "食品保存",
+      "レザークラフト",
+      "植松聖",
+      "対談"
     ]
   },
   "official_trend_previous_samples": {
@@ -12936,10 +12936,49 @@
         "米10年債利回り"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2027-01-01T16:20:22+09:00": {
+      "ranks": [
+        "2027年の抱負",
+        "Qwen-Image-3.5",
+        "2026年映画ベスト",
+        "2026年楽曲",
+        "第77回NHK紅白歌合戦",
+        "2026年 ゲーム振り返り",
+        "角餅",
+        "弁論2026",
+        "箱根駅伝2027",
+        "防衛特別所得税",
+        "完結漫画",
+        "特別営業時間",
+        "LineageOS",
+        "大発会",
+        "冬休み宿題",
+        "BSD予想",
+        "住吉大社（旅先）",
+        "ES作成",
+        "調整授業時数制度",
+        "ポケット神社",
+        "2027年カレンダー",
+        "冬のヘアケア",
+        "ChatGPT Skydive",
+        "デューン",
+        "50代ファッション",
+        "逆賊の幕臣",
+        "2026年読書",
+        "Kindle+",
+        "英語文法",
+        "船釣り",
+        "食品保存",
+        "レザークラフト",
+        "植松聖",
+        "対談"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2027-01-01T08:46:29+09:00",
+    "observed_at": "2027-01-01T16:20:22+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -12971,7 +13010,7 @@
     "2026-12-29": "2026-12-29T16:28:12+09:00",
     "2026-12-30": "2026-12-30T15:54:00+09:00",
     "2026-12-31": "2026-12-31T15:56:12+09:00",
-    "2027-01-01": "2027-01-01T08:46:29+09:00"
+    "2027-01-01": "2027-01-01T16:20:22+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -13868,6 +13907,16 @@
         "2026-12-31",
         "2027-01-01"
       ]
+    },
+    "2027年の抱負": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-01",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-01",
+      "topic_categories": [],
+      "topic_days": []
     },
     "2027年の目標": {
       "congrats_reported": false,
@@ -71657,6 +71706,16 @@
         "2026-12-07"
       ]
     },
+    "住吉大社（旅先）": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-01",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-01",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "住宅メンテナンス": {
       "congrats_reported": false,
       "contest_current": false,
@@ -108777,7 +108836,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-11",
       "hashtag_usable_verified": null,
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "topic_categories": [
         "ビジネス"
       ],
@@ -114429,6 +114488,16 @@
         "2026-12-31",
         "2027-01-01"
       ]
+    },
+    "箱根駅伝2027": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-01",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-01",
+      "topic_categories": [],
+      "topic_days": []
     },
     "節約レシピ": {
       "congrats_reported": false,
@@ -133017,6 +133086,16 @@
         "2026-12-31",
         "2027-01-01"
       ]
+    },
+    "食品保存": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-01",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-01",
+      "topic_categories": [],
+      "topic_days": []
     },
     "食品値上げ": {
       "congrats_reported": false,
