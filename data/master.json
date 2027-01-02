@@ -10336,40 +10336,40 @@
       "対談"
     ],
     "2027-01-02": [
-      "2026年ベストソング",
-      "2027年の抱負",
       "Qwen-Image-3.5",
+      "箱根駅伝2027",
+      "2027年の抱負",
+      "2026年ベストソング",
+      "2026年映画ベスト10",
       "C109",
-      "Grok 5",
-      "映画ベスト10",
-      "ひつじ年",
-      "丸餅",
+      "正月料理",
+      "ガジェット福袋",
       "逆賊の幕臣",
-      "請求書テンプレート",
-      "面接日程調整",
-      "ベストバイ2026",
-      "森本しんたろう（お笑い芸人）",
-      "織田翔希",
-      "100Wh",
-      "2026年 ゲーム振り返り",
-      "雪山登山",
-      "切り餅",
-      "学習プリント",
-      "防衛特別所得税",
-      "LineageOS",
-      "完結漫画",
-      "Nano Banana 3",
       "冬休み宿題",
-      "死刑制度",
-      "2026年読書",
-      "ペーパークラフト",
-      "筋膜リリース",
+      "LineageOS",
+      "大発会",
+      "アメリカ横断ウルトラクイズ",
       "冬のヘアケア",
-      "ターナー展",
-      "ポケット神社",
-      "ワードローブ",
-      "デューン",
-      "グループディスカッション"
+      "LLM-jp-4.2",
+      "Claude 3D Builds",
+      "面接日程調整",
+      "デジモンアリシオン",
+      "調整授業時数制度",
+      "シンシナティ美術館展",
+      "請求書テンプレート",
+      "太宰府市（旅先）",
+      "東国原英夫",
+      "丁未",
+      "ひつじのこ書店",
+      "弁論2026",
+      "応急手当",
+      "雪山登山",
+      "冬コーデ",
+      "棒針編み",
+      "あけおめ",
+      "完結漫画",
+      "2026年読書",
+      "英会話フレーズ"
     ]
   },
   "official_trend_previous_samples": {
@@ -13391,10 +13391,49 @@
         "グループディスカッション"
       ],
       "source": "rendered public trend page; bounded scroll"
+    },
+    "2027-01-02T15:51:13+09:00": {
+      "ranks": [
+        "Qwen-Image-3.5",
+        "箱根駅伝2027",
+        "2027年の抱負",
+        "2026年ベストソング",
+        "2026年映画ベスト10",
+        "C109",
+        "正月料理",
+        "ガジェット福袋",
+        "逆賊の幕臣",
+        "冬休み宿題",
+        "LineageOS",
+        "大発会",
+        "アメリカ横断ウルトラクイズ",
+        "冬のヘアケア",
+        "LLM-jp-4.2",
+        "Claude 3D Builds",
+        "面接日程調整",
+        "デジモンアリシオン",
+        "調整授業時数制度",
+        "シンシナティ美術館展",
+        "請求書テンプレート",
+        "太宰府市（旅先）",
+        "東国原英夫",
+        "丁未",
+        "ひつじのこ書店",
+        "弁論2026",
+        "応急手当",
+        "雪山登山",
+        "冬コーデ",
+        "棒針編み",
+        "あけおめ",
+        "完結漫画",
+        "2026年読書",
+        "英会話フレーズ"
+      ],
+      "source": "rendered public trend page; bounded scroll"
     }
   },
   "official_trend_status": {
-    "observed_at": "2027-01-02T08:54:12+09:00",
+    "observed_at": "2027-01-02T15:51:13+09:00",
     "ok": true
   },
   "official_trend_times": {
@@ -13427,7 +13466,7 @@
     "2026-12-30": "2026-12-30T15:54:00+09:00",
     "2026-12-31": "2026-12-31T15:56:12+09:00",
     "2027-01-01": "2027-01-01T16:20:22+09:00",
-    "2027-01-02": "2027-01-02T08:54:12+09:00"
+    "2027-01-02": "2027-01-02T15:51:13+09:00"
   },
   "tags": {
     "&TEAM": {
@@ -35859,7 +35898,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-30",
       "hashtag_usable_verified": null,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "topic_categories": [
         "創作全般",
         "小説"
@@ -37688,6 +37727,16 @@
         "2026-12-31",
         "2027-01-01"
       ]
+    },
+    "アメリカ横断ウルトラクイズ": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-02",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-02",
+      "topic_categories": [],
+      "topic_days": []
     },
     "アリストテレス": {
       "congrats_reported": false,
@@ -41108,7 +41157,7 @@
       "contest_ever": false,
       "first_seen": "2027-01-01",
       "hashtag_usable_verified": null,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "topic_categories": [
         "ガジェット",
         "レビュー"
@@ -47293,7 +47342,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "topic_categories": [
         "アート・デザイン"
       ],
@@ -86114,6 +86163,16 @@
         "2026-12-30"
       ]
     },
+    "太宰府市（旅先）": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-02",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-02",
+      "topic_categories": [],
+      "topic_days": []
+    },
     "太宰治": {
       "congrats_reported": false,
       "contest_current": false,
@@ -105211,7 +105270,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-02",
       "hashtag_usable_verified": null,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "topic_categories": [
         "ハンドメイド"
       ],
@@ -106663,7 +106722,7 @@
       "contest_ever": false,
       "first_seen": "2026-12-15",
       "hashtag_usable_verified": null,
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "topic_categories": [
         "料理・グルメ"
       ],
@@ -122111,6 +122170,16 @@
         "2026-12-31",
         "2027-01-01"
       ]
+    },
+    "英会話フレーズ": {
+      "congrats_reported": false,
+      "contest_current": false,
+      "contest_ever": false,
+      "first_seen": "2027-01-02",
+      "hashtag_usable_verified": null,
+      "last_seen": "2027-01-02",
+      "topic_categories": [],
+      "topic_days": []
     },
     "英作文": {
       "congrats_reported": false,
